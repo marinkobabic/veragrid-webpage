@@ -9,6 +9,8 @@ VeraGrid covers the whole compliance path: name check, match review, four-eyes a
 - **2** tenancy models to choose from
 - **5** data providers with seven feeds connected
 
+Made in Switzerland · Zurich
+
 Web: https://www.veragrid.ch/en/ · info@veragrid.ch
 
 ## Screening platforms often force trade-offs that compliance and IT teams should not have to accept

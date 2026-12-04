@@ -4,7 +4,7 @@
 
 VeraGrid is software for sanctions, PEP, watchlist and adverse-media screening. Banks and companies use it to screen customers and business partners, investigate hits, approve decisions under the four-eyes principle, monitor their portfolio continuously and prove every check in an audit-proof way.
 
-Audience: Banks, insurers, wealth managers, industrial and trading companies, compliance service providers. Contact: info@veragrid.ch.
+Made in Switzerland · Zurich. Audience: Banks, insurers, wealth managers, industrial and trading companies, compliance service providers. Contact: info@veragrid.ch.
 
 Key facts:
 - 2 databases supported, one codebase

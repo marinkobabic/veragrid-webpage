@@ -3,6 +3,8 @@ export const SITE = {
   name: 'VeraGrid',
   origin: 'https://www.veragrid.ch',
   email: 'info@veragrid.ch',
+  city: 'Zürich',
+  country: 'CH',
 };
 
 // German is the default (root). Each language has its own URL so search engines index all three.

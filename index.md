@@ -9,6 +9,8 @@ VeraGrid deckt den ganzen Compliance-Weg ab: Namensprüfung, Trefferprüfung, Vi
 - **2** Mandantenmodelle zur Wahl
 - **5** Datenanbieter mit sieben Feeds angebunden
 
+Made in Switzerland · Zürich
+
 Web: https://www.veragrid.ch/ · info@veragrid.ch
 
 ## Screening-Plattformen erzwingen oft Kompromisse, die Compliance und IT nicht eingehen sollten

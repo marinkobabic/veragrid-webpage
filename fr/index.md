@@ -9,6 +9,8 @@ VeraGrid couvre tout le parcours de conformité : vérification de nom, analyse 
 - **2** modèles de mandants au choix
 - **5** fournisseurs de données, sept flux raccordés
 
+Made in Switzerland · Zurich
+
 Web: https://www.veragrid.ch/fr/ · info@veragrid.ch
 
 ## Les plateformes de filtrage imposent souvent des compromis que conformité et IT ne devraient pas accepter

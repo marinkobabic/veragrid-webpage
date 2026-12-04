@@ -273,5 +273,6 @@ export default {
     button: 'Planifier une démo',
     subject: 'Démo VeraGrid',
   },
+  origin: 'Made in Switzerland · Zurich',
   footer: { tagline: 'Filtrage sanctions, PPE et listes de surveillance pour banques et entreprises' },
 };

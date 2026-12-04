@@ -273,5 +273,6 @@ export default {
     button: 'Arrange a demo',
     subject: 'VeraGrid demo',
   },
+  origin: 'Made in Switzerland · Zurich',
   footer: { tagline: 'Sanctions, PEP and watchlist screening for banks and companies' },
 };

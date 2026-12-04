@@ -63,6 +63,7 @@ function structuredData(t) {
       {
         '@type': 'Organization', '@id': `${SITE.origin}/#org`, name: SITE.name, url: url('/'), logo: url('/assets/logo-512.png'), email: SITE.email,
         contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: SITE.email, availableLanguage: ['de', 'fr', 'en'] },
+        address: { '@type': 'PostalAddress', addressLocality: SITE.city, addressCountry: SITE.country },
         areaServed: ['CH', 'LI', 'DE', 'AT'], knowsAbout: t.glossary.items.map(([term]) => term),
       },
       { '@type': 'WebSite', '@id': `${SITE.origin}/#site`, name: SITE.name, url: url('/'), inLanguage: LOCALES.map((l) => l.lang), publisher: { '@id': `${SITE.origin}/#org` } },
@@ -77,7 +78,7 @@ function structuredData(t) {
         applicationCategory: 'BusinessApplication', applicationSubCategory: t.meta.category,
         operatingSystem: 'Web; Linux (Kubernetes) for self-hosting', description: t.meta.description,
         featureList: t.value.items.map((i) => i.h3), audience: { '@type': 'BusinessAudience', audienceType: t.meta.audience },
-        availableLanguage: ['de', 'fr', 'en'], publisher: { '@id': `${SITE.origin}/#org` },
+        countriesSupported: ['CH', 'LI', 'DE', 'AT'], availableLanguage: ['de', 'fr', 'en'], publisher: { '@id': `${SITE.origin}/#org` },
       },
       {
         '@type': 'DefinedTermSet', '@id': `${url(t.path)}#glossary`, name: t.glossary.h2, inLanguage: t.lang,
@@ -108,12 +109,14 @@ function topbar(t) {
   </header>`;
 }
 
-function hero(h) {
+function hero(t) {
+  const h = t.hero;
   const m = h.mock;
   return `<section class="hero">
       <div class="wrap">
         <div class="hero-grid">
           <div>
+            <p class="origin-badge">${esc(t.origin)}</p>
             <p class="eyebrow">${esc(h.eyebrow)}</p>
             <h1>${esc(h.h1)}</h1>
             <p class="lead">${esc(h.lead)}</p>
@@ -137,7 +140,7 @@ const sectionHead = (s) => `${s.eyebrow ? `<p class="eyebrow">${esc(s.eyebrow)}<
 const tileHead = (ic, h) => `<div class="tile-head">${icon(ic)}<h3>${esc(h)}</h3></div>`;
 
 function body(t) {
-  return `${hero(t.hero)}
+  return `${hero(t)}
 
     <section class="section section-tint">
       <div class="wrap">${sectionHead(t.pain)}
@@ -286,7 +289,7 @@ export function renderPage(t) {
   </main>
   <footer class="footer">
     <div class="wrap footer-inner">
-      <span>© ${new Date().getFullYear()} ${SITE.name} · ${esc(t.footer.tagline)}</span>
+      <span>© ${new Date().getFullYear()} ${SITE.name} · ${esc(t.origin)} · ${esc(t.footer.tagline)}</span>
       <span>${LOCALES.map((l) => `<a href="${l.path}" hreflang="${l.lang}">${esc(l.name)}</a>`).join(' · ')} · <a href="mailto:${SITE.email}">${SITE.email}</a></span>
     </div>
   </footer>

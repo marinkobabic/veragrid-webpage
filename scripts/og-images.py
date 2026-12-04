@@ -39,6 +39,7 @@ def render(lang, md_path, out_path):
     md = open(md_path, encoding="utf-8").read()
     title = re.search(r"^# (.+)$", md, re.M).group(1)
     stats = re.findall(r"^- \*\*(\d+)\*\* (.+)$", md, re.M)
+    origin = re.search(r"^(Made in Switzerland.*)$", md, re.M).group(1)
 
     img = Image.new("RGB", (1200, 630), NAVY)
     draw = ImageDraw.Draw(img)
@@ -47,7 +48,9 @@ def render(lang, md_path, out_path):
     logo = Image.open(os.path.join(ROOT, "assets/logo-512.png")).convert("RGBA").resize((72, 72), Image.LANCZOS)
     img.paste(logo, (72, 64), logo)
     draw.text((164, 76), "VeraGrid", font=font(["Calibrib.ttf", "Georgia Bold.ttf"], 44), fill="white")
-    draw.text((1128, 86), "www.veragrid.ch", font=font(["Calibri.ttf", "Georgia.ttf"], 28), fill=MUTED, anchor="ra")
+    small = font(["Calibri.ttf", "Georgia.ttf"], 26)
+    draw.text((1128, 72), "www.veragrid.ch", font=small, fill=MUTED, anchor="ra")
+    draw.text((1128, 106), origin, font=small, fill=LAVENDER, anchor="ra")
 
     size = 62
     while True:

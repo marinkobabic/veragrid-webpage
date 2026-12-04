@@ -14,6 +14,8 @@ ${t.hero.lead}
 
 ${t.hero.stats.map(([n, label]) => `- **${n}** ${label}`).join('\n')}
 
+${t.origin}
+
 Web: ${SITE.origin}${own.path} · ${SITE.email}
 
 ## ${t.pain.h2}

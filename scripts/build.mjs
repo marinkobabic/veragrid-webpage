@@ -63,7 +63,7 @@ write('llms.txt', `# ${SITE.name}
 
 ${en.faq.items[0][1]}
 
-Audience: ${en.meta.audience}. Contact: ${SITE.email}.
+${en.origin}. Audience: ${en.meta.audience}. Contact: ${SITE.email}.
 
 Key facts:
 ${en.hero.stats.map(([n, label]) => `- ${n} ${label}`).join('\n')}
