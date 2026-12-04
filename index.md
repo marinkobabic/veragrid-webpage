@@ -77,6 +77,16 @@ Unvollständige oder fehlgeschlagene Prüfungen werden nie als «kein Treffer» 
 - Massenprüfung und laufende Überwachung ganzer Portfolios
 - Geschäftsbereiche und Konzerngesellschaften sauber getrennt
 
+## Sehen Sie, wer hinter einem Kunden steht – und was noch nicht belegt ist
+
+Wirtschaftlich Berechtigte und kontrollierende Parteien werden als Beziehungsgraph erfasst, nicht als Freitext.
+
+- **Eigentumskette als Graph:** Eigentümer und kontrollierende Parteien mit Rolle, Anteil und Art der Kontrolle.
+- **Belege auf jeder Verbindung:** Quelle, Zeitraum und Prüfstatus je Beziehung – Lücken bleiben sichtbar, etwa «nicht verifiziert».
+- **Teil der Kundenakte:** Eigentum und Kontrolle stehen neben Identität, Screening, Entscheiden und Historie derselben Partei.
+
+![Screenshot von VeraGrid: Reiter «Ownership & control» einer Firma mit Beziehungsgraph und Tabelle der verbundenen Parteien mit Rolle, Anteil, Kontrolle, Zeitraum, Beleg und Prüfstatus](https://www.veragrid.ch/assets/screens/ownership-control.jpg)
+
 ## Betreiben Sie VeraGrid dort, wo Risiko, Regulatorik und Kosten es verlangen – aus denselben Container-Images
 
 - **Self-Hosting** (Ihr Rechenzentrum oder Kubernetes): Helm-Chart inklusive; Daten verlassen nie Ihren Perimeter; PostgreSQL oder Ihre Oracle-Datenbank.

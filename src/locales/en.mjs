@@ -118,6 +118,18 @@ export default {
       ],
     },
   ],
+  ownership: {
+    eyebrow: 'Ownership and control',
+    h2: 'See who stands behind a customer – and what is still unverified',
+    lead: 'Beneficial owners and controlling parties are recorded as a relationship graph, not as free text.',
+    items: [
+      ['Ownership chain as a graph', 'Owners and controlling parties with role, share and control type.'],
+      ['Evidence on every link', 'Source, period and verification status per relationship – gaps stay visible, such as “not verified”.'],
+      ['Part of the customer file', 'Ownership and control sit next to identity, screening, decisions and history of the same party.'],
+    ],
+    alt: 'Screenshot of VeraGrid: the Ownership & control tab of a company with a relationship graph and a table of related parties showing role, share, control, period, evidence and verification status',
+    caption: 'Screenshot: VeraGrid with fictional demo data.',
+  },
   ops: {
     eyebrow: 'Deployment models',
     h2: 'Run VeraGrid where your risk, regulatory and cost requirements demand – from the same container images',

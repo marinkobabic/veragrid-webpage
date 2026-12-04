@@ -77,6 +77,16 @@ Incomplete or failed checks are never reported as “no match”. Missing risk d
 - Bulk screening and ongoing monitoring of whole portfolios
 - Business units and group companies cleanly separated
 
+## See who stands behind a customer – and what is still unverified
+
+Beneficial owners and controlling parties are recorded as a relationship graph, not as free text.
+
+- **Ownership chain as a graph:** Owners and controlling parties with role, share and control type.
+- **Evidence on every link:** Source, period and verification status per relationship – gaps stay visible, such as “not verified”.
+- **Part of the customer file:** Ownership and control sit next to identity, screening, decisions and history of the same party.
+
+![Screenshot of VeraGrid: the Ownership & control tab of a company with a relationship graph and a table of related parties showing role, share, control, period, evidence and verification status](https://www.veragrid.ch/assets/screens/ownership-control.jpg)
+
 ## Run VeraGrid where your risk, regulatory and cost requirements demand – from the same container images
 
 - **Self-hosted** (Your data centre or Kubernetes): Helm chart included; Data never leaves your perimeter; PostgreSQL or your Oracle database.

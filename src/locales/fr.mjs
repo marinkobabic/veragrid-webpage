@@ -118,6 +118,18 @@ export default {
       ],
     },
   ],
+  ownership: {
+    eyebrow: 'Détention et contrôle',
+    h2: 'Voyez qui se trouve derrière un client – et ce qui n’est pas encore prouvé',
+    lead: 'Ayants droit économiques et parties qui exercent le contrôle sont saisis sous forme de graphe de relations, et non en texte libre.',
+    items: [
+      ['Chaîne de détention en graphe', 'Détenteurs et parties qui contrôlent, avec rôle, part et type de contrôle.'],
+      ['Preuves sur chaque lien', 'Source, période et statut de vérification par relation – les lacunes restent visibles, par exemple « non vérifié ».'],
+      ['Intégré au dossier client', 'Détention et contrôle figurent à côté de l’identité, du filtrage, des décisions et de l’historique de la même partie.'],
+    ],
+    alt: 'Capture d’écran de VeraGrid : onglet « Ownership & control » d’une entreprise avec graphe de relations et tableau des parties liées avec rôle, part, contrôle, période, preuve et statut de vérification',
+    caption: 'Capture d’écran : VeraGrid avec des données de démonstration fictives.',
+  },
   ops: {
     eyebrow: 'Modes d’exploitation',
     h2: 'Exploitez VeraGrid là où vos exigences de risque, de réglementation et de coûts l’imposent – avec les mêmes images de conteneurs',

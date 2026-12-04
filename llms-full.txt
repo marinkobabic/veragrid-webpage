@@ -77,6 +77,16 @@ Unvollständige oder fehlgeschlagene Prüfungen werden nie als «kein Treffer» 
 - Massenprüfung und laufende Überwachung ganzer Portfolios
 - Geschäftsbereiche und Konzerngesellschaften sauber getrennt
 
+## Sehen Sie, wer hinter einem Kunden steht – und was noch nicht belegt ist
+
+Wirtschaftlich Berechtigte und kontrollierende Parteien werden als Beziehungsgraph erfasst, nicht als Freitext.
+
+- **Eigentumskette als Graph:** Eigentümer und kontrollierende Parteien mit Rolle, Anteil und Art der Kontrolle.
+- **Belege auf jeder Verbindung:** Quelle, Zeitraum und Prüfstatus je Beziehung – Lücken bleiben sichtbar, etwa «nicht verifiziert».
+- **Teil der Kundenakte:** Eigentum und Kontrolle stehen neben Identität, Screening, Entscheiden und Historie derselben Partei.
+
+![Screenshot von VeraGrid: Reiter «Ownership & control» einer Firma mit Beziehungsgraph und Tabelle der verbundenen Parteien mit Rolle, Anteil, Kontrolle, Zeitraum, Beleg und Prüfstatus](https://www.veragrid.ch/assets/screens/ownership-control.jpg)
+
 ## Betreiben Sie VeraGrid dort, wo Risiko, Regulatorik und Kosten es verlangen – aus denselben Container-Images
 
 - **Self-Hosting** (Ihr Rechenzentrum oder Kubernetes): Helm-Chart inklusive; Daten verlassen nie Ihren Perimeter; PostgreSQL oder Ihre Oracle-Datenbank.
@@ -280,6 +290,16 @@ Un contrôle incomplet ou en échec n’est jamais présenté comme « aucune co
 - Contrôle de masse et surveillance continue de portefeuilles entiers
 - Unités d’affaires et sociétés du groupe clairement séparées
 
+## Voyez qui se trouve derrière un client – et ce qui n’est pas encore prouvé
+
+Ayants droit économiques et parties qui exercent le contrôle sont saisis sous forme de graphe de relations, et non en texte libre.
+
+- **Chaîne de détention en graphe:** Détenteurs et parties qui contrôlent, avec rôle, part et type de contrôle.
+- **Preuves sur chaque lien:** Source, période et statut de vérification par relation – les lacunes restent visibles, par exemple « non vérifié ».
+- **Intégré au dossier client:** Détention et contrôle figurent à côté de l’identité, du filtrage, des décisions et de l’historique de la même partie.
+
+![Capture d’écran de VeraGrid : onglet « Ownership & control » d’une entreprise avec graphe de relations et tableau des parties liées avec rôle, part, contrôle, période, preuve et statut de vérification](https://www.veragrid.ch/assets/screens/ownership-control.jpg)
+
 ## Exploitez VeraGrid là où vos exigences de risque, de réglementation et de coûts l’imposent – avec les mêmes images de conteneurs
 
 - **Auto-hébergement** (Votre centre de données ou Kubernetes): Chart Helm inclus; Les données ne quittent jamais votre périmètre; PostgreSQL ou votre base Oracle.
@@ -482,6 +502,16 @@ Incomplete or failed checks are never reported as “no match”. Missing risk d
 - Country risk from recognised public sources
 - Bulk screening and ongoing monitoring of whole portfolios
 - Business units and group companies cleanly separated
+
+## See who stands behind a customer – and what is still unverified
+
+Beneficial owners and controlling parties are recorded as a relationship graph, not as free text.
+
+- **Ownership chain as a graph:** Owners and controlling parties with role, share and control type.
+- **Evidence on every link:** Source, period and verification status per relationship – gaps stay visible, such as “not verified”.
+- **Part of the customer file:** Ownership and control sit next to identity, screening, decisions and history of the same party.
+
+![Screenshot of VeraGrid: the Ownership & control tab of a company with a relationship graph and a table of related parties showing role, share, control, period, evidence and verification status](https://www.veragrid.ch/assets/screens/ownership-control.jpg)
 
 ## Run VeraGrid where your risk, regulatory and cost requirements demand – from the same container images
 

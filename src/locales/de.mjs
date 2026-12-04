@@ -118,6 +118,18 @@ export default {
       ],
     },
   ],
+  ownership: {
+    eyebrow: 'Eigentum und Kontrolle',
+    h2: 'Sehen Sie, wer hinter einem Kunden steht – und was noch nicht belegt ist',
+    lead: 'Wirtschaftlich Berechtigte und kontrollierende Parteien werden als Beziehungsgraph erfasst, nicht als Freitext.',
+    items: [
+      ['Eigentumskette als Graph', 'Eigentümer und kontrollierende Parteien mit Rolle, Anteil und Art der Kontrolle.'],
+      ['Belege auf jeder Verbindung', 'Quelle, Zeitraum und Prüfstatus je Beziehung – Lücken bleiben sichtbar, etwa «nicht verifiziert».'],
+      ['Teil der Kundenakte', 'Eigentum und Kontrolle stehen neben Identität, Screening, Entscheiden und Historie derselben Partei.'],
+    ],
+    alt: 'Screenshot von VeraGrid: Reiter «Ownership & control» einer Firma mit Beziehungsgraph und Tabelle der verbundenen Parteien mit Rolle, Anteil, Kontrolle, Zeitraum, Beleg und Prüfstatus',
+    caption: 'Screenshot: VeraGrid mit fiktiven Demo-Daten.',
+  },
   ops: {
     eyebrow: 'Betriebsmodelle',
     h2: 'Betreiben Sie VeraGrid dort, wo Risiko, Regulatorik und Kosten es verlangen – aus denselben Container-Images',

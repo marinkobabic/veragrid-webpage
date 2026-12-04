@@ -50,6 +50,7 @@ ${LOCALES.map((l) => `  <url>
 ${links}
     <xhtml:link rel="alternate" hreflang="x-default" href="${SITE.origin}/"/>
     <image:image><image:loc>${SITE.origin}/assets/og-${l.lang}.png</image:loc></image:image>
+    <image:image><image:loc>${SITE.origin}/assets/screens/ownership-control.jpg</image:loc></image:image>
   </url>`).join('\n')}
 </urlset>
 `);

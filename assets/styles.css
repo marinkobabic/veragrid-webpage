@@ -153,6 +153,16 @@ a { color: var(--brand); }
 .step { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--brand); color: #fff; font-weight: 700; margin-bottom: 12px; }
 .note { margin-top: 24px; color: var(--muted); border-left: 3px solid var(--brand); padding-left: 14px; }
 
+.showcase { display: grid; gap: 36px; align-items: center; }
+@media (min-width: 980px) { .showcase { grid-template-columns: .8fr 1.2fr; gap: 48px; } }
+.points { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 14px; }
+.points li { border-left: 3px solid var(--brand); padding: 2px 0 2px 16px; }
+.points strong { display: block; }
+.points span { color: var(--muted); }
+.screenshot { margin: 0; }
+.screenshot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); box-shadow: 0 16px 40px rgba(15, 18, 53, .14); }
+.screenshot figcaption { margin-top: 10px; font-size: .85rem; color: var(--muted); }
+
 .checks { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
 .checks li { padding-left: 24px; text-indent: -24px; }
 .plan-featured { outline: 2px solid var(--brand); outline-offset: -2px; }

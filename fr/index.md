@@ -77,6 +77,16 @@ Un contrôle incomplet ou en échec n’est jamais présenté comme « aucune co
 - Contrôle de masse et surveillance continue de portefeuilles entiers
 - Unités d’affaires et sociétés du groupe clairement séparées
 
+## Voyez qui se trouve derrière un client – et ce qui n’est pas encore prouvé
+
+Ayants droit économiques et parties qui exercent le contrôle sont saisis sous forme de graphe de relations, et non en texte libre.
+
+- **Chaîne de détention en graphe:** Détenteurs et parties qui contrôlent, avec rôle, part et type de contrôle.
+- **Preuves sur chaque lien:** Source, période et statut de vérification par relation – les lacunes restent visibles, par exemple « non vérifié ».
+- **Intégré au dossier client:** Détention et contrôle figurent à côté de l’identité, du filtrage, des décisions et de l’historique de la même partie.
+
+![Capture d’écran de VeraGrid : onglet « Ownership & control » d’une entreprise avec graphe de relations et tableau des parties liées avec rôle, part, contrôle, période, preuve et statut de vérification](https://www.veragrid.ch/assets/screens/ownership-control.jpg)
+
 ## Exploitez VeraGrid là où vos exigences de risque, de réglementation et de coûts l’imposent – avec les mêmes images de conteneurs
 
 - **Auto-hébergement** (Votre centre de données ou Kubernetes): Chart Helm inclus; Les données ne quittent jamais votre périmètre; PostgreSQL ou votre base Oracle.

@@ -168,6 +168,21 @@ function body(t) {
       <div class="wrap grid grid-2">${t.segments.map((s) => `<article class="tile"><div class="tile-head">${icon(s.icon)}<p class="eyebrow segment-eyebrow">${esc(s.eyebrow)}</p></div><h2>${esc(s.h2)}</h2>${list(s.items)}</article>`).join('')}</div>
     </section>
 
+    <section class="section" id="eigentum">
+      <div class="wrap showcase">
+        <div>${sectionHead(t.ownership)}
+          <ul class="points">${t.ownership.items.map(([h, p]) => `<li><strong>${esc(h)}</strong><span>${esc(p)}</span></li>`).join('')}</ul>
+        </div>
+        <figure class="screenshot">
+          <picture>
+            <source srcset="/assets/screens/ownership-control.webp" type="image/webp">
+            <img src="/assets/screens/ownership-control.jpg" width="800" height="499" loading="lazy" decoding="async" alt="${esc(t.ownership.alt)}">
+          </picture>
+          <figcaption>${esc(t.ownership.caption)}</figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section class="section" id="betrieb">
       <div class="wrap">${sectionHead(t.ops)}
         <div class="grid grid-3">${t.ops.items.map((p) => `<article class="tile${p.featured ? ' plan-featured' : ''}">${tileHead(p.icon, p.h3)}<p class="plan-sub">${esc(p.sub)}</p>${list(p.items)}</article>`).join('')}</div>

@@ -36,6 +36,14 @@ ${t.flow.note}
 
 ${t.segments.map((s) => `## ${s.eyebrow}: ${s.h2}\n\n${bullets(s.items)}`).join('\n\n')}
 
+## ${t.ownership.h2}
+
+${t.ownership.lead}
+
+${t.ownership.items.map(([h, p]) => `- **${h}:** ${p}`).join('\n')}
+
+![${t.ownership.alt}](${SITE.origin}/assets/screens/ownership-control.jpg)
+
 ## ${t.ops.h2}
 
 ${t.ops.items.map((o) => `- **${o.h3}** (${o.sub}): ${o.items.join('; ')}.`).join('\n')}

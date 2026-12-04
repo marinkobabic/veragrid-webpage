@@ -8,6 +8,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.veragrid.ch/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veragrid.ch/"/>
     <image:image><image:loc>https://www.veragrid.ch/assets/og-de.png</image:loc></image:image>
+    <image:image><image:loc>https://www.veragrid.ch/assets/screens/ownership-control.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.veragrid.ch/fr/</loc>
@@ -17,6 +18,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.veragrid.ch/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veragrid.ch/"/>
     <image:image><image:loc>https://www.veragrid.ch/assets/og-fr.png</image:loc></image:image>
+    <image:image><image:loc>https://www.veragrid.ch/assets/screens/ownership-control.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.veragrid.ch/en/</loc>
@@ -26,5 +28,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.veragrid.ch/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veragrid.ch/"/>
     <image:image><image:loc>https://www.veragrid.ch/assets/og-en.png</image:loc></image:image>
+    <image:image><image:loc>https://www.veragrid.ch/assets/screens/ownership-control.jpg</image:loc></image:image>
   </url>
 </urlset>
