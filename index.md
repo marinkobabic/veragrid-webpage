@@ -2,7 +2,7 @@
 
 > Sanktions-, PEP- und Watchlist-Screening für Banken und Unternehmen: Self-Hosting, Private Cloud oder SaaS, mandantenfähig, REST-API, ohne Oracle-Lizenz.
 
-VeraGrid deckt den ganzen Compliance-Weg ab: Namens-Check, Trefferprüfung, Vier-Augen-Freigabe, laufende Überwachung und revisionssicherer Nachweis. Jede Architekturentscheidung bleibt bei Ihnen – Datenbank, Hosting und Mandantenmodell.
+VeraGrid deckt den ganzen Compliance-Weg ab: Namensprüfung, Trefferprüfung, Vier-Augen-Freigabe, laufende Überwachung und revisionssicherer Nachweis. Jede Architekturentscheidung bleibt bei Ihnen – Datenbank, Hosting und Mandantenmodell.
 
 - **2** Datenbanken unterstützt, eine Codebasis
 - **3** Wege, VeraGrid zu betreiben
@@ -27,9 +27,9 @@ Web: https://www.veragrid.ch/ · info@veragrid.ch
 
 ## Vollständige Screening-Abdeckung – und jede Architekturentscheidung bleibt bei Ihnen
 
-### Schneller, steuerbarer Namens-Check
+### Schnelle, steuerbare Namensprüfung
 
-Name, Land und Schwelle eingeben – die Treffer kommen in Sekunden aus dem Suchindex, filterbar nach Person, Firma, Schiff, PEP, Sanktion, Kriminalität und Nationalität. Exakte, phonetische und unscharfe Suche für Namen, Aliasse und schwache Aliasse einzeln steuerbar. Weniger Fehltreffer, kürzere Wartezeit im Onboarding.
+Name eingeben, Schwellenwert (Mindest-Übereinstimmung in Prozent) setzen und bei Bedarf einen Länderbezug wählen – die Treffer kommen in Sekunden aus dem Suchindex, filterbar nach Person, Firma, Schiff, PEP, Sanktion, Kriminalität und Nationalität. Exakte, phonetische und unscharfe Suche für Namen, Aliasse und schwache Aliasse einzeln steuerbar. Weniger Fehltreffer, kürzere Wartezeit im Onboarding.
 
 ### Keine Datenbank-Bindung
 
@@ -72,7 +72,7 @@ Wird ein externer KI-Anbieter genutzt, gehen Personendaten und lizenzierte Inhal
 
 ## Eine Plattform für den ganzen Screening-Lebenszyklus
 
-1. **Prüfen:** Einzelprüfung, Namens-Check oder Massenprüfung ganzer Bestände per Datei-Upload.
+1. **Prüfen:** Einzelprüfung, Namensprüfung oder Massenprüfung ganzer Bestände per Datei-Upload.
 2. **Untersuchen:** Treffer mit Profil, Risiko-Spinnendiagramm (fünf Indikatoren) und Beziehungsnetzwerk vergleichen.
 3. **Entscheiden:** Treffer begründet auflösen, Belege anhängen. Empfehlung und Freigabe durch verschiedene Personen – vom System erzwungen.
 4. **Überwachen:** Bestandskunden und Partner laufend gegen neue Listenstände prüfen; Änderungen erscheinen als Alarm mit Vorher und Nachher.
@@ -132,7 +132,7 @@ In beiden Modellen liegen die Inhalte der Datenanbieter in einer eigenen Datenba
 
 Prüfen Sie direkt aus Kontoeröffnung, Lieferanten-Onboarding oder einer nächtlichen Bestandsprüfung. Die Ergebnisse durchlaufen denselben Fall-, Freigabe- und Audit-Prozess wie manuelle Prüfungen – und Status gehen nachvollziehbar an Ihre Systeme zurück.
 
-- Namens-Check mit Schwelle, Land, Sensitivität und Filtern
+- Namensprüfung mit Schwellenwert, Länderbezug, Suchempfindlichkeit und Filtern
 - Screening-Läufe für erfasste Parteien starten und abfragen
 - Massenprüfung per CSV-Upload mit Status je Auftrag
 - Trefferentscheid inklusive Begründung und Beleg
@@ -158,7 +158,7 @@ Automatische Abholung per HTTPS oder SFTP, Voll- und Änderungsdateien nach Zeit
 | Betrieb | Installation im eigenen Rechenzentrum | Self-Hosting, Private Cloud oder SaaS – dieselben Images |
 | Datenbank | Häufig Oracle als Voraussetzung | PostgreSQL (Open Source); Oracle unterstützt |
 | Mandanten | Eine Installation pro Institut | Gemeinsame Datenbank oder eigene Datenbank pro Organisation |
-| Namens-Check | Feste Suchlogik | Exakte, phonetische und unscharfe Suche, je Namensart steuerbar |
+| Namensprüfung | Feste Suchlogik | Exakte, phonetische und unscharfe Suche, je Namensart steuerbar |
 | Einführung | Schnittstellenprojekt pro Kunde | REST-API und Massenimport ab dem ersten Tag |
 | Anmeldung | Benutzername und Passwort | Passkeys (FIDO2) oder Passwort mit zweitem Faktor |
 | Nachweis | Protokolle je Modul | Ein Audit-Trail, Prüfzertifikate, Stand zum Entscheidungszeitpunkt |
@@ -182,6 +182,7 @@ Die linke Spalte beschreibt typische Merkmale klassischer Installationen, nicht 
 - **Vier-Augen-Prinzip:** Eine Person empfiehlt eine Entscheidung, eine zweite, unabhängige Person gibt sie frei.
 - **Laufende Überwachung:** Bestehende Kunden und Partner werden automatisch erneut geprüft, sobald sich Listen oder Profile ändern.
 - **Mandantenfähigkeit:** Mehrere Organisationen nutzen dieselbe Installation, ihre Daten bleiben aber strikt voneinander getrennt.
+- **Schwellenwert:** Mindest-Übereinstimmung in Prozent, ab der ein Profil als möglicher Treffer angezeigt wird. Ein Länderbezug erhöht die Übereinstimmung, ergibt allein aber nie einen Treffer.
 
 ## Häufige Fragen
 
@@ -207,11 +208,11 @@ Ja, in zwei Modellen: eine gemeinsame Datenbank, in der jeder Datensatz die Mand
 
 ### Gibt es eine API?
 
-Ja. VeraGrid bietet eine REST-API für Namens-Check, Screening-Läufe, Massenprüfung per Datei und Trefferentscheide. Die Weboberfläche nutzt selbst dieselbe API, daher ist alles, was in der Oberfläche geht, auch per Schnittstelle möglich.
+Ja. VeraGrid bietet eine REST-API für Namensprüfung, Screening-Läufe, Massenprüfung per Datei und Trefferentscheide. Die Weboberfläche nutzt selbst dieselbe API, daher ist alles, was in der Oberfläche geht, auch per Schnittstelle möglich.
 
 ### Wie werden Fehltreffer reduziert?
 
-Für vollständige Namen, Aliasse und schwache Aliasse lässt sich jeweils festlegen, ob exakt, phonetisch oder unscharf gesucht wird. Dazu kommen Schwelle, Sensitivität, Länderbezug und Filter.
+Für vollständige Namen, Aliasse und schwache Aliasse lässt sich jeweils festlegen, ob exakt, phonetisch oder unscharf gesucht wird. Dazu kommen der Schwellenwert (Mindest-Übereinstimmung in Prozent), die Suchempfindlichkeit, ein Länderbezug und Filter.
 
 ### Welche Datenquellen werden unterstützt?
 

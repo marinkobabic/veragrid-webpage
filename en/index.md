@@ -29,7 +29,7 @@ Web: https://www.veragrid.ch/en/ · info@veragrid.ch
 
 ### Fast, tunable name check
 
-Enter name, country and threshold – hits come from the search index in seconds, filterable by individual, company, vessel, PEP, sanction, crime and nationality. Exact, phonetic and fuzzy matching can be set separately for names, aliases and weak aliases. Fewer false positives, shorter onboarding times.
+Enter a name, set the threshold (minimum match in per cent) and, if needed, a country reference – hits come from the search index in seconds, filterable by individual, company, vessel, PEP, sanction, crime and nationality. Exact, phonetic and fuzzy matching can be set separately for names, aliases and weak aliases. Fewer false positives, shorter onboarding times.
 
 ### No database lock-in
 
@@ -132,7 +132,7 @@ In both models provider content lives in its own database, separate from custome
 
 Screen directly from account opening, supplier onboarding or a nightly portfolio run. Results follow the same case, approval and audit process as manual checks – and statuses flow traceably back to your systems.
 
-- Name check with threshold, country, sensitivity and filters
+- Name check with threshold, country reference, search sensitivity and filters
 - Start and query screening runs for registered parties
 - Bulk screening by CSV upload with status per job
 - Match decisions including reason and evidence
@@ -182,6 +182,7 @@ The left column describes typical traits of traditional installations, not a spe
 - **Four-eyes principle:** One person recommends a decision, a second, independent person approves it.
 - **Ongoing monitoring:** Existing customers and partners are re-screened automatically whenever lists or profiles change.
 - **Multi-tenancy:** Several organisations use the same installation while their data stays strictly separated.
+- **Threshold:** Minimum match in per cent from which a profile is shown as a possible hit. A country reference raises the match but never creates a hit on its own.
 
 ## Frequently asked questions
 
@@ -211,7 +212,7 @@ Yes. VeraGrid offers a REST API for name check, screening runs, bulk screening b
 
 ### How are false positives reduced?
 
-For full names, aliases and weak aliases you set separately whether matching is exact, phonetic or fuzzy. Threshold, sensitivity, country reference and filters come on top.
+For full names, aliases and weak aliases you set separately whether matching is exact, phonetic or fuzzy. The threshold (minimum match in per cent), search sensitivity, a country reference and filters come on top.
 
 ### Which data sources are supported?
 

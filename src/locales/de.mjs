@@ -16,14 +16,14 @@ export default {
   hero: {
     eyebrow: 'Sanktionen · PEP · Watchlists · Adverse Media',
     h1: 'Sanktions- und PEP-Screening, das sich Ihrer Infrastruktur anpasst – nicht umgekehrt.',
-    lead: 'VeraGrid deckt den ganzen Compliance-Weg ab: Namens-Check, Trefferprüfung, Vier-Augen-Freigabe, laufende Überwachung und revisionssicherer Nachweis. Jede Architekturentscheidung bleibt bei Ihnen – Datenbank, Hosting und Mandantenmodell.',
+    lead: 'VeraGrid deckt den ganzen Compliance-Weg ab: Namensprüfung, Trefferprüfung, Vier-Augen-Freigabe, laufende Überwachung und revisionssicherer Nachweis. Jede Architekturentscheidung bleibt bei Ihnen – Datenbank, Hosting und Mandantenmodell.',
     cta: 'Demo anfragen',
     cta2: 'Ihr Nutzen',
     points: ['Self-Hosting, Private Cloud oder SaaS', 'PostgreSQL, Oracle unterstützt', 'REST-API für Ihre Kernsysteme', 'Optionaler KI-Assistent'],
     mock: {
-      aria: 'Illustration eines Namens-Checks',
-      label: 'Namens-Check',
-      filters: ['Land: RU', 'Schwelle 85', 'Phonetisch + unscharf'],
+      aria: 'Illustration einer Namensprüfung',
+      label: 'Namensprüfung',
+      filters: ['Länderbezug: RU', 'Schwellenwert 85 %', 'Suchempfindlichkeit 90'],
       hits: [['red', 'Sanktion', 'Ivan Petrov', 97], ['amber', 'PEP', 'Iwan Petrow', 91], ['grey', 'Schwacher Alias', 'I. Petroff', 86]],
       caption: 'Illustration – Treffer, Kategorien und Score stammen aus den lizenzierten Anbieterdaten.',
     },
@@ -53,8 +53,8 @@ export default {
     h2: 'Vollständige Screening-Abdeckung – und jede Architekturentscheidung bleibt bei Ihnen',
     items: [
       {
-        icon: 'search', h3: 'Schneller, steuerbarer Namens-Check',
-        p: 'Name, Land und Schwelle eingeben – die Treffer kommen in Sekunden aus dem Suchindex, filterbar nach Person, Firma, Schiff, PEP, Sanktion, Kriminalität und Nationalität. Exakte, phonetische und unscharfe Suche für Namen, Aliasse und schwache Aliasse einzeln steuerbar.',
+        icon: 'search', h3: 'Schnelle, steuerbare Namensprüfung',
+        p: 'Name eingeben, Schwellenwert (Mindest-Übereinstimmung in Prozent) setzen und bei Bedarf einen Länderbezug wählen – die Treffer kommen in Sekunden aus dem Suchindex, filterbar nach Person, Firma, Schiff, PEP, Sanktion, Kriminalität und Nationalität. Exakte, phonetische und unscharfe Suche für Namen, Aliasse und schwache Aliasse einzeln steuerbar.',
         benefit: 'Weniger Fehltreffer, kürzere Wartezeit im Onboarding.',
       },
       {
@@ -102,7 +102,7 @@ export default {
     eyebrow: 'Durchgehender Ablauf',
     h2: 'Eine Plattform für den ganzen Screening-Lebenszyklus',
     items: [
-      ['Prüfen', 'Einzelprüfung, Namens-Check oder Massenprüfung ganzer Bestände per Datei-Upload.'],
+      ['Prüfen', 'Einzelprüfung, Namensprüfung oder Massenprüfung ganzer Bestände per Datei-Upload.'],
       ['Untersuchen', 'Treffer mit Profil, Risiko-Spinnendiagramm (fünf Indikatoren) und Beziehungsnetzwerk vergleichen.'],
       ['Entscheiden', 'Treffer begründet auflösen, Belege anhängen. Empfehlung und Freigabe durch verschiedene Personen – vom System erzwungen.'],
       ['Überwachen', 'Bestandskunden und Partner laufend gegen neue Listenstände prüfen; Änderungen erscheinen als Alarm mit Vorher und Nachher.'],
@@ -184,8 +184,8 @@ export default {
     eyebrow: 'Integration',
     h2: 'VeraGrid fügt sich in Ihre Landschaft ein, statt sie zu ersetzen',
     p: 'Prüfen Sie direkt aus Kontoeröffnung, Lieferanten-Onboarding oder einer nächtlichen Bestandsprüfung. Die Ergebnisse durchlaufen denselben Fall-, Freigabe- und Audit-Prozess wie manuelle Prüfungen – und Status gehen nachvollziehbar an Ihre Systeme zurück.',
-    items: ['Namens-Check mit Schwelle, Land, Sensitivität und Filtern', 'Screening-Läufe für erfasste Parteien starten und abfragen', 'Massenprüfung per CSV-Upload mit Status je Auftrag', 'Trefferentscheid inklusive Begründung und Beleg'],
-    codeLabel: 'Beispielaufruf der Namens-Check-API',
+    items: ['Namensprüfung mit Schwellenwert, Länderbezug, Suchempfindlichkeit und Filtern', 'Screening-Läufe für erfasste Parteien starten und abfragen', 'Massenprüfung per CSV-Upload mit Status je Auftrag', 'Trefferentscheid inklusive Begründung und Beleg'],
+    codeLabel: 'Beispielaufruf der API für die Namensprüfung',
   },
   data: {
     eyebrow: 'Daten',
@@ -210,7 +210,7 @@ export default {
       ['Betrieb', 'Installation im eigenen Rechenzentrum', 'Self-Hosting, Private Cloud oder SaaS – dieselben Images'],
       ['Datenbank', 'Häufig Oracle als Voraussetzung', 'PostgreSQL (Open Source); Oracle unterstützt'],
       ['Mandanten', 'Eine Installation pro Institut', 'Gemeinsame Datenbank oder eigene Datenbank pro Organisation'],
-      ['Namens-Check', 'Feste Suchlogik', 'Exakte, phonetische und unscharfe Suche, je Namensart steuerbar'],
+      ['Namensprüfung', 'Feste Suchlogik', 'Exakte, phonetische und unscharfe Suche, je Namensart steuerbar'],
       ['Einführung', 'Schnittstellenprojekt pro Kunde', 'REST-API und Massenimport ab dem ersten Tag'],
       ['Anmeldung', 'Benutzername und Passwort', 'Passkeys (FIDO2) oder Passwort mit zweitem Faktor'],
       ['Nachweis', 'Protokolle je Modul', 'Ein Audit-Trail, Prüfzertifikate, Stand zum Entscheidungszeitpunkt'],
@@ -240,6 +240,7 @@ export default {
       ['Vier-Augen-Prinzip', 'Eine Person empfiehlt eine Entscheidung, eine zweite, unabhängige Person gibt sie frei.'],
       ['Laufende Überwachung', 'Bestehende Kunden und Partner werden automatisch erneut geprüft, sobald sich Listen oder Profile ändern.'],
       ['Mandantenfähigkeit', 'Mehrere Organisationen nutzen dieselbe Installation, ihre Daten bleiben aber strikt voneinander getrennt.'],
+      ['Schwellenwert', 'Mindest-Übereinstimmung in Prozent, ab der ein Profil als möglicher Treffer angezeigt wird. Ein Länderbezug erhöht die Übereinstimmung, ergibt allein aber nie einen Treffer.'],
     ],
   },
   faq: {
@@ -251,8 +252,8 @@ export default {
       ['Kann VeraGrid in der Cloud und im eigenen Rechenzentrum betrieben werden?', 'Ja. VeraGrid läuft im eigenen Rechenzentrum bzw. auf Kubernetes (Helm-Chart inklusive), in Ihrer Private Cloud oder als Managed SaaS. Alle drei Varianten nutzen dieselben Container-Images; ein späterer Wechsel von SaaS zu Self-Hosting ist möglich.'],
       ['Braucht VeraGrid eine Oracle-Datenbank?', 'Nein. Standard ist PostgreSQL, Open Source ohne Lizenzkosten. Oracle Database 19c+ wird für Häuser unterstützt, in denen es Standard ist, ist aber keine Voraussetzung.'],
       ['Ist VeraGrid mandantenfähig?', 'Ja, in zwei Modellen: eine gemeinsame Datenbank, in der jeder Datensatz die Mandantenkennung trägt, oder eine eigene Datenbank mit eigener Login-Rolle pro Organisation. Eine Person kann mehreren Organisationen angehören, arbeitet aber immer sichtbar in genau einer. Konzerne können ihre Gesellschaften als Tochtergesellschaften unter einer Muttergesellschaft führen, je mit eigener oder mit der Datenbank der Mutter.'],
-      ['Gibt es eine API?', 'Ja. VeraGrid bietet eine REST-API für Namens-Check, Screening-Läufe, Massenprüfung per Datei und Trefferentscheide. Die Weboberfläche nutzt selbst dieselbe API, daher ist alles, was in der Oberfläche geht, auch per Schnittstelle möglich.'],
-      ['Wie werden Fehltreffer reduziert?', 'Für vollständige Namen, Aliasse und schwache Aliasse lässt sich jeweils festlegen, ob exakt, phonetisch oder unscharf gesucht wird. Dazu kommen Schwelle, Sensitivität, Länderbezug und Filter.'],
+      ['Gibt es eine API?', 'Ja. VeraGrid bietet eine REST-API für Namensprüfung, Screening-Läufe, Massenprüfung per Datei und Trefferentscheide. Die Weboberfläche nutzt selbst dieselbe API, daher ist alles, was in der Oberfläche geht, auch per Schnittstelle möglich.'],
+      ['Wie werden Fehltreffer reduziert?', 'Für vollständige Namen, Aliasse und schwache Aliasse lässt sich jeweils festlegen, ob exakt, phonetisch oder unscharf gesucht wird. Dazu kommen der Schwellenwert (Mindest-Übereinstimmung in Prozent), die Suchempfindlichkeit, ein Länderbezug und Filter.'],
       ['Welche Datenquellen werden unterstützt?', 'VeraGrid ist anbieterneutral und lädt heute Dow Jones (Watchlist, Adverse Media Entities und State-Owned Companies), LSEG World-Check, dilisense, countryrisk.io sowie öffentliche Länderrisiko-Quellen der Weltbank. Weitere Anbieter werden über einen Adapter angebunden.'],
       ['Können wir von unserer bestehenden Screening-Lösung wechseln?', 'Ja. Kunden- und Partnerbestände lassen sich per Datei als Massenprüfung importieren. So kann VeraGrid parallel zur bisherigen Lösung laufen, bis die Ergebnisse verglichen und abgenommen sind.'],
       ['Welche Sanktionslisten sind abgedeckt?', 'Die Sanktionslisten kommen über die lizenzierten Datenanbieter wie Dow Jones, LSEG World-Check und dilisense. Diese decken die gängigen offiziellen Listen ab, darunter UNO, EU, SECO, OFAC und UK. Welche Listen genau enthalten sind, hängt vom lizenzierten Datenprodukt ab.'],

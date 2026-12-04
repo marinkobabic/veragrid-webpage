@@ -23,7 +23,7 @@ export default {
     mock: {
       aria: 'Illustration of a name check',
       label: 'Name check',
-      filters: ['Country: RU', 'Threshold 85', 'Phonetic + fuzzy'],
+      filters: ['Country reference: RU', 'Threshold 85%', 'Sensitivity 90'],
       hits: [['red', 'Sanction', 'Ivan Petrov', 97], ['amber', 'PEP', 'Iwan Petrow', 91], ['grey', 'Weak alias', 'I. Petroff', 86]],
       caption: 'Illustration – hits, categories and scores come from licensed provider data.',
     },
@@ -54,7 +54,7 @@ export default {
     items: [
       {
         icon: 'search', h3: 'Fast, tunable name check',
-        p: 'Enter name, country and threshold – hits come from the search index in seconds, filterable by individual, company, vessel, PEP, sanction, crime and nationality. Exact, phonetic and fuzzy matching can be set separately for names, aliases and weak aliases.',
+        p: 'Enter a name, set the threshold (minimum match in per cent) and, if needed, a country reference – hits come from the search index in seconds, filterable by individual, company, vessel, PEP, sanction, crime and nationality. Exact, phonetic and fuzzy matching can be set separately for names, aliases and weak aliases.',
         benefit: 'Fewer false positives, shorter onboarding times.',
       },
       {
@@ -184,7 +184,7 @@ export default {
     eyebrow: 'Integration',
     h2: 'VeraGrid fits into your existing landscape instead of replacing it',
     p: 'Screen directly from account opening, supplier onboarding or a nightly portfolio run. Results follow the same case, approval and audit process as manual checks – and statuses flow traceably back to your systems.',
-    items: ['Name check with threshold, country, sensitivity and filters', 'Start and query screening runs for registered parties', 'Bulk screening by CSV upload with status per job', 'Match decisions including reason and evidence'],
+    items: ['Name check with threshold, country reference, search sensitivity and filters', 'Start and query screening runs for registered parties', 'Bulk screening by CSV upload with status per job', 'Match decisions including reason and evidence'],
     codeLabel: 'Sample call of the name-check API',
   },
   data: {
@@ -240,6 +240,7 @@ export default {
       ['Four-eyes principle', 'One person recommends a decision, a second, independent person approves it.'],
       ['Ongoing monitoring', 'Existing customers and partners are re-screened automatically whenever lists or profiles change.'],
       ['Multi-tenancy', 'Several organisations use the same installation while their data stays strictly separated.'],
+      ['Threshold', 'Minimum match in per cent from which a profile is shown as a possible hit. A country reference raises the match but never creates a hit on its own.'],
     ],
   },
   faq: {
@@ -252,7 +253,7 @@ export default {
       ['Does VeraGrid need an Oracle database?', 'No. PostgreSQL is the default, open source with no licence cost. Oracle Database 19c+ is supported for organisations where it is the standard, but it is not required.'],
       ['Is VeraGrid multi-tenant?', 'Yes, in two models: a shared database in which every record carries its tenant id, or a dedicated database with its own login role per organisation. A person can belong to several organisations but always works visibly in exactly one. Corporate groups can run their companies as subcompanies under a parent, each with its own database or the parent’s.'],
       ['Is there an API?', 'Yes. VeraGrid offers a REST API for name check, screening runs, bulk screening by file and match decisions. The web interface itself uses the same API, so everything possible in the interface is also possible through the API.'],
-      ['How are false positives reduced?', 'For full names, aliases and weak aliases you set separately whether matching is exact, phonetic or fuzzy. Threshold, sensitivity, country reference and filters come on top.'],
+      ['How are false positives reduced?', 'For full names, aliases and weak aliases you set separately whether matching is exact, phonetic or fuzzy. The threshold (minimum match in per cent), search sensitivity, a country reference and filters come on top.'],
       ['Which data sources are supported?', 'VeraGrid is provider-neutral and today loads Dow Jones (Watchlist, Adverse Media Entities and State-Owned Companies), LSEG World-Check, dilisense, countryrisk.io and public World Bank country-risk sources. Further providers are connected through an adapter.'],
       ['Can we switch from our current screening solution?', 'Yes. Customer and partner portfolios can be imported by file as bulk screening. VeraGrid can then run in parallel with your current solution until the results have been compared and signed off.'],
       ['Which sanctions lists are covered?', 'Sanctions lists come through licensed data providers such as Dow Jones, LSEG World-Check and dilisense. They cover the common official lists, including the UN, EU, SECO, OFAC and UK. The exact coverage depends on the licensed data product.'],

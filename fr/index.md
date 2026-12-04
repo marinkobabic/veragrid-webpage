@@ -2,7 +2,7 @@
 
 > Filtrage sanctions, PPE et listes de surveillance pour banques et entreprises : auto-hébergé, cloud privé ou SaaS, multi-mandant, API REST, sans Oracle.
 
-VeraGrid couvre tout le parcours de conformité : contrôle de noms, analyse des correspondances, validation selon le principe des quatre yeux, surveillance continue et preuve auditable. Chaque choix d’architecture vous appartient – base de données, hébergement et modèle de mandants.
+VeraGrid couvre tout le parcours de conformité : vérification de nom, analyse des correspondances, validation selon le principe des quatre yeux, surveillance continue et preuve auditable. Chaque choix d’architecture vous appartient – base de données, hébergement et modèle de mandants.
 
 - **2** bases de données prises en charge, un seul code
 - **3** façons d’exploiter VeraGrid
@@ -27,9 +27,9 @@ Web: https://www.veragrid.ch/fr/ · info@veragrid.ch
 
 ## Une couverture de filtrage complète – et chaque choix d’architecture vous revient
 
-### Contrôle de noms rapide et paramétrable
+### Vérification de nom rapide et paramétrable
 
-Saisissez nom, pays et seuil – les correspondances sortent de l’index de recherche en quelques secondes, filtrables par personne, entreprise, navire, PPE, sanction, criminalité et nationalité. Recherche exacte, phonétique et approximative réglable séparément pour les noms, les alias et les alias faibles. Moins de faux positifs, entrée en relation plus rapide.
+Saisissez un nom, fixez le seuil (score minimal en pourcentage) et, si besoin, une référence pays – les correspondances sortent de l’index de recherche en quelques secondes, filtrables par personne, entreprise, navire, PPE, sanction, criminalité et nationalité. Recherche exacte, phonétique et approximative réglable séparément pour les noms, les alias et les alias faibles. Moins de faux positifs, entrée en relation plus rapide.
 
 ### Aucune dépendance à une base de données
 
@@ -72,7 +72,7 @@ Avec un fournisseur d’IA externe, des données personnelles et des contenus so
 
 ## Une plateforme pour tout le cycle de vie du filtrage
 
-1. **Contrôler:** Contrôle individuel, contrôle de noms ou contrôle de masse de portefeuilles entiers par import de fichier.
+1. **Contrôler:** Contrôle individuel, vérification de nom ou contrôle de masse de portefeuilles entiers par import de fichier.
 2. **Analyser:** Comparer la correspondance avec le profil, le diagramme radar du risque (cinq indicateurs) et le réseau de relations.
 3. **Décider:** Résoudre la correspondance avec motif et pièces justificatives. Recommandation et validation par des personnes différentes – imposé par le système.
 4. **Surveiller:** Contrôler en continu clients et partenaires existants face aux nouvelles versions des listes ; les changements apparaissent en alerte avec l’état avant et après.
@@ -132,7 +132,7 @@ Dans les deux modèles, les contenus des fournisseurs se trouvent dans une base 
 
 Contrôlez directement depuis l’ouverture de compte, l’intégration d’un fournisseur ou un contrôle nocturne du portefeuille. Les résultats suivent le même processus de dossier, de validation et d’audit que les contrôles manuels – et les statuts reviennent de façon traçable vers vos systèmes.
 
-- Contrôle de noms avec seuil, pays, sensibilité et filtres
+- Vérification de nom avec seuil, référence pays, sensibilité de la recherche et filtres
 - Lancer et consulter les filtrages des parties enregistrées
 - Contrôle de masse par import CSV avec statut par tâche
 - Décision sur une correspondance avec motif et pièce justificative
@@ -158,7 +158,7 @@ Récupération automatique par HTTPS ou SFTP, fichiers complets et différentiel
 | Exploitation | Installation dans votre propre centre de données | Auto-hébergement, cloud privé ou SaaS – les mêmes images |
 | Base de données | Souvent Oracle comme prérequis | PostgreSQL (open source) ; Oracle pris en charge |
 | Mandants | Une installation par établissement | Base partagée ou une base par organisation |
-| Contrôle de noms | Logique de recherche figée | Recherche exacte, phonétique et approximative, réglable par type de nom |
+| Vérification de nom | Logique de recherche figée | Recherche exacte, phonétique et approximative, réglable par type de nom |
 | Mise en service | Projet d’interface par client | API REST et import de masse dès le premier jour |
 | Connexion | Identifiant et mot de passe | Passkeys (FIDO2) ou mot de passe avec second facteur |
 | Preuve | Journaux par module | Une piste d’audit, certificats de contrôle, état au moment de la décision |
@@ -182,6 +182,7 @@ La colonne de gauche décrit des caractéristiques typiques d’installations cl
 - **Principe des quatre yeux:** Une personne recommande une décision, une seconde personne indépendante la valide.
 - **Surveillance continue:** Les clients et partenaires existants sont recontrôlés automatiquement dès que les listes ou les profils changent.
 - **Multi-mandant:** Plusieurs organisations utilisent la même installation, mais leurs données restent strictement séparées.
+- **Seuil:** Score minimal en pourcentage à partir duquel un profil est affiché comme correspondance possible. Une référence pays augmente le score, mais ne crée jamais à elle seule une correspondance.
 
 ## Questions fréquentes
 
@@ -207,11 +208,11 @@ Oui, selon deux modèles : une base partagée dans laquelle chaque enregistremen
 
 ### Existe-t-il une API ?
 
-Oui. VeraGrid propose une API REST pour le contrôle de noms, les filtrages, le contrôle de masse par fichier et les décisions sur les correspondances. L’interface web utilise elle-même cette API : tout ce qui est possible dans l’interface l’est aussi par l’API.
+Oui. VeraGrid propose une API REST pour la vérification de nom, les filtrages, le contrôle de masse par fichier et les décisions sur les correspondances. L’interface web utilise elle-même cette API : tout ce qui est possible dans l’interface l’est aussi par l’API.
 
 ### Comment les faux positifs sont-ils réduits ?
 
-Pour les noms complets, les alias et les alias faibles, vous définissez séparément si la recherche est exacte, phonétique ou approximative. S’y ajoutent seuil, sensibilité, référence pays et filtres.
+Pour les noms complets, les alias et les alias faibles, vous définissez séparément si la recherche est exacte, phonétique ou approximative. S’y ajoutent le seuil (score minimal en pourcentage), la sensibilité de la recherche, une référence pays et des filtres.
 
 ### Quelles sources de données sont prises en charge ?
 

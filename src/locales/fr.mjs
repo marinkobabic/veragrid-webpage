@@ -16,14 +16,14 @@ export default {
   hero: {
     eyebrow: 'Sanctions · PPE · Listes de surveillance · Médias défavorables',
     h1: 'Un filtrage sanctions et PPE qui s’adapte à votre infrastructure – et non l’inverse.',
-    lead: 'VeraGrid couvre tout le parcours de conformité : contrôle de noms, analyse des correspondances, validation selon le principe des quatre yeux, surveillance continue et preuve auditable. Chaque choix d’architecture vous appartient – base de données, hébergement et modèle de mandants.',
+    lead: 'VeraGrid couvre tout le parcours de conformité : vérification de nom, analyse des correspondances, validation selon le principe des quatre yeux, surveillance continue et preuve auditable. Chaque choix d’architecture vous appartient – base de données, hébergement et modèle de mandants.',
     cta: 'Demander une démo',
     cta2: 'Vos bénéfices',
     points: ['Auto-hébergement, cloud privé ou SaaS', 'PostgreSQL, Oracle pris en charge', 'API REST pour vos systèmes centraux', 'Assistant IA optionnel'],
     mock: {
-      aria: 'Illustration d’un contrôle de noms',
-      label: 'Contrôle de noms',
-      filters: ['Pays : RU', 'Seuil 85', 'Phonétique + approximatif'],
+      aria: 'Illustration d’une vérification de nom',
+      label: 'Vérification de nom',
+      filters: ['Référence pays : RU', 'Seuil 85 %', 'Sensibilité 90'],
       hits: [['red', 'Sanction', 'Ivan Petrov', 97], ['amber', 'PPE', 'Iwan Petrow', 91], ['grey', 'Alias faible', 'I. Petroff', 86]],
       caption: 'Illustration – correspondances, catégories et score proviennent des données sous licence des fournisseurs.',
     },
@@ -53,8 +53,8 @@ export default {
     h2: 'Une couverture de filtrage complète – et chaque choix d’architecture vous revient',
     items: [
       {
-        icon: 'search', h3: 'Contrôle de noms rapide et paramétrable',
-        p: 'Saisissez nom, pays et seuil – les correspondances sortent de l’index de recherche en quelques secondes, filtrables par personne, entreprise, navire, PPE, sanction, criminalité et nationalité. Recherche exacte, phonétique et approximative réglable séparément pour les noms, les alias et les alias faibles.',
+        icon: 'search', h3: 'Vérification de nom rapide et paramétrable',
+        p: 'Saisissez un nom, fixez le seuil (score minimal en pourcentage) et, si besoin, une référence pays – les correspondances sortent de l’index de recherche en quelques secondes, filtrables par personne, entreprise, navire, PPE, sanction, criminalité et nationalité. Recherche exacte, phonétique et approximative réglable séparément pour les noms, les alias et les alias faibles.',
         benefit: 'Moins de faux positifs, entrée en relation plus rapide.',
       },
       {
@@ -102,7 +102,7 @@ export default {
     eyebrow: 'Processus de bout en bout',
     h2: 'Une plateforme pour tout le cycle de vie du filtrage',
     items: [
-      ['Contrôler', 'Contrôle individuel, contrôle de noms ou contrôle de masse de portefeuilles entiers par import de fichier.'],
+      ['Contrôler', 'Contrôle individuel, vérification de nom ou contrôle de masse de portefeuilles entiers par import de fichier.'],
       ['Analyser', 'Comparer la correspondance avec le profil, le diagramme radar du risque (cinq indicateurs) et le réseau de relations.'],
       ['Décider', 'Résoudre la correspondance avec motif et pièces justificatives. Recommandation et validation par des personnes différentes – imposé par le système.'],
       ['Surveiller', 'Contrôler en continu clients et partenaires existants face aux nouvelles versions des listes ; les changements apparaissent en alerte avec l’état avant et après.'],
@@ -184,8 +184,8 @@ export default {
     eyebrow: 'Intégration',
     h2: 'VeraGrid s’intègre à votre paysage existant au lieu de le remplacer',
     p: 'Contrôlez directement depuis l’ouverture de compte, l’intégration d’un fournisseur ou un contrôle nocturne du portefeuille. Les résultats suivent le même processus de dossier, de validation et d’audit que les contrôles manuels – et les statuts reviennent de façon traçable vers vos systèmes.',
-    items: ['Contrôle de noms avec seuil, pays, sensibilité et filtres', 'Lancer et consulter les filtrages des parties enregistrées', 'Contrôle de masse par import CSV avec statut par tâche', 'Décision sur une correspondance avec motif et pièce justificative'],
-    codeLabel: 'Exemple d’appel de l’API de contrôle de noms',
+    items: ['Vérification de nom avec seuil, référence pays, sensibilité de la recherche et filtres', 'Lancer et consulter les filtrages des parties enregistrées', 'Contrôle de masse par import CSV avec statut par tâche', 'Décision sur une correspondance avec motif et pièce justificative'],
+    codeLabel: 'Exemple d’appel de l’API de vérification de nom',
   },
   data: {
     eyebrow: 'Données',
@@ -210,7 +210,7 @@ export default {
       ['Exploitation', 'Installation dans votre propre centre de données', 'Auto-hébergement, cloud privé ou SaaS – les mêmes images'],
       ['Base de données', 'Souvent Oracle comme prérequis', 'PostgreSQL (open source) ; Oracle pris en charge'],
       ['Mandants', 'Une installation par établissement', 'Base partagée ou une base par organisation'],
-      ['Contrôle de noms', 'Logique de recherche figée', 'Recherche exacte, phonétique et approximative, réglable par type de nom'],
+      ['Vérification de nom', 'Logique de recherche figée', 'Recherche exacte, phonétique et approximative, réglable par type de nom'],
       ['Mise en service', 'Projet d’interface par client', 'API REST et import de masse dès le premier jour'],
       ['Connexion', 'Identifiant et mot de passe', 'Passkeys (FIDO2) ou mot de passe avec second facteur'],
       ['Preuve', 'Journaux par module', 'Une piste d’audit, certificats de contrôle, état au moment de la décision'],
@@ -240,6 +240,7 @@ export default {
       ['Principe des quatre yeux', 'Une personne recommande une décision, une seconde personne indépendante la valide.'],
       ['Surveillance continue', 'Les clients et partenaires existants sont recontrôlés automatiquement dès que les listes ou les profils changent.'],
       ['Multi-mandant', 'Plusieurs organisations utilisent la même installation, mais leurs données restent strictement séparées.'],
+      ['Seuil', 'Score minimal en pourcentage à partir duquel un profil est affiché comme correspondance possible. Une référence pays augmente le score, mais ne crée jamais à elle seule une correspondance.'],
     ],
   },
   faq: {
@@ -251,8 +252,8 @@ export default {
       ['VeraGrid peut-il être exploité dans le cloud et dans notre propre centre de données ?', 'Oui. VeraGrid fonctionne dans votre centre de données ou sur Kubernetes (chart Helm inclus), dans votre cloud privé ou en SaaS géré. Les trois variantes utilisent les mêmes images de conteneurs ; un passage ultérieur du SaaS à l’auto-hébergement est possible.'],
       ['VeraGrid nécessite-t-il une base de données Oracle ?', 'Non. PostgreSQL est la base par défaut, open source et sans coût de licence. Oracle Database 19c+ est pris en charge pour les établissements où il est la norme, mais n’est pas requis.'],
       ['VeraGrid est-il multi-mandant ?', 'Oui, selon deux modèles : une base partagée dans laquelle chaque enregistrement porte l’identifiant du mandant, ou une base dédiée avec son propre rôle de connexion par organisation. Une personne peut appartenir à plusieurs organisations mais travaille toujours de façon visible dans une seule. Les groupes peuvent gérer leurs sociétés comme filiales d’une société mère, chacune avec sa propre base ou celle de la société mère.'],
-      ['Existe-t-il une API ?', 'Oui. VeraGrid propose une API REST pour le contrôle de noms, les filtrages, le contrôle de masse par fichier et les décisions sur les correspondances. L’interface web utilise elle-même cette API : tout ce qui est possible dans l’interface l’est aussi par l’API.'],
-      ['Comment les faux positifs sont-ils réduits ?', 'Pour les noms complets, les alias et les alias faibles, vous définissez séparément si la recherche est exacte, phonétique ou approximative. S’y ajoutent seuil, sensibilité, référence pays et filtres.'],
+      ['Existe-t-il une API ?', 'Oui. VeraGrid propose une API REST pour la vérification de nom, les filtrages, le contrôle de masse par fichier et les décisions sur les correspondances. L’interface web utilise elle-même cette API : tout ce qui est possible dans l’interface l’est aussi par l’API.'],
+      ['Comment les faux positifs sont-ils réduits ?', 'Pour les noms complets, les alias et les alias faibles, vous définissez séparément si la recherche est exacte, phonétique ou approximative. S’y ajoutent le seuil (score minimal en pourcentage), la sensibilité de la recherche, une référence pays et des filtres.'],
       ['Quelles sources de données sont prises en charge ?', 'VeraGrid est neutre vis-à-vis des fournisseurs et charge aujourd’hui Dow Jones (Watchlist, Adverse Media Entities et State-Owned Companies), LSEG World-Check, dilisense, countryrisk.io ainsi que des sources publiques de risque pays de la Banque mondiale. D’autres fournisseurs sont raccordés via un adaptateur.'],
       ['Pouvons-nous migrer depuis notre solution de filtrage actuelle ?', 'Oui. Les portefeuilles clients et partenaires peuvent être importés par fichier en contrôle de masse. VeraGrid peut ainsi fonctionner en parallèle de la solution actuelle jusqu’à ce que les résultats soient comparés et validés.'],
       ['Quelles listes de sanctions sont couvertes ?', 'Les listes de sanctions proviennent des fournisseurs de données sous licence tels que Dow Jones, LSEG World-Check et dilisense. Ils couvrent les listes officielles usuelles, dont celles de l’ONU, de l’UE, du SECO, de l’OFAC et du Royaume-Uni. La couverture exacte dépend du produit de données sous licence.'],
