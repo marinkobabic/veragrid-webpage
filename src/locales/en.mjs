@@ -11,7 +11,7 @@ export default {
   },
   nav: {
     skip: 'Skip to content', home: 'VeraGrid home', label: 'Main navigation', language: 'Choose language',
-    value: 'Benefits', flow: 'Workflow', ops: 'Deployment', api: 'API', compare: 'Comparison', faq: 'FAQ', demo: 'Request a demo',
+    value: 'Benefits', flow: 'Workflow', ops: 'Deployment', api: 'API', compare: 'Comparison', ai: 'AI', faq: 'FAQ', demo: 'Request a demo',
   },
   hero: {
     eyebrow: 'Sanctions · PEP · Watchlists · Adverse media',
@@ -19,7 +19,7 @@ export default {
     lead: 'VeraGrid covers the whole compliance path: name check, match review, four-eyes approval, ongoing monitoring and audit-proof evidence. Every architecture decision stays with you – database, hosting and tenancy model.',
     cta: 'Request a demo',
     cta2: 'Your benefits',
-    points: ['Self-hosted, private cloud or SaaS', 'PostgreSQL, Oracle supported', 'REST API for your core systems'],
+    points: ['Self-hosted, private cloud or SaaS', 'PostgreSQL, Oracle supported', 'REST API for your core systems', 'Optional AI assistant'],
     mock: {
       aria: 'Illustration of a name check',
       label: 'Name check',
@@ -27,7 +27,7 @@ export default {
       hits: [['red', 'Sanction', 'Ivan Petrov', 97], ['amber', 'PEP', 'Iwan Petrow', 91], ['grey', 'Weak alias', 'I. Petroff', 86]],
       caption: 'Illustration – hits, categories and scores come from licensed provider data.',
     },
-    stats: [['2', 'databases supported, one codebase'], ['3', 'ways to run VeraGrid'], ['2', 'tenancy models to choose from'], ['5', 'content sources connected today']],
+    stats: [['2', 'databases supported, one codebase'], ['3', 'ways to run VeraGrid'], ['2', 'tenancy models to choose from'], ['5', 'data providers with seven feeds connected']],
   },
   pain: {
     h2: 'Screening platforms often force trade-offs that compliance and IT teams should not have to accept',
@@ -83,6 +83,20 @@ export default {
         benefit: 'Answers for auditors and supervisors at the push of a button.',
       },
     ],
+  },
+  ai: {
+    eyebrow: 'AI assistant – optional',
+    h2: 'AI is built in, but optional: you decide whether, where and with which model',
+    lead: 'The AI assistant is off by default. It is switched on per organisation, with a shared or an own provider – any OpenAI-compatible service, including a model running in your own data centre. VeraGrid works fully without AI.',
+    items: [
+      ['search', 'Find and understand', 'Ask in plain language: “Which hits have been waiting for more than a week?” – the assistant searches the records you may access and explains what it finds.'],
+      ['document', 'Explain processes', 'How does approval work, which permission does a step need, what may only a person do? Answers right in the application instead of a manual.'],
+      ['arrows', 'Context of the open screen', 'The assistant knows the open screen, record and active filters, opens any screen you may open and prepares routine tasks – by voice too.'],
+      ['clipboard', 'Clear false positives faster', 'Obvious false positives are pre-sorted by fixed, documented rules – not by the model. The analyst approves the list; every hit gets its own rationale and audit entry.'],
+    ],
+    guardTitle: 'Guardrails the system enforces',
+    guard: ['The assistant has exactly your rights – no more', 'Every change runs only after you confirm it, and is logged', 'Match decisions, recommendations, approvals, policies and permissions stay with people', 'An incomplete check is never presented as clean', 'Daily and volume limits per organisation'],
+    note: 'With an external AI provider, personal data and licensed content are sent to that provider. Data processing and licences are therefore settled before switching it on – or you run the model yourself.',
   },
   flow: {
     eyebrow: 'End-to-end workflow',
@@ -165,9 +179,18 @@ export default {
   },
   data: {
     eyebrow: 'Data',
-    h2: 'Provider-neutral content and reproducible decisions',
-    lead: 'Bring the watchlist and PEP data you license. Every version is kept, the search index serves fast screening. A new provider is a new adapter – screens and rules stay untouched.',
-    items: ['Dow Jones (3 feeds)', 'LSEG World-Check', 'dilisense', 'countryrisk.io', 'Public lists'],
+    h2: 'Supported data sources – provider-neutral and reproducible',
+    lead: 'You license the data directly from the provider of your choice; VeraGrid loads it, keeps every version and searches it in the index. A new provider is a new adapter – screens and rules stay untouched.',
+    items: [
+      ['Dow Jones Watchlist', 'Sanctions, PEPs with family members and close associates, other official lists and relationships between profiles.'],
+      ['Dow Jones Adverse Media Entities', 'Companies with negative news coverage, for example on corruption, fraud or environmental offences.'],
+      ['Dow Jones State-Owned Companies', 'State-linked companies with details on state ownership and control.'],
+      ['LSEG World-Check', 'Sanctions, PEPs, other official lists and adverse media, including native-script names and links between people and companies.'],
+      ['dilisense', 'Consolidated sanctions, PEP and debarment lists.'],
+      ['countryrisk.io', 'AML risk score per country for country-risk assessment.'],
+      ['Public sources', 'World Bank governance indicators and official country lists as a freely available basis for country risk.'],
+    ],
+    delivery: 'Automatic retrieval over HTTPS or SFTP, full and delta files on a schedule. Corrections create new versions, so every record can be read as it was on a given date.',
   },
   compare: {
     eyebrow: 'Comparison',
@@ -220,11 +243,12 @@ export default {
       ['Is VeraGrid multi-tenant?', 'Yes, in two models: a shared database in which every record carries its tenant id, or a dedicated database with its own login role per organisation. A person can belong to several organisations but always works visibly in exactly one.'],
       ['Is there an API?', 'Yes. VeraGrid offers a REST API for name check, screening runs, bulk screening by file and match decisions. The web interface itself uses the same API, so everything possible in the interface is also possible through the API.'],
       ['How are false positives reduced?', 'For full names, aliases and weak aliases you set separately whether matching is exact, phonetic or fuzzy. Threshold, sensitivity, country reference and filters come on top.'],
-      ['Which data sources are supported?', 'VeraGrid is provider-neutral and today loads Dow Jones (three feeds), LSEG World-Check, dilisense, countryrisk.io and public lists. Further providers are connected through an adapter.'],
+      ['Which data sources are supported?', 'VeraGrid is provider-neutral and today loads Dow Jones (Watchlist, Adverse Media Entities and State-Owned Companies), LSEG World-Check, dilisense, countryrisk.io and public World Bank country-risk sources. Further providers are connected through an adapter.'],
       ['Can we switch from our current screening solution?', 'Yes. Customer and partner portfolios can be imported by file as bulk screening. VeraGrid can then run in parallel with your current solution until the results have been compared and signed off.'],
       ['Which sanctions lists are covered?', 'Sanctions lists come through licensed data providers such as Dow Jones, LSEG World-Check and dilisense. They cover the common official lists, including the UN, EU, SECO, OFAC and UK. The exact coverage depends on the licensed data product.'],
       ['How does ongoing monitoring work?', 'Customers and partners in the portfolio are screened against every new list version. New or changed hits appear as alerts showing before and after in the responsible person’s work queue, and are reviewed and approved like any other hit.'],
       ['Where is our data stored?', 'You decide: when self-hosted, all data stays in your data centre; in a private cloud, in your cloud account and region. With managed SaaS we operate VeraGrid for you. In every model, customer data is kept separate from provider content.'],
+      ['Does VeraGrid use artificial intelligence?', 'Yes, as an optional AI assistant. It is off by default and switched on per organisation, with an OpenAI-compatible provider of your choice, including a self-hosted model. It helps find, explain and prepare, has exactly the rights of the signed-in person and runs changes only after confirmation. It never makes match decisions or approvals.'],
     ],
   },
   cta: {

@@ -10,11 +10,12 @@ Key facts:
 - 2 databases supported, one codebase
 - 3 ways to run VeraGrid
 - 2 tenancy models to choose from
-- 5 content sources connected today
+- 5 data providers with seven feeds connected
 - Deployment: Self-hosted, Private cloud, Managed SaaS – from the same container images
 - Tenancy: shared database, logical separation or database per organisation
-- Content providers: Dow Jones (3 feeds), LSEG World-Check, dilisense, countryrisk.io, Public lists
-- Product user interface: German and English
+- Data sources: Dow Jones Watchlist, Dow Jones Adverse Media Entities, Dow Jones State-Owned Companies, LSEG World-Check, dilisense, countryrisk.io, Public sources
+- AI assistant: optional, off by default, enabled per organisation with any OpenAI-compatible provider (also self-hosted); acts with the member's rights, changes only after confirmation
+- Product user interface: German, French and English
 
 ## Pages
 - [Sanktions- und PEP-Screening für Banken & Firmen | VeraGrid](https://www.veragrid.ch/index.md): Deutsch – Sanktions-, PEP- und Watchlist-Screening für Banken und Unternehmen: Self-Hosting, Private Cloud oder SaaS, mandantenfähig, REST-API, ohne Oracle-Lizenz.

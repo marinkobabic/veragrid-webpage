@@ -11,7 +11,7 @@ export default {
   },
   nav: {
     skip: 'Zum Inhalt springen', home: 'VeraGrid Startseite', label: 'Hauptnavigation', language: 'Sprache wählen',
-    value: 'Nutzen', flow: 'Ablauf', ops: 'Betrieb', api: 'API', compare: 'Vergleich', faq: 'FAQ', demo: 'Demo anfragen',
+    value: 'Nutzen', flow: 'Ablauf', ops: 'Betrieb', api: 'API', compare: 'Vergleich', ai: 'KI', faq: 'FAQ', demo: 'Demo anfragen',
   },
   hero: {
     eyebrow: 'Sanktionen · PEP · Watchlists · Adverse Media',
@@ -19,7 +19,7 @@ export default {
     lead: 'VeraGrid deckt den ganzen Compliance-Weg ab: Namens-Check, Trefferprüfung, Vier-Augen-Freigabe, laufende Überwachung und revisionssicherer Nachweis. Jede Architekturentscheidung bleibt bei Ihnen – Datenbank, Hosting und Mandantenmodell.',
     cta: 'Demo anfragen',
     cta2: 'Ihr Nutzen',
-    points: ['Self-Hosting, Private Cloud oder SaaS', 'PostgreSQL, Oracle unterstützt', 'REST-API für Ihre Kernsysteme'],
+    points: ['Self-Hosting, Private Cloud oder SaaS', 'PostgreSQL, Oracle unterstützt', 'REST-API für Ihre Kernsysteme', 'Optionaler KI-Assistent'],
     mock: {
       aria: 'Illustration eines Namens-Checks',
       label: 'Namens-Check',
@@ -27,7 +27,7 @@ export default {
       hits: [['red', 'Sanktion', 'Ivan Petrov', 97], ['amber', 'PEP', 'Iwan Petrow', 91], ['grey', 'Schwacher Alias', 'I. Petroff', 86]],
       caption: 'Illustration – Treffer, Kategorien und Score stammen aus den lizenzierten Anbieterdaten.',
     },
-    stats: [['2', 'Datenbanken unterstützt, eine Codebasis'], ['3', 'Wege, VeraGrid zu betreiben'], ['2', 'Mandantenmodelle zur Wahl'], ['5', 'Datenquellen bereits angebunden']],
+    stats: [['2', 'Datenbanken unterstützt, eine Codebasis'], ['3', 'Wege, VeraGrid zu betreiben'], ['2', 'Mandantenmodelle zur Wahl'], ['5', 'Datenanbieter mit sieben Feeds angebunden']],
   },
   pain: {
     h2: 'Screening-Plattformen erzwingen oft Kompromisse, die Compliance und IT nicht eingehen sollten',
@@ -83,6 +83,20 @@ export default {
         benefit: 'Antworten für Revision und Aufsicht auf Knopfdruck.',
       },
     ],
+  },
+  ai: {
+    eyebrow: 'KI-Assistent – optional',
+    h2: 'KI ist integriert, aber optional: Sie entscheiden, ob, wo und mit welchem Modell',
+    lead: 'Der KI-Assistent ist standardmässig ausgeschaltet. Pro Organisation wird er eingeschaltet, mit gemeinsamem oder eigenem Anbieter – jedem OpenAI-kompatiblen Dienst, auch einem Modell im eigenen Rechenzentrum. VeraGrid funktioniert ohne KI vollständig.',
+    items: [
+      ['search', 'Finden und verstehen', 'Fragen in Alltagssprache: «Welche Treffer warten seit über einer Woche?» – der Assistent sucht in den Akten, auf die Sie Zugriff haben, und erklärt, was er findet.'],
+      ['document', 'Abläufe erklären', 'Wie funktioniert die Freigabe, welche Berechtigung braucht ein Schritt, was darf nur ein Mensch? Antworten direkt in der Anwendung statt im Handbuch.'],
+      ['arrows', 'Kontext der offenen Maske', 'Der Assistent kennt die geöffnete Maske, den Datensatz und die aktiven Filter, öffnet jede Maske, die Sie öffnen dürfen, und bereitet Routineaufgaben vor – auch per Spracheingabe.'],
+      ['clipboard', 'Fehltreffer schneller vom Tisch', 'Offensichtliche Fehltreffer werden nach festen, dokumentierten Regeln vorsortiert – nicht vom Modell. Der Analyst gibt die Liste frei; jeder Treffer erhält eine eigene Begründung und einen Audit-Eintrag.'],
+    ],
+    guardTitle: 'Leitplanken, die das System erzwingt',
+    guard: ['Der Assistent hat genau Ihre Rechte – nicht mehr', 'Jede Änderung läuft erst nach Ihrer Bestätigung und wird protokolliert', 'Trefferentscheide, Empfehlungen, Freigaben, Richtlinien und Berechtigungen bleiben beim Menschen', 'Eine unvollständige Prüfung wird nie als sauber dargestellt', 'Tageslimits und Mengenbegrenzung pro Organisation'],
+    note: 'Wird ein externer KI-Anbieter genutzt, gehen Personendaten und lizenzierte Inhalte an diesen Anbieter. Deshalb werden Datenbearbeitung und Lizenzen vor dem Einschalten geklärt – oder Sie betreiben das Modell selbst.',
   },
   flow: {
     eyebrow: 'Durchgehender Ablauf',
@@ -165,9 +179,18 @@ export default {
   },
   data: {
     eyebrow: 'Daten',
-    h2: 'Anbieterneutrale Inhalte und reproduzierbare Entscheidungen',
-    lead: 'Bringen Sie die Watchlist- und PEP-Daten mit, die Sie lizenzieren. Jede Version bleibt gespeichert, der Suchindex liefert schnelle Treffer. Ein neuer Anbieter ist ein neuer Adapter – Masken und Regeln bleiben unberührt.',
-    items: ['Dow Jones (3 Feeds)', 'LSEG World-Check', 'dilisense', 'countryrisk.io', 'Öffentliche Listen'],
+    h2: 'Unterstützte Datenquellen – anbieterneutral und reproduzierbar',
+    lead: 'Sie lizenzieren die Daten direkt beim Anbieter Ihrer Wahl; VeraGrid lädt sie, speichert jede Version und durchsucht sie im Index. Ein neuer Anbieter ist ein neuer Adapter – Masken und Regeln bleiben unberührt.',
+    items: [
+      ['Dow Jones Watchlist', 'Sanktionen, PEP mit Angehörigen und nahestehenden Personen, weitere offizielle Listen und Beziehungen zwischen Profilen.'],
+      ['Dow Jones Adverse Media Entities', 'Unternehmen mit negativer Berichterstattung, etwa zu Korruption, Betrug oder Umweltdelikten.'],
+      ['Dow Jones State-Owned Companies', 'Staatsnahe Unternehmen mit Angaben zu Staatsbesitz und Kontrolle.'],
+      ['LSEG World-Check', 'Sanktionen, PEP, weitere offizielle Listen und Adverse Media, inklusive Namen in Originalschrift und Verbindungen zwischen Personen und Firmen.'],
+      ['dilisense', 'Konsolidierte Sanktions-, PEP- und Ausschlusslisten.'],
+      ['countryrisk.io', 'AML-Risikoscore pro Land für die Länderrisikobewertung.'],
+      ['Öffentliche Quellen', 'Governance-Indikatoren der Weltbank und offizielle Länderlisten als frei verfügbare Grundlage für das Länderrisiko.'],
+    ],
+    delivery: 'Automatische Abholung per HTTPS oder SFTP, Voll- und Änderungsdateien nach Zeitplan. Korrekturen erzeugen neue Versionen; jeder Datensatz lässt sich so lesen, wie er an einem bestimmten Tag war.',
   },
   compare: {
     eyebrow: 'Vergleich',
@@ -220,11 +243,12 @@ export default {
       ['Ist VeraGrid mandantenfähig?', 'Ja, in zwei Modellen: eine gemeinsame Datenbank, in der jeder Datensatz die Mandantenkennung trägt, oder eine eigene Datenbank mit eigener Login-Rolle pro Organisation. Eine Person kann mehreren Organisationen angehören, arbeitet aber immer sichtbar in genau einer.'],
       ['Gibt es eine API?', 'Ja. VeraGrid bietet eine REST-API für Namens-Check, Screening-Läufe, Massenprüfung per Datei und Trefferentscheide. Die Weboberfläche nutzt selbst dieselbe API, daher ist alles, was in der Oberfläche geht, auch per Schnittstelle möglich.'],
       ['Wie werden Fehltreffer reduziert?', 'Für vollständige Namen, Aliasse und schwache Aliasse lässt sich jeweils festlegen, ob exakt, phonetisch oder unscharf gesucht wird. Dazu kommen Schwelle, Sensitivität, Länderbezug und Filter.'],
-      ['Welche Datenquellen werden unterstützt?', 'VeraGrid ist anbieterneutral und lädt heute Dow Jones (drei Feeds), LSEG World-Check, dilisense, countryrisk.io und öffentliche Listen. Weitere Anbieter werden über einen Adapter angebunden.'],
+      ['Welche Datenquellen werden unterstützt?', 'VeraGrid ist anbieterneutral und lädt heute Dow Jones (Watchlist, Adverse Media Entities und State-Owned Companies), LSEG World-Check, dilisense, countryrisk.io sowie öffentliche Länderrisiko-Quellen der Weltbank. Weitere Anbieter werden über einen Adapter angebunden.'],
       ['Können wir von unserer bestehenden Screening-Lösung wechseln?', 'Ja. Kunden- und Partnerbestände lassen sich per Datei als Massenprüfung importieren. So kann VeraGrid parallel zur bisherigen Lösung laufen, bis die Ergebnisse verglichen und abgenommen sind.'],
       ['Welche Sanktionslisten sind abgedeckt?', 'Die Sanktionslisten kommen über die lizenzierten Datenanbieter wie Dow Jones, LSEG World-Check und dilisense. Diese decken die gängigen offiziellen Listen ab, darunter UNO, EU, SECO, OFAC und UK. Welche Listen genau enthalten sind, hängt vom lizenzierten Datenprodukt ab.'],
       ['Wie funktioniert die laufende Überwachung?', 'Kunden und Partner im Bestand werden gegen jeden neuen Listenstand geprüft. Neue oder geänderte Treffer erscheinen als Alarm mit Vorher und Nachher im Arbeitskorb der verantwortlichen Person und werden wie jeder andere Treffer abgeklärt und freigegeben.'],
       ['Wo werden unsere Daten gespeichert?', 'Das entscheiden Sie: Beim Self-Hosting bleiben alle Daten in Ihrem Rechenzentrum, in der Private Cloud in Ihrem Cloud-Konto und Ihrer Region. Beim Managed SaaS betreiben wir VeraGrid für Sie. In jedem Modell sind Kundendaten von den Inhalten der Datenanbieter getrennt.'],
+      ['Nutzt VeraGrid künstliche Intelligenz?', 'Ja, als optionalen KI-Assistenten. Er ist standardmässig aus und wird pro Organisation eingeschaltet, mit einem OpenAI-kompatiblen Anbieter Ihrer Wahl, auch einem selbst betriebenen Modell. Er hilft beim Finden, Erklären und Vorbereiten, hat genau die Rechte der angemeldeten Person und führt Änderungen nur nach Bestätigung aus. Trefferentscheide und Freigaben trifft er nie.'],
     ],
   },
   cta: {

@@ -11,7 +11,7 @@ export default {
   },
   nav: {
     skip: 'Aller au contenu', home: 'Accueil VeraGrid', label: 'Navigation principale', language: 'Choisir la langue',
-    value: 'Bénéfices', flow: 'Processus', ops: 'Exploitation', api: 'API', compare: 'Comparaison', faq: 'FAQ', demo: 'Demander une démo',
+    value: 'Bénéfices', flow: 'Processus', ops: 'Exploitation', api: 'API', compare: 'Comparaison', ai: 'IA', faq: 'FAQ', demo: 'Demander une démo',
   },
   hero: {
     eyebrow: 'Sanctions · PPE · Listes de surveillance · Médias défavorables',
@@ -19,7 +19,7 @@ export default {
     lead: 'VeraGrid couvre tout le parcours de conformité : contrôle de noms, analyse des correspondances, validation selon le principe des quatre yeux, surveillance continue et preuve auditable. Chaque choix d’architecture vous appartient – base de données, hébergement et modèle de mandants.',
     cta: 'Demander une démo',
     cta2: 'Vos bénéfices',
-    points: ['Auto-hébergement, cloud privé ou SaaS', 'PostgreSQL, Oracle pris en charge', 'API REST pour vos systèmes centraux'],
+    points: ['Auto-hébergement, cloud privé ou SaaS', 'PostgreSQL, Oracle pris en charge', 'API REST pour vos systèmes centraux', 'Assistant IA optionnel'],
     mock: {
       aria: 'Illustration d’un contrôle de noms',
       label: 'Contrôle de noms',
@@ -27,7 +27,7 @@ export default {
       hits: [['red', 'Sanction', 'Ivan Petrov', 97], ['amber', 'PPE', 'Iwan Petrow', 91], ['grey', 'Alias faible', 'I. Petroff', 86]],
       caption: 'Illustration – correspondances, catégories et score proviennent des données sous licence des fournisseurs.',
     },
-    stats: [['2', 'bases de données prises en charge, un seul code'], ['3', 'façons d’exploiter VeraGrid'], ['2', 'modèles de mandants au choix'], ['5', 'sources de contenu déjà raccordées']],
+    stats: [['2', 'bases de données prises en charge, un seul code'], ['3', 'façons d’exploiter VeraGrid'], ['2', 'modèles de mandants au choix'], ['5', 'fournisseurs de données, sept flux raccordés']],
   },
   pain: {
     h2: 'Les plateformes de filtrage imposent souvent des compromis que conformité et IT ne devraient pas accepter',
@@ -83,6 +83,20 @@ export default {
         benefit: 'Des réponses pour l’audit et l’autorité de surveillance en un clic.',
       },
     ],
+  },
+  ai: {
+    eyebrow: 'Assistant IA – optionnel',
+    h2: 'L’IA est intégrée, mais optionnelle : vous décidez si, où et avec quel modèle',
+    lead: 'L’assistant IA est désactivé par défaut. Il est activé par organisation, avec un fournisseur partagé ou propre – tout service compatible OpenAI, y compris un modèle exploité dans votre propre centre de données. VeraGrid fonctionne pleinement sans IA.',
+    items: [
+      ['search', 'Trouver et comprendre', 'Des questions en langage courant : « Quelles correspondances attendent depuis plus d’une semaine ? » – l’assistant cherche dans les dossiers auxquels vous avez accès et explique ce qu’il trouve.'],
+      ['document', 'Expliquer les processus', 'Comment fonctionne la validation, quelle autorisation une étape requiert-elle, que seul un humain peut-il faire ? Des réponses directement dans l’application plutôt que dans le manuel.'],
+      ['arrows', 'Contexte de l’écran ouvert', 'L’assistant connaît l’écran ouvert, l’enregistrement et les filtres actifs, ouvre tout écran auquel vous avez accès et prépare les tâches courantes – aussi par saisie vocale.'],
+      ['clipboard', 'Écarter plus vite les faux positifs', 'Les faux positifs évidents sont présélectionnés selon des règles fixes et documentées – pas par le modèle. L’analyste valide la liste ; chaque correspondance reçoit son propre motif et sa propre entrée d’audit.'],
+    ],
+    guardTitle: 'Des garde-fous imposés par le système',
+    guard: ['L’assistant a exactement vos droits – pas plus', 'Chaque modification n’est exécutée qu’après votre confirmation et est journalisée', 'Décisions sur les correspondances, recommandations, validations, règles et autorisations restent humaines', 'Un contrôle incomplet n’est jamais présenté comme sans risque', 'Limites journalières et de volume par organisation'],
+    note: 'Avec un fournisseur d’IA externe, des données personnelles et des contenus sous licence lui sont transmis. Le traitement des données et les licences sont donc réglés avant l’activation – ou vous exploitez le modèle vous-même.',
   },
   flow: {
     eyebrow: 'Processus de bout en bout',
@@ -165,9 +179,18 @@ export default {
   },
   data: {
     eyebrow: 'Données',
-    h2: 'Des contenus neutres vis-à-vis des fournisseurs et des décisions reproductibles',
-    lead: 'Apportez les données de listes de surveillance et PPE dont vous avez la licence. Chaque version est conservée, l’index de recherche fournit des correspondances rapides. Un nouveau fournisseur est un nouvel adaptateur – écrans et règles restent inchangés.',
-    items: ['Dow Jones (3 flux)', 'LSEG World-Check', 'dilisense', 'countryrisk.io', 'Listes publiques'],
+    h2: 'Sources de données prises en charge – neutres et reproductibles',
+    lead: 'Vous achetez la licence directement auprès du fournisseur de votre choix ; VeraGrid charge les données, conserve chaque version et les interroge dans l’index. Un nouveau fournisseur est un nouvel adaptateur – écrans et règles restent inchangés.',
+    items: [
+      ['Dow Jones Watchlist', 'Sanctions, PPE avec membres de la famille et proches, autres listes officielles et relations entre profils.'],
+      ['Dow Jones Adverse Media Entities', 'Entreprises faisant l’objet d’une couverture médiatique négative, par exemple pour corruption, fraude ou atteintes à l’environnement.'],
+      ['Dow Jones State-Owned Companies', 'Entreprises proches de l’État, avec indications sur la détention et le contrôle publics.'],
+      ['LSEG World-Check', 'Sanctions, PPE, autres listes officielles et médias défavorables, y compris les noms en écriture originale et les liens entre personnes et entreprises.'],
+      ['dilisense', 'Listes consolidées de sanctions, de PPE et d’exclusion.'],
+      ['countryrisk.io', 'Score de risque LBA par pays pour l’évaluation du risque pays.'],
+      ['Sources publiques', 'Indicateurs de gouvernance de la Banque mondiale et listes officielles de pays, base librement accessible pour le risque pays.'],
+    ],
+    delivery: 'Récupération automatique par HTTPS ou SFTP, fichiers complets et différentiels selon un calendrier. Les corrections créent de nouvelles versions ; chaque enregistrement peut être lu tel qu’il était à une date donnée.',
   },
   compare: {
     eyebrow: 'Comparaison',
@@ -220,11 +243,12 @@ export default {
       ['VeraGrid est-il multi-mandant ?', 'Oui, selon deux modèles : une base partagée dans laquelle chaque enregistrement porte l’identifiant du mandant, ou une base dédiée avec son propre rôle de connexion par organisation. Une personne peut appartenir à plusieurs organisations mais travaille toujours de façon visible dans une seule.'],
       ['Existe-t-il une API ?', 'Oui. VeraGrid propose une API REST pour le contrôle de noms, les filtrages, le contrôle de masse par fichier et les décisions sur les correspondances. L’interface web utilise elle-même cette API : tout ce qui est possible dans l’interface l’est aussi par l’API.'],
       ['Comment les faux positifs sont-ils réduits ?', 'Pour les noms complets, les alias et les alias faibles, vous définissez séparément si la recherche est exacte, phonétique ou approximative. S’y ajoutent seuil, sensibilité, référence pays et filtres.'],
-      ['Quelles sources de données sont prises en charge ?', 'VeraGrid est neutre vis-à-vis des fournisseurs et charge aujourd’hui Dow Jones (trois flux), LSEG World-Check, dilisense, countryrisk.io et des listes publiques. D’autres fournisseurs sont raccordés via un adaptateur.'],
+      ['Quelles sources de données sont prises en charge ?', 'VeraGrid est neutre vis-à-vis des fournisseurs et charge aujourd’hui Dow Jones (Watchlist, Adverse Media Entities et State-Owned Companies), LSEG World-Check, dilisense, countryrisk.io ainsi que des sources publiques de risque pays de la Banque mondiale. D’autres fournisseurs sont raccordés via un adaptateur.'],
       ['Pouvons-nous migrer depuis notre solution de filtrage actuelle ?', 'Oui. Les portefeuilles clients et partenaires peuvent être importés par fichier en contrôle de masse. VeraGrid peut ainsi fonctionner en parallèle de la solution actuelle jusqu’à ce que les résultats soient comparés et validés.'],
       ['Quelles listes de sanctions sont couvertes ?', 'Les listes de sanctions proviennent des fournisseurs de données sous licence tels que Dow Jones, LSEG World-Check et dilisense. Ils couvrent les listes officielles usuelles, dont celles de l’ONU, de l’UE, du SECO, de l’OFAC et du Royaume-Uni. La couverture exacte dépend du produit de données sous licence.'],
       ['Comment fonctionne la surveillance continue ?', 'Les clients et partenaires du portefeuille sont contrôlés à chaque nouvelle version des listes. Les correspondances nouvelles ou modifiées apparaissent en alerte, avec l’état avant et après, dans la file de travail du responsable, puis sont clarifiées et validées comme toute autre correspondance.'],
       ['Où nos données sont-elles stockées ?', 'C’est vous qui décidez : en auto-hébergement, toutes les données restent dans votre centre de données ; en cloud privé, dans votre compte cloud et votre région. En SaaS géré, nous exploitons VeraGrid pour vous. Dans tous les cas, les données clients sont séparées des contenus des fournisseurs.'],
+      ['VeraGrid utilise-t-il l’intelligence artificielle ?', 'Oui, sous la forme d’un assistant IA optionnel. Il est désactivé par défaut et activé par organisation, avec le fournisseur compatible OpenAI de votre choix, y compris un modèle auto-hébergé. Il aide à trouver, expliquer et préparer, dispose exactement des droits de la personne connectée et n’exécute de modifications qu’après confirmation. Il ne prend jamais de décision sur les correspondances ni de validation.'],
     ],
   },
   cta: {

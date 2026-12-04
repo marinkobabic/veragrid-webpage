@@ -7,7 +7,7 @@ VeraGrid couvre tout le parcours de conformité : contrôle de noms, analyse des
 - **2** bases de données prises en charge, un seul code
 - **3** façons d’exploiter VeraGrid
 - **2** modèles de mandants au choix
-- **5** sources de contenu déjà raccordées
+- **5** fournisseurs de données, sept flux raccordés
 
 Web: https://www.veragrid.ch/fr/ · info@veragrid.ch
 
@@ -50,6 +50,25 @@ API REST pour le système bancaire central, le CRM, l’ERP et les achats, plus 
 ### Traçable par conception
 
 Chaque contrôle, décision, validation et accès est consigné dans la piste d’audit – avec la personne, le motif et l’état avant et après. Les certificats de contrôle documentent paramètres, couverture et résultat. Des réponses pour l’audit et l’autorité de surveillance en un clic.
+
+## L’IA est intégrée, mais optionnelle : vous décidez si, où et avec quel modèle
+
+L’assistant IA est désactivé par défaut. Il est activé par organisation, avec un fournisseur partagé ou propre – tout service compatible OpenAI, y compris un modèle exploité dans votre propre centre de données. VeraGrid fonctionne pleinement sans IA.
+
+- **Trouver et comprendre:** Des questions en langage courant : « Quelles correspondances attendent depuis plus d’une semaine ? » – l’assistant cherche dans les dossiers auxquels vous avez accès et explique ce qu’il trouve.
+- **Expliquer les processus:** Comment fonctionne la validation, quelle autorisation une étape requiert-elle, que seul un humain peut-il faire ? Des réponses directement dans l’application plutôt que dans le manuel.
+- **Contexte de l’écran ouvert:** L’assistant connaît l’écran ouvert, l’enregistrement et les filtres actifs, ouvre tout écran auquel vous avez accès et prépare les tâches courantes – aussi par saisie vocale.
+- **Écarter plus vite les faux positifs:** Les faux positifs évidents sont présélectionnés selon des règles fixes et documentées – pas par le modèle. L’analyste valide la liste ; chaque correspondance reçoit son propre motif et sa propre entrée d’audit.
+
+**Des garde-fous imposés par le système:**
+
+- L’assistant a exactement vos droits – pas plus
+- Chaque modification n’est exécutée qu’après votre confirmation et est journalisée
+- Décisions sur les correspondances, recommandations, validations, règles et autorisations restent humaines
+- Un contrôle incomplet n’est jamais présenté comme sans risque
+- Limites journalières et de volume par organisation
+
+Avec un fournisseur d’IA externe, des données personnelles et des contenus sous licence lui sont transmis. Le traitement des données et les licences sont donc réglés avant l’activation – ou vous exploitez le modèle vous-même.
 
 ## Une plateforme pour tout le cycle de vie du filtrage
 
@@ -109,15 +128,19 @@ Contrôlez directement depuis l’ouverture de compte, l’intégration d’un f
 - Contrôle de masse par import CSV avec statut par tâche
 - Décision sur une correspondance avec motif et pièce justificative
 
-## Des contenus neutres vis-à-vis des fournisseurs et des décisions reproductibles
+## Sources de données prises en charge – neutres et reproductibles
 
-Apportez les données de listes de surveillance et PPE dont vous avez la licence. Chaque version est conservée, l’index de recherche fournit des correspondances rapides. Un nouveau fournisseur est un nouvel adaptateur – écrans et règles restent inchangés.
+Vous achetez la licence directement auprès du fournisseur de votre choix ; VeraGrid charge les données, conserve chaque version et les interroge dans l’index. Un nouveau fournisseur est un nouvel adaptateur – écrans et règles restent inchangés.
 
-- Dow Jones (3 flux)
-- LSEG World-Check
-- dilisense
-- countryrisk.io
-- Listes publiques
+- **Dow Jones Watchlist:** Sanctions, PPE avec membres de la famille et proches, autres listes officielles et relations entre profils.
+- **Dow Jones Adverse Media Entities:** Entreprises faisant l’objet d’une couverture médiatique négative, par exemple pour corruption, fraude ou atteintes à l’environnement.
+- **Dow Jones State-Owned Companies:** Entreprises proches de l’État, avec indications sur la détention et le contrôle publics.
+- **LSEG World-Check:** Sanctions, PPE, autres listes officielles et médias défavorables, y compris les noms en écriture originale et les liens entre personnes et entreprises.
+- **dilisense:** Listes consolidées de sanctions, de PPE et d’exclusion.
+- **countryrisk.io:** Score de risque LBA par pays pour l’évaluation du risque pays.
+- **Sources publiques:** Indicateurs de gouvernance de la Banque mondiale et listes officielles de pays, base librement accessible pour le risque pays.
+
+Récupération automatique par HTTPS ou SFTP, fichiers complets et différentiels selon un calendrier. Les corrections créent de nouvelles versions ; chaque enregistrement peut être lu tel qu’il était à une date donnée.
 
 ## Logiciel de filtrage classique ou VeraGrid ?
 
@@ -183,7 +206,7 @@ Pour les noms complets, les alias et les alias faibles, vous définissez sépar�
 
 ### Quelles sources de données sont prises en charge ?
 
-VeraGrid est neutre vis-à-vis des fournisseurs et charge aujourd’hui Dow Jones (trois flux), LSEG World-Check, dilisense, countryrisk.io et des listes publiques. D’autres fournisseurs sont raccordés via un adaptateur.
+VeraGrid est neutre vis-à-vis des fournisseurs et charge aujourd’hui Dow Jones (Watchlist, Adverse Media Entities et State-Owned Companies), LSEG World-Check, dilisense, countryrisk.io ainsi que des sources publiques de risque pays de la Banque mondiale. D’autres fournisseurs sont raccordés via un adaptateur.
 
 ### Pouvons-nous migrer depuis notre solution de filtrage actuelle ?
 
@@ -200,6 +223,10 @@ Les clients et partenaires du portefeuille sont contrôlés à chaque nouvelle v
 ### Où nos données sont-elles stockées ?
 
 C’est vous qui décidez : en auto-hébergement, toutes les données restent dans votre centre de données ; en cloud privé, dans votre compte cloud et votre région. En SaaS géré, nous exploitons VeraGrid pour vous. Dans tous les cas, les données clients sont séparées des contenus des fournisseurs.
+
+### VeraGrid utilise-t-il l’intelligence artificielle ?
+
+Oui, sous la forme d’un assistant IA optionnel. Il est désactivé par défaut et activé par organisation, avec le fournisseur compatible OpenAI de votre choix, y compris un modèle auto-hébergé. Il aide à trouver, expliquer et préparer, dispose exactement des droits de la personne connectée et n’exécute de modifications qu’après confirmation. Il ne prend jamais de décision sur les correspondances ni de validation.
 
 ## Prochaine étape : VeraGrid sur votre base de données et votre modèle d’hébergement
 

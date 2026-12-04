@@ -7,7 +7,7 @@ VeraGrid deckt den ganzen Compliance-Weg ab: Namens-Check, Trefferprüfung, Vier
 - **2** Datenbanken unterstützt, eine Codebasis
 - **3** Wege, VeraGrid zu betreiben
 - **2** Mandantenmodelle zur Wahl
-- **5** Datenquellen bereits angebunden
+- **5** Datenanbieter mit sieben Feeds angebunden
 
 Web: https://www.veragrid.ch/ · info@veragrid.ch
 
@@ -50,6 +50,25 @@ REST-API für Kernbanksystem, CRM, ERP und Einkauf, dazu Massenimport von Kunden
 ### Nachvollziehbar by Design
 
 Jede Prüfung, Entscheidung, Freigabe und jeder Zugriff landet im Audit-Trail – mit Person, Begründung sowie Vorher und Nachher. Prüfzertifikate dokumentieren Eingaben, Abdeckung und Ergebnis. Antworten für Revision und Aufsicht auf Knopfdruck.
+
+## KI ist integriert, aber optional: Sie entscheiden, ob, wo und mit welchem Modell
+
+Der KI-Assistent ist standardmässig ausgeschaltet. Pro Organisation wird er eingeschaltet, mit gemeinsamem oder eigenem Anbieter – jedem OpenAI-kompatiblen Dienst, auch einem Modell im eigenen Rechenzentrum. VeraGrid funktioniert ohne KI vollständig.
+
+- **Finden und verstehen:** Fragen in Alltagssprache: «Welche Treffer warten seit über einer Woche?» – der Assistent sucht in den Akten, auf die Sie Zugriff haben, und erklärt, was er findet.
+- **Abläufe erklären:** Wie funktioniert die Freigabe, welche Berechtigung braucht ein Schritt, was darf nur ein Mensch? Antworten direkt in der Anwendung statt im Handbuch.
+- **Kontext der offenen Maske:** Der Assistent kennt die geöffnete Maske, den Datensatz und die aktiven Filter, öffnet jede Maske, die Sie öffnen dürfen, und bereitet Routineaufgaben vor – auch per Spracheingabe.
+- **Fehltreffer schneller vom Tisch:** Offensichtliche Fehltreffer werden nach festen, dokumentierten Regeln vorsortiert – nicht vom Modell. Der Analyst gibt die Liste frei; jeder Treffer erhält eine eigene Begründung und einen Audit-Eintrag.
+
+**Leitplanken, die das System erzwingt:**
+
+- Der Assistent hat genau Ihre Rechte – nicht mehr
+- Jede Änderung läuft erst nach Ihrer Bestätigung und wird protokolliert
+- Trefferentscheide, Empfehlungen, Freigaben, Richtlinien und Berechtigungen bleiben beim Menschen
+- Eine unvollständige Prüfung wird nie als sauber dargestellt
+- Tageslimits und Mengenbegrenzung pro Organisation
+
+Wird ein externer KI-Anbieter genutzt, gehen Personendaten und lizenzierte Inhalte an diesen Anbieter. Deshalb werden Datenbearbeitung und Lizenzen vor dem Einschalten geklärt – oder Sie betreiben das Modell selbst.
 
 ## Eine Plattform für den ganzen Screening-Lebenszyklus
 
@@ -109,15 +128,19 @@ Prüfen Sie direkt aus Kontoeröffnung, Lieferanten-Onboarding oder einer nächt
 - Massenprüfung per CSV-Upload mit Status je Auftrag
 - Trefferentscheid inklusive Begründung und Beleg
 
-## Anbieterneutrale Inhalte und reproduzierbare Entscheidungen
+## Unterstützte Datenquellen – anbieterneutral und reproduzierbar
 
-Bringen Sie die Watchlist- und PEP-Daten mit, die Sie lizenzieren. Jede Version bleibt gespeichert, der Suchindex liefert schnelle Treffer. Ein neuer Anbieter ist ein neuer Adapter – Masken und Regeln bleiben unberührt.
+Sie lizenzieren die Daten direkt beim Anbieter Ihrer Wahl; VeraGrid lädt sie, speichert jede Version und durchsucht sie im Index. Ein neuer Anbieter ist ein neuer Adapter – Masken und Regeln bleiben unberührt.
 
-- Dow Jones (3 Feeds)
-- LSEG World-Check
-- dilisense
-- countryrisk.io
-- Öffentliche Listen
+- **Dow Jones Watchlist:** Sanktionen, PEP mit Angehörigen und nahestehenden Personen, weitere offizielle Listen und Beziehungen zwischen Profilen.
+- **Dow Jones Adverse Media Entities:** Unternehmen mit negativer Berichterstattung, etwa zu Korruption, Betrug oder Umweltdelikten.
+- **Dow Jones State-Owned Companies:** Staatsnahe Unternehmen mit Angaben zu Staatsbesitz und Kontrolle.
+- **LSEG World-Check:** Sanktionen, PEP, weitere offizielle Listen und Adverse Media, inklusive Namen in Originalschrift und Verbindungen zwischen Personen und Firmen.
+- **dilisense:** Konsolidierte Sanktions-, PEP- und Ausschlusslisten.
+- **countryrisk.io:** AML-Risikoscore pro Land für die Länderrisikobewertung.
+- **Öffentliche Quellen:** Governance-Indikatoren der Weltbank und offizielle Länderlisten als frei verfügbare Grundlage für das Länderrisiko.
+
+Automatische Abholung per HTTPS oder SFTP, Voll- und Änderungsdateien nach Zeitplan. Korrekturen erzeugen neue Versionen; jeder Datensatz lässt sich so lesen, wie er an einem bestimmten Tag war.
 
 ## Klassische Screening-Software oder VeraGrid?
 
@@ -183,7 +206,7 @@ Für vollständige Namen, Aliasse und schwache Aliasse lässt sich jeweils festl
 
 ### Welche Datenquellen werden unterstützt?
 
-VeraGrid ist anbieterneutral und lädt heute Dow Jones (drei Feeds), LSEG World-Check, dilisense, countryrisk.io und öffentliche Listen. Weitere Anbieter werden über einen Adapter angebunden.
+VeraGrid ist anbieterneutral und lädt heute Dow Jones (Watchlist, Adverse Media Entities und State-Owned Companies), LSEG World-Check, dilisense, countryrisk.io sowie öffentliche Länderrisiko-Quellen der Weltbank. Weitere Anbieter werden über einen Adapter angebunden.
 
 ### Können wir von unserer bestehenden Screening-Lösung wechseln?
 
@@ -200,6 +223,10 @@ Kunden und Partner im Bestand werden gegen jeden neuen Listenstand geprüft. Neu
 ### Wo werden unsere Daten gespeichert?
 
 Das entscheiden Sie: Beim Self-Hosting bleiben alle Daten in Ihrem Rechenzentrum, in der Private Cloud in Ihrem Cloud-Konto und Ihrer Region. Beim Managed SaaS betreiben wir VeraGrid für Sie. In jedem Modell sind Kundendaten von den Inhalten der Datenanbieter getrennt.
+
+### Nutzt VeraGrid künstliche Intelligenz?
+
+Ja, als optionalen KI-Assistenten. Er ist standardmässig aus und wird pro Organisation eingeschaltet, mit einem OpenAI-kompatiblen Anbieter Ihrer Wahl, auch einem selbst betriebenen Modell. Er hilft beim Finden, Erklären und Vorbereiten, hat genau die Rechte der angemeldeten Person und führt Änderungen nur nach Bestätigung aus. Trefferentscheide und Freigaben trifft er nie.
 
 ## Nächster Schritt: VeraGrid auf Ihrer Datenbank und in Ihrem Hosting-Modell
 
@@ -220,7 +247,7 @@ VeraGrid couvre tout le parcours de conformité : contrôle de noms, analyse des
 - **2** bases de données prises en charge, un seul code
 - **3** façons d’exploiter VeraGrid
 - **2** modèles de mandants au choix
-- **5** sources de contenu déjà raccordées
+- **5** fournisseurs de données, sept flux raccordés
 
 Web: https://www.veragrid.ch/fr/ · info@veragrid.ch
 
@@ -263,6 +290,25 @@ API REST pour le système bancaire central, le CRM, l’ERP et les achats, plus 
 ### Traçable par conception
 
 Chaque contrôle, décision, validation et accès est consigné dans la piste d’audit – avec la personne, le motif et l’état avant et après. Les certificats de contrôle documentent paramètres, couverture et résultat. Des réponses pour l’audit et l’autorité de surveillance en un clic.
+
+## L’IA est intégrée, mais optionnelle : vous décidez si, où et avec quel modèle
+
+L’assistant IA est désactivé par défaut. Il est activé par organisation, avec un fournisseur partagé ou propre – tout service compatible OpenAI, y compris un modèle exploité dans votre propre centre de données. VeraGrid fonctionne pleinement sans IA.
+
+- **Trouver et comprendre:** Des questions en langage courant : « Quelles correspondances attendent depuis plus d’une semaine ? » – l’assistant cherche dans les dossiers auxquels vous avez accès et explique ce qu’il trouve.
+- **Expliquer les processus:** Comment fonctionne la validation, quelle autorisation une étape requiert-elle, que seul un humain peut-il faire ? Des réponses directement dans l’application plutôt que dans le manuel.
+- **Contexte de l’écran ouvert:** L’assistant connaît l’écran ouvert, l’enregistrement et les filtres actifs, ouvre tout écran auquel vous avez accès et prépare les tâches courantes – aussi par saisie vocale.
+- **Écarter plus vite les faux positifs:** Les faux positifs évidents sont présélectionnés selon des règles fixes et documentées – pas par le modèle. L’analyste valide la liste ; chaque correspondance reçoit son propre motif et sa propre entrée d’audit.
+
+**Des garde-fous imposés par le système:**
+
+- L’assistant a exactement vos droits – pas plus
+- Chaque modification n’est exécutée qu’après votre confirmation et est journalisée
+- Décisions sur les correspondances, recommandations, validations, règles et autorisations restent humaines
+- Un contrôle incomplet n’est jamais présenté comme sans risque
+- Limites journalières et de volume par organisation
+
+Avec un fournisseur d’IA externe, des données personnelles et des contenus sous licence lui sont transmis. Le traitement des données et les licences sont donc réglés avant l’activation – ou vous exploitez le modèle vous-même.
 
 ## Une plateforme pour tout le cycle de vie du filtrage
 
@@ -322,15 +368,19 @@ Contrôlez directement depuis l’ouverture de compte, l’intégration d’un f
 - Contrôle de masse par import CSV avec statut par tâche
 - Décision sur une correspondance avec motif et pièce justificative
 
-## Des contenus neutres vis-à-vis des fournisseurs et des décisions reproductibles
+## Sources de données prises en charge – neutres et reproductibles
 
-Apportez les données de listes de surveillance et PPE dont vous avez la licence. Chaque version est conservée, l’index de recherche fournit des correspondances rapides. Un nouveau fournisseur est un nouvel adaptateur – écrans et règles restent inchangés.
+Vous achetez la licence directement auprès du fournisseur de votre choix ; VeraGrid charge les données, conserve chaque version et les interroge dans l’index. Un nouveau fournisseur est un nouvel adaptateur – écrans et règles restent inchangés.
 
-- Dow Jones (3 flux)
-- LSEG World-Check
-- dilisense
-- countryrisk.io
-- Listes publiques
+- **Dow Jones Watchlist:** Sanctions, PPE avec membres de la famille et proches, autres listes officielles et relations entre profils.
+- **Dow Jones Adverse Media Entities:** Entreprises faisant l’objet d’une couverture médiatique négative, par exemple pour corruption, fraude ou atteintes à l’environnement.
+- **Dow Jones State-Owned Companies:** Entreprises proches de l’État, avec indications sur la détention et le contrôle publics.
+- **LSEG World-Check:** Sanctions, PPE, autres listes officielles et médias défavorables, y compris les noms en écriture originale et les liens entre personnes et entreprises.
+- **dilisense:** Listes consolidées de sanctions, de PPE et d’exclusion.
+- **countryrisk.io:** Score de risque LBA par pays pour l’évaluation du risque pays.
+- **Sources publiques:** Indicateurs de gouvernance de la Banque mondiale et listes officielles de pays, base librement accessible pour le risque pays.
+
+Récupération automatique par HTTPS ou SFTP, fichiers complets et différentiels selon un calendrier. Les corrections créent de nouvelles versions ; chaque enregistrement peut être lu tel qu’il était à une date donnée.
 
 ## Logiciel de filtrage classique ou VeraGrid ?
 
@@ -396,7 +446,7 @@ Pour les noms complets, les alias et les alias faibles, vous définissez sépar�
 
 ### Quelles sources de données sont prises en charge ?
 
-VeraGrid est neutre vis-à-vis des fournisseurs et charge aujourd’hui Dow Jones (trois flux), LSEG World-Check, dilisense, countryrisk.io et des listes publiques. D’autres fournisseurs sont raccordés via un adaptateur.
+VeraGrid est neutre vis-à-vis des fournisseurs et charge aujourd’hui Dow Jones (Watchlist, Adverse Media Entities et State-Owned Companies), LSEG World-Check, dilisense, countryrisk.io ainsi que des sources publiques de risque pays de la Banque mondiale. D’autres fournisseurs sont raccordés via un adaptateur.
 
 ### Pouvons-nous migrer depuis notre solution de filtrage actuelle ?
 
@@ -413,6 +463,10 @@ Les clients et partenaires du portefeuille sont contrôlés à chaque nouvelle v
 ### Où nos données sont-elles stockées ?
 
 C’est vous qui décidez : en auto-hébergement, toutes les données restent dans votre centre de données ; en cloud privé, dans votre compte cloud et votre région. En SaaS géré, nous exploitons VeraGrid pour vous. Dans tous les cas, les données clients sont séparées des contenus des fournisseurs.
+
+### VeraGrid utilise-t-il l’intelligence artificielle ?
+
+Oui, sous la forme d’un assistant IA optionnel. Il est désactivé par défaut et activé par organisation, avec le fournisseur compatible OpenAI de votre choix, y compris un modèle auto-hébergé. Il aide à trouver, expliquer et préparer, dispose exactement des droits de la personne connectée et n’exécute de modifications qu’après confirmation. Il ne prend jamais de décision sur les correspondances ni de validation.
 
 ## Prochaine étape : VeraGrid sur votre base de données et votre modèle d’hébergement
 
@@ -433,7 +487,7 @@ VeraGrid covers the whole compliance path: name check, match review, four-eyes a
 - **2** databases supported, one codebase
 - **3** ways to run VeraGrid
 - **2** tenancy models to choose from
-- **5** content sources connected today
+- **5** data providers with seven feeds connected
 
 Web: https://www.veragrid.ch/en/ · info@veragrid.ch
 
@@ -476,6 +530,25 @@ REST API for core banking, CRM, ERP and procurement, plus bulk import of custome
 ### Traceable by design
 
 Every check, decision, approval and access is recorded in the audit trail – with the person, the reason and before and after. Screening certificates document inputs, coverage and result. Answers for auditors and supervisors at the push of a button.
+
+## AI is built in, but optional: you decide whether, where and with which model
+
+The AI assistant is off by default. It is switched on per organisation, with a shared or an own provider – any OpenAI-compatible service, including a model running in your own data centre. VeraGrid works fully without AI.
+
+- **Find and understand:** Ask in plain language: “Which hits have been waiting for more than a week?” – the assistant searches the records you may access and explains what it finds.
+- **Explain processes:** How does approval work, which permission does a step need, what may only a person do? Answers right in the application instead of a manual.
+- **Context of the open screen:** The assistant knows the open screen, record and active filters, opens any screen you may open and prepares routine tasks – by voice too.
+- **Clear false positives faster:** Obvious false positives are pre-sorted by fixed, documented rules – not by the model. The analyst approves the list; every hit gets its own rationale and audit entry.
+
+**Guardrails the system enforces:**
+
+- The assistant has exactly your rights – no more
+- Every change runs only after you confirm it, and is logged
+- Match decisions, recommendations, approvals, policies and permissions stay with people
+- An incomplete check is never presented as clean
+- Daily and volume limits per organisation
+
+With an external AI provider, personal data and licensed content are sent to that provider. Data processing and licences are therefore settled before switching it on – or you run the model yourself.
 
 ## One platform for the whole screening lifecycle
 
@@ -535,15 +608,19 @@ Screen directly from account opening, supplier onboarding or a nightly portfolio
 - Bulk screening by CSV upload with status per job
 - Match decisions including reason and evidence
 
-## Provider-neutral content and reproducible decisions
+## Supported data sources – provider-neutral and reproducible
 
-Bring the watchlist and PEP data you license. Every version is kept, the search index serves fast screening. A new provider is a new adapter – screens and rules stay untouched.
+You license the data directly from the provider of your choice; VeraGrid loads it, keeps every version and searches it in the index. A new provider is a new adapter – screens and rules stay untouched.
 
-- Dow Jones (3 feeds)
-- LSEG World-Check
-- dilisense
-- countryrisk.io
-- Public lists
+- **Dow Jones Watchlist:** Sanctions, PEPs with family members and close associates, other official lists and relationships between profiles.
+- **Dow Jones Adverse Media Entities:** Companies with negative news coverage, for example on corruption, fraud or environmental offences.
+- **Dow Jones State-Owned Companies:** State-linked companies with details on state ownership and control.
+- **LSEG World-Check:** Sanctions, PEPs, other official lists and adverse media, including native-script names and links between people and companies.
+- **dilisense:** Consolidated sanctions, PEP and debarment lists.
+- **countryrisk.io:** AML risk score per country for country-risk assessment.
+- **Public sources:** World Bank governance indicators and official country lists as a freely available basis for country risk.
+
+Automatic retrieval over HTTPS or SFTP, full and delta files on a schedule. Corrections create new versions, so every record can be read as it was on a given date.
 
 ## Traditional screening software or VeraGrid?
 
@@ -609,7 +686,7 @@ For full names, aliases and weak aliases you set separately whether matching is 
 
 ### Which data sources are supported?
 
-VeraGrid is provider-neutral and today loads Dow Jones (three feeds), LSEG World-Check, dilisense, countryrisk.io and public lists. Further providers are connected through an adapter.
+VeraGrid is provider-neutral and today loads Dow Jones (Watchlist, Adverse Media Entities and State-Owned Companies), LSEG World-Check, dilisense, countryrisk.io and public World Bank country-risk sources. Further providers are connected through an adapter.
 
 ### Can we switch from our current screening solution?
 
@@ -626,6 +703,10 @@ Customers and partners in the portfolio are screened against every new list vers
 ### Where is our data stored?
 
 You decide: when self-hosted, all data stays in your data centre; in a private cloud, in your cloud account and region. With managed SaaS we operate VeraGrid for you. In every model, customer data is kept separate from provider content.
+
+### Does VeraGrid use artificial intelligence?
+
+Yes, as an optional AI assistant. It is off by default and switched on per organisation, with an OpenAI-compatible provider of your choice, including a self-hosted model. It helps find, explain and prepare, has exactly the rights of the signed-in person and runs changes only after confirmation. It never makes match decisions or approvals.
 
 ## Next step: see VeraGrid on your database and your hosting model
 

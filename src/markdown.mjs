@@ -28,6 +28,18 @@ ${t.benefits.items.map(([, h, p]) => `- **${h}:** ${p}`).join('\n')}
 
 ${t.value.items.map((v) => `### ${v.h3}\n\n${v.p} ${v.benefit}`).join('\n\n')}
 
+## ${t.ai.h2}
+
+${t.ai.lead}
+
+${t.ai.items.map(([, h, p]) => `- **${h}:** ${p}`).join('\n')}
+
+**${t.ai.guardTitle}:**
+
+${bullets(t.ai.guard)}
+
+${t.ai.note}
+
 ## ${t.flow.h2}
 
 ${t.flow.items.map(([h, p], i) => `${i + 1}. **${h}:** ${p}`).join('\n')}
@@ -64,7 +76,9 @@ ${bullets(t.api.items)}
 
 ${t.data.lead}
 
-${bullets(t.data.items)}
+${t.data.items.map(([name, desc]) => `- **${name}:** ${desc}`).join('\n')}
+
+${t.data.delivery}
 
 ## ${t.compare.h2}
 

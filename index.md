@@ -7,7 +7,7 @@ VeraGrid deckt den ganzen Compliance-Weg ab: Namens-Check, Trefferprüfung, Vier
 - **2** Datenbanken unterstützt, eine Codebasis
 - **3** Wege, VeraGrid zu betreiben
 - **2** Mandantenmodelle zur Wahl
-- **5** Datenquellen bereits angebunden
+- **5** Datenanbieter mit sieben Feeds angebunden
 
 Web: https://www.veragrid.ch/ · info@veragrid.ch
 
@@ -50,6 +50,25 @@ REST-API für Kernbanksystem, CRM, ERP und Einkauf, dazu Massenimport von Kunden
 ### Nachvollziehbar by Design
 
 Jede Prüfung, Entscheidung, Freigabe und jeder Zugriff landet im Audit-Trail – mit Person, Begründung sowie Vorher und Nachher. Prüfzertifikate dokumentieren Eingaben, Abdeckung und Ergebnis. Antworten für Revision und Aufsicht auf Knopfdruck.
+
+## KI ist integriert, aber optional: Sie entscheiden, ob, wo und mit welchem Modell
+
+Der KI-Assistent ist standardmässig ausgeschaltet. Pro Organisation wird er eingeschaltet, mit gemeinsamem oder eigenem Anbieter – jedem OpenAI-kompatiblen Dienst, auch einem Modell im eigenen Rechenzentrum. VeraGrid funktioniert ohne KI vollständig.
+
+- **Finden und verstehen:** Fragen in Alltagssprache: «Welche Treffer warten seit über einer Woche?» – der Assistent sucht in den Akten, auf die Sie Zugriff haben, und erklärt, was er findet.
+- **Abläufe erklären:** Wie funktioniert die Freigabe, welche Berechtigung braucht ein Schritt, was darf nur ein Mensch? Antworten direkt in der Anwendung statt im Handbuch.
+- **Kontext der offenen Maske:** Der Assistent kennt die geöffnete Maske, den Datensatz und die aktiven Filter, öffnet jede Maske, die Sie öffnen dürfen, und bereitet Routineaufgaben vor – auch per Spracheingabe.
+- **Fehltreffer schneller vom Tisch:** Offensichtliche Fehltreffer werden nach festen, dokumentierten Regeln vorsortiert – nicht vom Modell. Der Analyst gibt die Liste frei; jeder Treffer erhält eine eigene Begründung und einen Audit-Eintrag.
+
+**Leitplanken, die das System erzwingt:**
+
+- Der Assistent hat genau Ihre Rechte – nicht mehr
+- Jede Änderung läuft erst nach Ihrer Bestätigung und wird protokolliert
+- Trefferentscheide, Empfehlungen, Freigaben, Richtlinien und Berechtigungen bleiben beim Menschen
+- Eine unvollständige Prüfung wird nie als sauber dargestellt
+- Tageslimits und Mengenbegrenzung pro Organisation
+
+Wird ein externer KI-Anbieter genutzt, gehen Personendaten und lizenzierte Inhalte an diesen Anbieter. Deshalb werden Datenbearbeitung und Lizenzen vor dem Einschalten geklärt – oder Sie betreiben das Modell selbst.
 
 ## Eine Plattform für den ganzen Screening-Lebenszyklus
 
@@ -109,15 +128,19 @@ Prüfen Sie direkt aus Kontoeröffnung, Lieferanten-Onboarding oder einer nächt
 - Massenprüfung per CSV-Upload mit Status je Auftrag
 - Trefferentscheid inklusive Begründung und Beleg
 
-## Anbieterneutrale Inhalte und reproduzierbare Entscheidungen
+## Unterstützte Datenquellen – anbieterneutral und reproduzierbar
 
-Bringen Sie die Watchlist- und PEP-Daten mit, die Sie lizenzieren. Jede Version bleibt gespeichert, der Suchindex liefert schnelle Treffer. Ein neuer Anbieter ist ein neuer Adapter – Masken und Regeln bleiben unberührt.
+Sie lizenzieren die Daten direkt beim Anbieter Ihrer Wahl; VeraGrid lädt sie, speichert jede Version und durchsucht sie im Index. Ein neuer Anbieter ist ein neuer Adapter – Masken und Regeln bleiben unberührt.
 
-- Dow Jones (3 Feeds)
-- LSEG World-Check
-- dilisense
-- countryrisk.io
-- Öffentliche Listen
+- **Dow Jones Watchlist:** Sanktionen, PEP mit Angehörigen und nahestehenden Personen, weitere offizielle Listen und Beziehungen zwischen Profilen.
+- **Dow Jones Adverse Media Entities:** Unternehmen mit negativer Berichterstattung, etwa zu Korruption, Betrug oder Umweltdelikten.
+- **Dow Jones State-Owned Companies:** Staatsnahe Unternehmen mit Angaben zu Staatsbesitz und Kontrolle.
+- **LSEG World-Check:** Sanktionen, PEP, weitere offizielle Listen und Adverse Media, inklusive Namen in Originalschrift und Verbindungen zwischen Personen und Firmen.
+- **dilisense:** Konsolidierte Sanktions-, PEP- und Ausschlusslisten.
+- **countryrisk.io:** AML-Risikoscore pro Land für die Länderrisikobewertung.
+- **Öffentliche Quellen:** Governance-Indikatoren der Weltbank und offizielle Länderlisten als frei verfügbare Grundlage für das Länderrisiko.
+
+Automatische Abholung per HTTPS oder SFTP, Voll- und Änderungsdateien nach Zeitplan. Korrekturen erzeugen neue Versionen; jeder Datensatz lässt sich so lesen, wie er an einem bestimmten Tag war.
 
 ## Klassische Screening-Software oder VeraGrid?
 
@@ -183,7 +206,7 @@ Für vollständige Namen, Aliasse und schwache Aliasse lässt sich jeweils festl
 
 ### Welche Datenquellen werden unterstützt?
 
-VeraGrid ist anbieterneutral und lädt heute Dow Jones (drei Feeds), LSEG World-Check, dilisense, countryrisk.io und öffentliche Listen. Weitere Anbieter werden über einen Adapter angebunden.
+VeraGrid ist anbieterneutral und lädt heute Dow Jones (Watchlist, Adverse Media Entities und State-Owned Companies), LSEG World-Check, dilisense, countryrisk.io sowie öffentliche Länderrisiko-Quellen der Weltbank. Weitere Anbieter werden über einen Adapter angebunden.
 
 ### Können wir von unserer bestehenden Screening-Lösung wechseln?
 
@@ -200,6 +223,10 @@ Kunden und Partner im Bestand werden gegen jeden neuen Listenstand geprüft. Neu
 ### Wo werden unsere Daten gespeichert?
 
 Das entscheiden Sie: Beim Self-Hosting bleiben alle Daten in Ihrem Rechenzentrum, in der Private Cloud in Ihrem Cloud-Konto und Ihrer Region. Beim Managed SaaS betreiben wir VeraGrid für Sie. In jedem Modell sind Kundendaten von den Inhalten der Datenanbieter getrennt.
+
+### Nutzt VeraGrid künstliche Intelligenz?
+
+Ja, als optionalen KI-Assistenten. Er ist standardmässig aus und wird pro Organisation eingeschaltet, mit einem OpenAI-kompatiblen Anbieter Ihrer Wahl, auch einem selbst betriebenen Modell. Er hilft beim Finden, Erklären und Vorbereiten, hat genau die Rechte der angemeldeten Person und führt Änderungen nur nach Bestätigung aus. Trefferentscheide und Freigaben trifft er nie.
 
 ## Nächster Schritt: VeraGrid auf Ihrer Datenbank und in Ihrem Hosting-Modell
 
