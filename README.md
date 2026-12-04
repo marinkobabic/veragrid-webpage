@@ -12,6 +12,7 @@ Three languages, each with its own URL for search engines: German `/`, French `/
 | `src/site.mjs` | Domain, contact address, languages. |
 | `scripts/build.mjs` | Generates `index.html`, `fr/index.html`, `en/index.html`, `sitemap.xml` and `llms.txt`. |
 | `assets/` | Stylesheet, logo, favicons and tile icons (white pictograms from the customer introduction deck). |
+| `favicon.ico`, `site.webmanifest` | Root favicon for browsers that ask for `/favicon.ico`, and the web app manifest (name, colours, icons incl. maskable). |
 | `robots.txt`, `CNAME`, `.nojekyll`, `404.html` | Static files for GitHub Pages; `robots.txt` explicitly allows search and AI crawlers. |
 
 ## Change text

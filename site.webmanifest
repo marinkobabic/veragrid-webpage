@@ -1,0 +1,20 @@
+{
+  "name": "VeraGrid – Sanctions, PEP and watchlist screening",
+  "short_name": "VeraGrid",
+  "description": "Sanctions, PEP, watchlist and adverse-media screening for banks and companies – self-hosted, private cloud or SaaS.",
+  "lang": "de",
+  "dir": "ltr",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "minimal-ui",
+  "background_color": "#FFFFFF",
+  "theme_color": "#4F46E5",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    { "src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/assets/favicon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/favicon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
