@@ -50,9 +50,8 @@ function head(t) {
   <link rel="manifest" href="/site.webmanifest">
   <meta name="application-name" content="${SITE.name}">
   <meta name="apple-mobile-web-app-title" content="${SITE.name}">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caladea:wght@700&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="/assets/fonts/carlito-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/caladea-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/styles.css">
   <script type="application/ld+json">${JSON.stringify(structuredData(t))}</script>`;
 }
@@ -293,6 +292,9 @@ export function renderPage(t) {
     <div class="wrap footer-inner">
       <span>© ${new Date().getFullYear()} ${SITE.name} · ${esc(t.origin)} · ${esc(t.footer.tagline)}</span>
       <span>${LOCALES.map((l) => `<a href="${l.path}" hreflang="${l.lang}">${esc(l.name)}</a>`).join(' · ')} · <a href="mailto:${SITE.email}">${SITE.email}</a></span>
+    </div>
+    <div class="wrap credits">
+      <a href="https://fontawesome.com/license/free" rel="license noopener">${esc(t.footer.icons)}</a> · <a href="/assets/fonts/OFL.txt" rel="license">${esc(t.footer.fonts)}</a>
     </div>
   </footer>
 </body>

@@ -13,7 +13,8 @@ Three languages, each with its own URL for search engines: German `/`, French `/
 | `scripts/build.mjs` | Generates the HTML and Markdown page per language, `sitemap.xml`, `llms.txt` and `llms-full.txt`; fails if a title exceeds 60 or a description 160 characters. |
 | `scripts/og-images.py` | Renders the 1200×630 social preview images `assets/og-{de,fr,en}.png` (Pillow; rerun when the hero texts change). |
 | `src/markdown.mjs` | Markdown version of each page for AI assistants (`/index.md`, `/fr/index.md`, `/en/index.md`). |
-| `assets/` | Stylesheet, logo, favicons and tile icons (white pictograms from the customer introduction deck). |
+| `assets/` | Stylesheet, logo, favicons and tile icons. The tile icons are Font Awesome Free 5 solid icons (CC BY 4.0, credited in the footer); `icons/sparkle.png` is our own. |
+| `assets/fonts/` | Carlito and Caladea (SIL OFL 1.1, licence in `OFL.txt`), served from this site so no visitor data goes to Google. |
 | `favicon.ico`, `site.webmanifest` | Root favicon for browsers that ask for `/favicon.ico`, and the web app manifest (name, colours, icons incl. maskable). |
 | `robots.txt`, `CNAME`, `.nojekyll`, `404.html` | Static files for GitHub Pages; `robots.txt` explicitly allows search and AI crawlers. |
 

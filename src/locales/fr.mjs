@@ -274,5 +274,5 @@ export default {
     subject: 'Démo VeraGrid',
   },
   origin: 'Swiss made · Développé à Zurich',
-  footer: { tagline: 'Filtrage sanctions, PPE et listes de surveillance pour banques et entreprises' },
+  footer: { tagline: 'Filtrage sanctions, PPE et listes de surveillance pour banques et entreprises', icons: 'Icônes : Font Awesome Free (CC BY 4.0)', fonts: 'Polices : Carlito et Caladea (SIL OFL 1.1)' },
 };

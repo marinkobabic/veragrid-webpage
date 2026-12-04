@@ -274,5 +274,5 @@ export default {
     subject: 'Demo VeraGrid',
   },
   origin: 'Swiss made · Entwickelt in Zürich',
-  footer: { tagline: 'Sanktions-, PEP- und Watchlist-Screening für Banken und Unternehmen' },
+  footer: { tagline: 'Sanktions-, PEP- und Watchlist-Screening für Banken und Unternehmen', icons: 'Icons: Font Awesome Free (CC BY 4.0)', fonts: 'Schriften: Carlito und Caladea (SIL OFL 1.1)' },
 };
