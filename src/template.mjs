@@ -8,6 +8,8 @@ export const markdownPath = (path) => `${path}index.md`;
 const MODIFIED = new Date().toISOString().slice(0, 10);
 // Tile icon from the customer introduction deck: white pictogram in an indigo circle.
 const icon = (name) => `<span class="icon" aria-hidden="true"><img src="/assets/icons/${name}.png" alt="" width="22" height="22" loading="lazy"></span>`;
+// Swiss flag: white cross on red, arms one sixth longer than wide.
+const SWISS_FLAG = '<svg class="flag" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#DA291C"/><path d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z" fill="#fff"/></svg>';
 // The VeraGrid mark as in the customer introduction deck: white V with a lavender bar on indigo.
 const LOGO = '<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#4F46E5"/><path d="M11 10.5h10" stroke="#A5A0FF" stroke-width="2.6" stroke-linecap="round"/><path d="M8 10.5 16 23l8-12.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
@@ -116,7 +118,7 @@ function hero(t) {
       <div class="wrap">
         <div class="hero-grid">
           <div>
-            <p class="origin-badge">${esc(t.origin)}</p>
+            <p class="origin-badge">${SWISS_FLAG}${esc(t.origin)}</p>
             <p class="eyebrow">${esc(h.eyebrow)}</p>
             <h1>${esc(h.h1)}</h1>
             <p class="lead">${esc(h.lead)}</p>

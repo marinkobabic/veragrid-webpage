@@ -39,7 +39,7 @@ def render(lang, md_path, out_path):
     md = open(md_path, encoding="utf-8").read()
     title = re.search(r"^# (.+)$", md, re.M).group(1)
     stats = re.findall(r"^- \*\*(\d+)\*\* (.+)$", md, re.M)
-    origin = re.search(r"^(Made in Switzerland.*)$", md, re.M).group(1)
+    origin = re.search(r"^(Swiss made.*)$", md, re.M).group(1)
 
     img = Image.new("RGB", (1200, 630), NAVY)
     draw = ImageDraw.Draw(img)
@@ -51,6 +51,12 @@ def render(lang, md_path, out_path):
     small = font(["Calibri.ttf", "Georgia.ttf"], 26)
     draw.text((1128, 72), "www.veragrid.ch", font=small, fill=MUTED, anchor="ra")
     draw.text((1128, 106), origin, font=small, fill=LAVENDER, anchor="ra")
+    # Swiss flag left of the origin line: white cross on red, arms one sixth longer than wide.
+    fx = 1128 - int(draw.textlength(origin, font=small)) - 40
+    draw.rounded_rectangle([fx, 106, fx + 28, 134], radius=5, fill=(218, 41, 28))
+    u = 28 / 32
+    draw.rectangle([fx + 13 * u, 106 + 6 * u, fx + 19 * u, 106 + 26 * u], fill="white")
+    draw.rectangle([fx + 6 * u, 106 + 13 * u, fx + 26 * u, 106 + 19 * u], fill="white")
 
     size = 62
     while True:

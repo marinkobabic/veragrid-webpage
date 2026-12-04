@@ -273,6 +273,6 @@ export default {
     button: 'Demo vereinbaren',
     subject: 'Demo VeraGrid',
   },
-  origin: 'Made in Switzerland · Zürich',
+  origin: 'Swiss made · Entwickelt in Zürich',
   footer: { tagline: 'Sanktions-, PEP- und Watchlist-Screening für Banken und Unternehmen' },
 };

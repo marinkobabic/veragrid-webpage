@@ -9,7 +9,7 @@ VeraGrid deckt den ganzen Compliance-Weg ab: Namensprüfung, Trefferprüfung, Vi
 - **2** Mandantenmodelle zur Wahl
 - **5** Datenanbieter mit sieben Feeds angebunden
 
-Made in Switzerland · Zürich
+Swiss made · Entwickelt in Zürich
 
 Web: https://www.veragrid.ch/ · info@veragrid.ch
 
@@ -261,7 +261,7 @@ VeraGrid couvre tout le parcours de conformité : vérification de nom, analyse 
 - **2** modèles de mandants au choix
 - **5** fournisseurs de données, sept flux raccordés
 
-Made in Switzerland · Zurich
+Swiss made · Développé à Zurich
 
 Web: https://www.veragrid.ch/fr/ · info@veragrid.ch
 
@@ -513,7 +513,7 @@ VeraGrid covers the whole compliance path: name check, match review, four-eyes a
 - **2** tenancy models to choose from
 - **5** data providers with seven feeds connected
 
-Made in Switzerland · Zurich
+Swiss made · Developed in Zurich
 
 Web: https://www.veragrid.ch/en/ · info@veragrid.ch
 
