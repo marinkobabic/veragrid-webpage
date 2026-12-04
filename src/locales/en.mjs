@@ -3,8 +3,8 @@ export default {
   path: '/en/',
   ogLocale: 'en_GB',
   meta: {
-    title: 'VeraGrid – Sanctions, PEP and watchlist screening for banks and companies',
-    description: 'Sanctions, PEP, watchlist and adverse-media screening that fits your infrastructure: self-hosted, private cloud or SaaS, two tenancy models, fast name check, REST API, PostgreSQL instead of an Oracle licence.',
+    title: 'Sanctions & PEP Screening for Banks and Companies | VeraGrid',
+    description: 'Sanctions, PEP, watchlist and adverse-media screening for banks and companies: self-hosted, private cloud or SaaS, multi-tenant, REST API, no Oracle licence.',
     keywords: 'sanctions screening, sanctions list screening, PEP screening, politically exposed persons, watchlist screening, adverse media, AML software, KYC, name matching, compliance software Switzerland, self-hosted, multi-tenant',
     category: 'Sanctions, PEP and watchlist screening (AML/KYC compliance)',
     audience: 'Banks, insurers, wealth managers, industrial and trading companies, compliance service providers',
@@ -15,7 +15,7 @@ export default {
   },
   hero: {
     eyebrow: 'Sanctions · PEP · Watchlists · Adverse media',
-    h1: 'Screening that fits your infrastructure – not the other way round.',
+    h1: 'Sanctions and PEP screening that fits your infrastructure – not the other way round.',
     lead: 'VeraGrid covers the whole compliance path: name check, match review, four-eyes approval, ongoing monitoring and audit-proof evidence. Every architecture decision stays with you – database, hosting and tenancy model.',
     cta: 'Request a demo',
     cta2: 'Your benefits',
@@ -182,11 +182,27 @@ export default {
       ['folder', 'Retention and privacy', 'Governed deletion, legal holds and orderly offboarding of organisations.'],
     ],
   },
+  glossary: {
+    eyebrow: 'Glossary',
+    h2: 'Key terms in sanctions and PEP screening',
+    lead: 'In brief – for compliance, IT and management.',
+    items: [
+      ['Sanctions screening', 'Comparing customers, business partners and other parties against sanctions lists, for example from the UN, EU, SECO and OFAC, to detect prohibited business relationships.'],
+      ['PEP (politically exposed person)', 'A person holding a prominent public function, together with their family members and close associates. Relationships with PEPs require enhanced due diligence.'],
+      ['Watchlist screening', 'Checking against further risk lists, for example lists from law-enforcement and supervisory authorities or debarment lists.'],
+      ['Adverse media', 'Negative news coverage about a person or company, for example on corruption, fraud or money laundering.'],
+      ['False positive', 'A hit caused only by a similar name that, after review, turns out to be a different person or company.'],
+      ['Four-eyes principle', 'One person recommends a decision, a second, independent person approves it.'],
+      ['Ongoing monitoring', 'Existing customers and partners are re-screened automatically whenever lists or profiles change.'],
+      ['Multi-tenancy', 'Several organisations use the same installation while their data stays strictly separated.'],
+    ],
+  },
   faq: {
     eyebrow: 'FAQ',
     h2: 'Frequently asked questions',
     items: [
       ['What is VeraGrid?', 'VeraGrid is software for sanctions, PEP, watchlist and adverse-media screening. Banks and companies use it to screen customers and business partners, investigate hits, approve decisions under the four-eyes principle, monitor their portfolio continuously and prove every check in an audit-proof way.'],
+      ['Who is VeraGrid for?', 'For banks, wealth managers and insurers as well as industrial and trading companies that must screen customers, suppliers and partners – and for service providers that run screening for several clients.'],
       ['Can VeraGrid run in the cloud and in our own data centre?', 'Yes. VeraGrid runs in your own data centre or on Kubernetes (Helm chart included), in your private cloud or as managed SaaS. All three use the same container images; moving from SaaS to self-hosted later is possible.'],
       ['Does VeraGrid need an Oracle database?', 'No. PostgreSQL is the default, open source with no licence cost. Oracle Database 19c+ is supported for organisations where it is the standard, but it is not required.'],
       ['Is VeraGrid multi-tenant?', 'Yes, in two models: a shared database in which every record carries its tenant id, or a dedicated database with its own login role per organisation. A person can belong to several organisations but always works visibly in exactly one.'],
@@ -194,6 +210,9 @@ export default {
       ['How are false positives reduced?', 'For full names, aliases and weak aliases you set separately whether matching is exact, phonetic or fuzzy. Threshold, sensitivity, country reference and filters come on top.'],
       ['Which data sources are supported?', 'VeraGrid is provider-neutral and today loads Dow Jones (three feeds), LSEG World-Check, dilisense, countryrisk.io and public lists. Further providers are connected through an adapter.'],
       ['Can we switch from our current screening solution?', 'Yes. Customer and partner portfolios can be imported by file as bulk screening. VeraGrid can then run in parallel with your current solution until the results have been compared and signed off.'],
+      ['Which sanctions lists are covered?', 'Sanctions lists come through licensed data providers such as Dow Jones, LSEG World-Check and dilisense. They cover the common official lists, including the UN, EU, SECO, OFAC and UK. The exact coverage depends on the licensed data product.'],
+      ['How does ongoing monitoring work?', 'Customers and partners in the portfolio are screened against every new list version. New or changed hits appear as alerts showing before and after in the responsible person’s work queue, and are reviewed and approved like any other hit.'],
+      ['Where is our data stored?', 'You decide: when self-hosted, all data stays in your data centre; in a private cloud, in your cloud account and region. With managed SaaS we operate VeraGrid for you. In every model, customer data is kept separate from provider content.'],
     ],
   },
   cta: {

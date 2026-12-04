@@ -3,8 +3,8 @@ export default {
   path: '/',
   ogLocale: 'de_CH',
   meta: {
-    title: 'VeraGrid – Sanktions-, PEP- und Watchlist-Screening für Banken und Unternehmen',
-    description: 'Sanktions-, PEP-, Watchlist- und Adverse-Media-Screening, das sich Ihrer Infrastruktur anpasst: Self-Hosting, Private Cloud oder SaaS, zwei Mandantenmodelle, schneller Namens-Check, REST-API, PostgreSQL statt Oracle-Lizenz.',
+    title: 'Sanktions- und PEP-Screening für Banken & Firmen | VeraGrid',
+    description: 'Sanktions-, PEP- und Watchlist-Screening für Banken und Unternehmen: Self-Hosting, Private Cloud oder SaaS, mandantenfähig, REST-API, ohne Oracle-Lizenz.',
     keywords: 'Sanktionsprüfung, Sanktionslisten-Screening, PEP-Screening, Watchlist-Screening, Adverse Media, AML Software, KYC, Namensabgleich, Compliance Software Schweiz, GwG, Self-Hosting, mandantenfähig',
     category: 'Sanktions-, PEP- und Watchlist-Screening (AML/KYC-Compliance)',
     audience: 'Banken, Versicherungen, Vermögensverwalter, Industrie- und Handelsunternehmen, Compliance-Dienstleister',
@@ -15,7 +15,7 @@ export default {
   },
   hero: {
     eyebrow: 'Sanktionen · PEP · Watchlists · Adverse Media',
-    h1: 'Screening, das sich Ihrer Infrastruktur anpasst – nicht umgekehrt.',
+    h1: 'Sanktions- und PEP-Screening, das sich Ihrer Infrastruktur anpasst – nicht umgekehrt.',
     lead: 'VeraGrid deckt den ganzen Compliance-Weg ab: Namens-Check, Trefferprüfung, Vier-Augen-Freigabe, laufende Überwachung und revisionssicherer Nachweis. Jede Architekturentscheidung bleibt bei Ihnen – Datenbank, Hosting und Mandantenmodell.',
     cta: 'Demo anfragen',
     cta2: 'Ihr Nutzen',
@@ -182,11 +182,27 @@ export default {
       ['folder', 'Aufbewahrung und Datenschutz', 'Gesteuerte Löschung, Legal Holds und geordneter Austritt von Organisationen.'],
     ],
   },
+  glossary: {
+    eyebrow: 'Glossar',
+    h2: 'Die wichtigsten Begriffe im Sanktions- und PEP-Screening',
+    lead: 'Kurz erklärt – für Fachbereich, IT und Geschäftsleitung.',
+    items: [
+      ['Sanktionsprüfung', 'Abgleich von Kunden, Geschäftspartnern und weiteren Beteiligten mit Sanktionslisten, etwa von UNO, EU, SECO und OFAC, um verbotene Geschäftsbeziehungen zu erkennen.'],
+      ['PEP (politisch exponierte Person)', 'Person mit einem prominenten öffentlichen Amt sowie ihre Familienangehörigen und nahestehenden Personen. Geschäftsbeziehungen mit PEP verlangen erhöhte Sorgfalt.'],
+      ['Watchlist-Screening', 'Prüfung gegen weitere Risikolisten, zum Beispiel Listen von Strafverfolgungs- und Aufsichtsbehörden oder Ausschlusslisten.'],
+      ['Adverse Media', 'Negative Medienberichte über eine Person oder Firma, etwa zu Korruption, Betrug oder Geldwäscherei.'],
+      ['Fehltreffer (False Positive)', 'Ein Treffer, der nur wegen Namensähnlichkeit entsteht und sich nach Abklärung als andere Person oder Firma herausstellt.'],
+      ['Vier-Augen-Prinzip', 'Eine Person empfiehlt eine Entscheidung, eine zweite, unabhängige Person gibt sie frei.'],
+      ['Laufende Überwachung', 'Bestehende Kunden und Partner werden automatisch erneut geprüft, sobald sich Listen oder Profile ändern.'],
+      ['Mandantenfähigkeit', 'Mehrere Organisationen nutzen dieselbe Installation, ihre Daten bleiben aber strikt voneinander getrennt.'],
+    ],
+  },
   faq: {
     eyebrow: 'FAQ',
     h2: 'Häufige Fragen',
     items: [
       ['Was ist VeraGrid?', 'VeraGrid ist eine Software für Sanktions-, PEP-, Watchlist- und Adverse-Media-Screening. Banken und Unternehmen prüfen damit Kunden und Geschäftspartner, klären Treffer ab, geben Entscheidungen im Vier-Augen-Prinzip frei, überwachen ihren Bestand laufend und weisen jede Prüfung revisionssicher nach.'],
+      ['Für wen ist VeraGrid geeignet?', 'Für Banken, Vermögensverwalter und Versicherungen ebenso wie für Industrie- und Handelsunternehmen, die Kunden, Lieferanten und Partner prüfen müssen – und für Dienstleister, die das Screening für mehrere Kunden übernehmen.'],
       ['Kann VeraGrid in der Cloud und im eigenen Rechenzentrum betrieben werden?', 'Ja. VeraGrid läuft im eigenen Rechenzentrum bzw. auf Kubernetes (Helm-Chart inklusive), in Ihrer Private Cloud oder als Managed SaaS. Alle drei Varianten nutzen dieselben Container-Images; ein späterer Wechsel von SaaS zu Self-Hosting ist möglich.'],
       ['Braucht VeraGrid eine Oracle-Datenbank?', 'Nein. Standard ist PostgreSQL, Open Source ohne Lizenzkosten. Oracle Database 19c+ wird für Häuser unterstützt, in denen es Standard ist, ist aber keine Voraussetzung.'],
       ['Ist VeraGrid mandantenfähig?', 'Ja, in zwei Modellen: eine gemeinsame Datenbank, in der jeder Datensatz die Mandantenkennung trägt, oder eine eigene Datenbank mit eigener Login-Rolle pro Organisation. Eine Person kann mehreren Organisationen angehören, arbeitet aber immer sichtbar in genau einer.'],
@@ -194,6 +210,9 @@ export default {
       ['Wie werden Fehltreffer reduziert?', 'Für vollständige Namen, Aliasse und schwache Aliasse lässt sich jeweils festlegen, ob exakt, phonetisch oder unscharf gesucht wird. Dazu kommen Schwelle, Sensitivität, Länderbezug und Filter.'],
       ['Welche Datenquellen werden unterstützt?', 'VeraGrid ist anbieterneutral und lädt heute Dow Jones (drei Feeds), LSEG World-Check, dilisense, countryrisk.io und öffentliche Listen. Weitere Anbieter werden über einen Adapter angebunden.'],
       ['Können wir von unserer bestehenden Screening-Lösung wechseln?', 'Ja. Kunden- und Partnerbestände lassen sich per Datei als Massenprüfung importieren. So kann VeraGrid parallel zur bisherigen Lösung laufen, bis die Ergebnisse verglichen und abgenommen sind.'],
+      ['Welche Sanktionslisten sind abgedeckt?', 'Die Sanktionslisten kommen über die lizenzierten Datenanbieter wie Dow Jones, LSEG World-Check und dilisense. Diese decken die gängigen offiziellen Listen ab, darunter UNO, EU, SECO, OFAC und UK. Welche Listen genau enthalten sind, hängt vom lizenzierten Datenprodukt ab.'],
+      ['Wie funktioniert die laufende Überwachung?', 'Kunden und Partner im Bestand werden gegen jeden neuen Listenstand geprüft. Neue oder geänderte Treffer erscheinen als Alarm mit Vorher und Nachher im Arbeitskorb der verantwortlichen Person und werden wie jeder andere Treffer abgeklärt und freigegeben.'],
+      ['Wo werden unsere Daten gespeichert?', 'Das entscheiden Sie: Beim Self-Hosting bleiben alle Daten in Ihrem Rechenzentrum, in der Private Cloud in Ihrem Cloud-Konto und Ihrer Region. Beim Managed SaaS betreiben wir VeraGrid für Sie. In jedem Modell sind Kundendaten von den Inhalten der Datenanbieter getrennt.'],
     ],
   },
   cta: {

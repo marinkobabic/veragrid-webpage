@@ -3,8 +3,8 @@ export default {
   path: '/fr/',
   ogLocale: 'fr_CH',
   meta: {
-    title: 'VeraGrid – Filtrage sanctions, PPE et listes de surveillance pour banques et entreprises',
-    description: 'Filtrage sanctions, PPE, listes de surveillance et médias défavorables qui s’adapte à votre infrastructure : auto-hébergement, cloud privé ou SaaS, deux modèles multi-mandants, contrôle de noms rapide, API REST, PostgreSQL sans licence Oracle.',
+    title: 'Filtrage sanctions et PPE pour banques | VeraGrid',
+    description: 'Filtrage sanctions, PPE et listes de surveillance pour banques et entreprises : auto-hébergé, cloud privé ou SaaS, multi-mandant, API REST, sans Oracle.',
     keywords: 'filtrage des sanctions, screening sanctions, filtrage PPE, personnes politiquement exposées, listes de surveillance, médias défavorables, logiciel LBA, KYC, conformité Suisse, LBA, auto-hébergement, multi-mandant',
     category: 'Filtrage sanctions, PPE et listes de surveillance (conformité LBA/KYC)',
     audience: 'Banques, assurances, gérants de fortune, entreprises industrielles et commerciales, prestataires de conformité',
@@ -15,7 +15,7 @@ export default {
   },
   hero: {
     eyebrow: 'Sanctions · PPE · Listes de surveillance · Médias défavorables',
-    h1: 'Un filtrage qui s’adapte à votre infrastructure – et non l’inverse.',
+    h1: 'Un filtrage sanctions et PPE qui s’adapte à votre infrastructure – et non l’inverse.',
     lead: 'VeraGrid couvre tout le parcours de conformité : contrôle de noms, analyse des correspondances, validation selon le principe des quatre yeux, surveillance continue et preuve auditable. Chaque choix d’architecture vous appartient – base de données, hébergement et modèle de mandants.',
     cta: 'Demander une démo',
     cta2: 'Vos bénéfices',
@@ -182,11 +182,27 @@ export default {
       ['folder', 'Conservation et protection des données', 'Effacement gouverné, gels juridiques et sortie ordonnée des organisations.'],
     ],
   },
+  glossary: {
+    eyebrow: 'Glossaire',
+    h2: 'Les notions clés du filtrage sanctions et PPE',
+    lead: 'En bref – pour les métiers, l’IT et la direction.',
+    items: [
+      ['Filtrage des sanctions', 'Comparaison des clients, partenaires et autres parties avec les listes de sanctions, par exemple de l’ONU, de l’UE, du SECO et de l’OFAC, afin de détecter les relations d’affaires interdites.'],
+      ['PPE (personne politiquement exposée)', 'Personne exerçant une fonction publique importante, ainsi que les membres de sa famille et ses proches. Les relations avec des PPE exigent une diligence renforcée.'],
+      ['Filtrage des listes de surveillance', 'Contrôle par rapport à d’autres listes de risques, par exemple celles d’autorités pénales ou de surveillance, ou des listes d’exclusion.'],
+      ['Médias défavorables', 'Articles de presse négatifs sur une personne ou une entreprise, par exemple concernant la corruption, la fraude ou le blanchiment d’argent.'],
+      ['Faux positif', 'Correspondance due à une simple similitude de nom, qui se révèle après analyse concerner une autre personne ou entreprise.'],
+      ['Principe des quatre yeux', 'Une personne recommande une décision, une seconde personne indépendante la valide.'],
+      ['Surveillance continue', 'Les clients et partenaires existants sont recontrôlés automatiquement dès que les listes ou les profils changent.'],
+      ['Multi-mandant', 'Plusieurs organisations utilisent la même installation, mais leurs données restent strictement séparées.'],
+    ],
+  },
   faq: {
     eyebrow: 'FAQ',
     h2: 'Questions fréquentes',
     items: [
       ['Qu’est-ce que VeraGrid ?', 'VeraGrid est un logiciel de filtrage des sanctions, des PPE, des listes de surveillance et des médias défavorables. Banques et entreprises l’utilisent pour contrôler clients et partenaires, clarifier les correspondances, valider les décisions selon le principe des quatre yeux, surveiller leur portefeuille en continu et prouver chaque contrôle de manière auditable.'],
+      ['À qui s’adresse VeraGrid ?', 'Aux banques, gérants de fortune et assurances, ainsi qu’aux entreprises industrielles et commerciales qui doivent contrôler clients, fournisseurs et partenaires – et aux prestataires qui assurent le filtrage pour plusieurs clients.'],
       ['VeraGrid peut-il être exploité dans le cloud et dans notre propre centre de données ?', 'Oui. VeraGrid fonctionne dans votre centre de données ou sur Kubernetes (chart Helm inclus), dans votre cloud privé ou en SaaS géré. Les trois variantes utilisent les mêmes images de conteneurs ; un passage ultérieur du SaaS à l’auto-hébergement est possible.'],
       ['VeraGrid nécessite-t-il une base de données Oracle ?', 'Non. PostgreSQL est la base par défaut, open source et sans coût de licence. Oracle Database 19c+ est pris en charge pour les établissements où il est la norme, mais n’est pas requis.'],
       ['VeraGrid est-il multi-mandant ?', 'Oui, selon deux modèles : une base partagée dans laquelle chaque enregistrement porte l’identifiant du mandant, ou une base dédiée avec son propre rôle de connexion par organisation. Une personne peut appartenir à plusieurs organisations mais travaille toujours de façon visible dans une seule.'],
@@ -194,6 +210,9 @@ export default {
       ['Comment les faux positifs sont-ils réduits ?', 'Pour les noms complets, les alias et les alias faibles, vous définissez séparément si la recherche est exacte, phonétique ou approximative. S’y ajoutent seuil, sensibilité, référence pays et filtres.'],
       ['Quelles sources de données sont prises en charge ?', 'VeraGrid est neutre vis-à-vis des fournisseurs et charge aujourd’hui Dow Jones (trois flux), LSEG World-Check, dilisense, countryrisk.io et des listes publiques. D’autres fournisseurs sont raccordés via un adaptateur.'],
       ['Pouvons-nous migrer depuis notre solution de filtrage actuelle ?', 'Oui. Les portefeuilles clients et partenaires peuvent être importés par fichier en contrôle de masse. VeraGrid peut ainsi fonctionner en parallèle de la solution actuelle jusqu’à ce que les résultats soient comparés et validés.'],
+      ['Quelles listes de sanctions sont couvertes ?', 'Les listes de sanctions proviennent des fournisseurs de données sous licence tels que Dow Jones, LSEG World-Check et dilisense. Ils couvrent les listes officielles usuelles, dont celles de l’ONU, de l’UE, du SECO, de l’OFAC et du Royaume-Uni. La couverture exacte dépend du produit de données sous licence.'],
+      ['Comment fonctionne la surveillance continue ?', 'Les clients et partenaires du portefeuille sont contrôlés à chaque nouvelle version des listes. Les correspondances nouvelles ou modifiées apparaissent en alerte, avec l’état avant et après, dans la file de travail du responsable, puis sont clarifiées et validées comme toute autre correspondance.'],
+      ['Où nos données sont-elles stockées ?', 'C’est vous qui décidez : en auto-hébergement, toutes les données restent dans votre centre de données ; en cloud privé, dans votre compte cloud et votre région. En SaaS géré, nous exploitons VeraGrid pour vous. Dans tous les cas, les données clients sont séparées des contenus des fournisseurs.'],
     ],
   },
   cta: {

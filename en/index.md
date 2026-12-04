@@ -1,0 +1,200 @@
+# Sanctions and PEP screening that fits your infrastructure – not the other way round.
+
+> Sanctions, PEP, watchlist and adverse-media screening for banks and companies: self-hosted, private cloud or SaaS, multi-tenant, REST API, no Oracle licence.
+
+VeraGrid covers the whole compliance path: name check, match review, four-eyes approval, ongoing monitoring and audit-proof evidence. Every architecture decision stays with you – database, hosting and tenancy model.
+
+- **2** databases supported, one codebase
+- **3** ways to run VeraGrid
+- **2** tenancy models to choose from
+- **5** content sources connected today
+
+Web: https://www.veragrid.ch/en/ · info@veragrid.ch
+
+## Screening platforms often force trade-offs that compliance and IT teams should not have to accept
+
+- **Too many false positives:** Every unclear hit ties up an analyst. Without tunable search logic, every name variant becomes a ticket – and onboarding waits.
+- **Technology lock-in:** A mandated database, cloud or runtime ties you to one vendor’s licences, roadmap and price list – all the more when the product changes owner.
+- **Rigid tenancy:** Shared data stores blur isolation; separate installs per entity multiply operations and cost.
+- **Opaque decisions:** Overwritten content and rule changes make it hard to prove why a decision was made.
+
+## VeraGrid turns screening into a controlled, efficient and audit-ready process
+
+- **Lower risk:** Sanctions, PEP, watchlist and adverse media in one pass – plus ongoing monitoring, so new exposure is caught after onboarding too.
+- **Higher efficiency:** One workflow from request to approval: bulk import, accountable work queues with deadlines, decisions with recorded reasons.
+- **Predictable cost and control:** No database licence lock-in, your choice of hosting, per-organisation plans and entitlements with transparent usage.
+- **Audit-ready by default:** Every decision keeps its evidence, reasons and approvals; any case can be traced exactly as it was decided.
+
+## Complete screening coverage – with every architecture decision left to you
+
+### Fast, tunable name check
+
+Enter name, country and threshold – hits come from the search index in seconds, filterable by individual, company, vessel, PEP, sanction, crime and nationality. Exact, phonetic and fuzzy matching can be set separately for names, aliases and weak aliases. Fewer false positives, shorter onboarding times.
+
+### No database lock-in
+
+PostgreSQL by default – open source, no licence cost. Oracle Database is supported. Business code contains no vendor-specific SQL. No mandatory Oracle licences, no vendor lock-in.
+
+### Deploy where you need it
+
+Self-hosted, private cloud or managed SaaS – from the same container images, with a Helm chart for Kubernetes. You decide by regulation and cost, not by product limits.
+
+### Multi-tenancy, your way
+
+A shared database with logical separation or a dedicated database per organisation. People switch between organisations without signing in again – and never see anyone else’s data. For banks, corporate groups and service providers with many clients.
+
+### Fits into your landscape
+
+REST API for core banking, CRM, ERP and procurement, plus bulk import of customer and partner lists. Every row is either imported or reported back with its error. No interface project needed to get started.
+
+### Traceable by design
+
+Every check, decision, approval and access is recorded in the audit trail – with the person, the reason and before and after. Screening certificates document inputs, coverage and result. Answers for auditors and supervisors at the push of a button.
+
+## One platform for the whole screening lifecycle
+
+1. **Screen:** Individual check, name check or bulk screening of whole portfolios by file upload.
+2. **Investigate:** Compare the hit with the profile, the risk spider chart (five indicators) and the relationship network.
+3. **Decide:** Resolve hits with a reason and attach evidence. Recommendation and approval by different people – enforced by the system.
+4. **Monitor:** Screen existing customers and partners continuously against new list versions; changes appear as alerts showing before and after.
+5. **Prove:** Screening certificate, search history and audit trail – years later, exactly as known at the time of the decision.
+
+Incomplete or failed checks are never reported as “no match”. Missing risk data is shown as “not available”, never as zero.
+
+## For banks: Due diligence with the four-eyes principle
+
+- Customers, beneficial owners, authorised representatives and related parties
+- Ownership and control chains as a graph, with evidence on every link
+- PEP assessment with roles, checklist and enhanced due diligence
+- Work queues with owners, deadlines and escalation
+- Add-on transaction analysis: explainable deviations from each account’s own history
+
+## For companies: Onboard business partners safely
+
+- Customers, suppliers, distributors and agents in one register
+- Company-specific screening and decision policies
+- Country risk from recognised public sources
+- Bulk screening and ongoing monitoring of whole portfolios
+- Business units and group companies cleanly separated
+
+## Run VeraGrid where your risk, regulatory and cost requirements demand – from the same container images
+
+- **Self-hosted** (Your data centre or Kubernetes): Helm chart included; Data never leaves your perimeter; PostgreSQL or your Oracle database.
+- **Private cloud** (Your cloud account and region): You control network and access; Same images, same configuration; Built on open, standard building blocks.
+- **Managed SaaS** (Operated for you): Fastest time to value; Operations, updates and list refreshes included; Move to self-hosted at any time.
+
+## Multi-tenancy your way: a shared database with logical separation, or a dedicated database per organisation
+
+- **A – Shared database, logical separation:** One application database; every record carries its tenant id and every access is filtered by it. Lean to operate – on Oracle too.
+- **B – Database per organisation:** Every organisation gets its own database with its own login role, created automatically. Maximum isolation and an own address per organisation.
+
+In both models provider content lives in its own database, separate from customer data. Access across organisations is only possible through explicit, logged grants.
+
+## VeraGrid fits into your existing landscape instead of replacing it
+
+Screen directly from account opening, supplier onboarding or a nightly portfolio run. Results follow the same case, approval and audit process as manual checks – and statuses flow traceably back to your systems.
+
+- Name check with threshold, country, sensitivity and filters
+- Start and query screening runs for registered parties
+- Bulk screening by CSV upload with status per job
+- Match decisions including reason and evidence
+
+## Provider-neutral content and reproducible decisions
+
+Bring the watchlist and PEP data you license. Every version is kept, the search index serves fast screening. A new provider is a new adapter – screens and rules stay untouched.
+
+- Dow Jones (3 feeds)
+- LSEG World-Check
+- dilisense
+- countryrisk.io
+- Public lists
+
+## Traditional screening software or VeraGrid?
+
+| Criterion | Traditional on-premise solution | VeraGrid |
+|---|---|---|
+| Operation | Installed in your own data centre | Self-hosted, private cloud or SaaS – the same images |
+| Database | Often requires Oracle | PostgreSQL (open source); Oracle supported |
+| Tenants | One installation per institution | Shared database or a database per organisation |
+| Name check | Fixed search logic | Exact, phonetic and fuzzy matching, tunable per name type |
+| Go-live | Interface project per customer | REST API and bulk import from day one |
+| Sign-in | User name and password | Passkeys (FIDO2) or password with a second factor |
+| Evidence | Logs per module | One audit trail, screening certificates, state at decision time |
+
+The left column describes typical traits of traditional installations, not a specific product.
+
+## Security, governance and auditability are built in, not bolted on
+
+- **Passkeys and MFA:** Phishing-resistant sign-in; the organisation can require passkeys.
+- **Separation of duties:** Approver must differ from recommender – enforced on the server.
+- **Tenant isolation:** Tenant-scoped data or dedicated databases; support access only by explicit grant.
+- **Retention and privacy:** Governed deletion, legal holds and orderly offboarding of organisations.
+
+## Key terms in sanctions and PEP screening
+
+- **Sanctions screening:** Comparing customers, business partners and other parties against sanctions lists, for example from the UN, EU, SECO and OFAC, to detect prohibited business relationships.
+- **PEP (politically exposed person):** A person holding a prominent public function, together with their family members and close associates. Relationships with PEPs require enhanced due diligence.
+- **Watchlist screening:** Checking against further risk lists, for example lists from law-enforcement and supervisory authorities or debarment lists.
+- **Adverse media:** Negative news coverage about a person or company, for example on corruption, fraud or money laundering.
+- **False positive:** A hit caused only by a similar name that, after review, turns out to be a different person or company.
+- **Four-eyes principle:** One person recommends a decision, a second, independent person approves it.
+- **Ongoing monitoring:** Existing customers and partners are re-screened automatically whenever lists or profiles change.
+- **Multi-tenancy:** Several organisations use the same installation while their data stays strictly separated.
+
+## Frequently asked questions
+
+### What is VeraGrid?
+
+VeraGrid is software for sanctions, PEP, watchlist and adverse-media screening. Banks and companies use it to screen customers and business partners, investigate hits, approve decisions under the four-eyes principle, monitor their portfolio continuously and prove every check in an audit-proof way.
+
+### Who is VeraGrid for?
+
+For banks, wealth managers and insurers as well as industrial and trading companies that must screen customers, suppliers and partners – and for service providers that run screening for several clients.
+
+### Can VeraGrid run in the cloud and in our own data centre?
+
+Yes. VeraGrid runs in your own data centre or on Kubernetes (Helm chart included), in your private cloud or as managed SaaS. All three use the same container images; moving from SaaS to self-hosted later is possible.
+
+### Does VeraGrid need an Oracle database?
+
+No. PostgreSQL is the default, open source with no licence cost. Oracle Database 19c+ is supported for organisations where it is the standard, but it is not required.
+
+### Is VeraGrid multi-tenant?
+
+Yes, in two models: a shared database in which every record carries its tenant id, or a dedicated database with its own login role per organisation. A person can belong to several organisations but always works visibly in exactly one.
+
+### Is there an API?
+
+Yes. VeraGrid offers a REST API for name check, screening runs, bulk screening by file and match decisions. The web interface itself uses the same API, so everything possible in the interface is also possible through the API.
+
+### How are false positives reduced?
+
+For full names, aliases and weak aliases you set separately whether matching is exact, phonetic or fuzzy. Threshold, sensitivity, country reference and filters come on top.
+
+### Which data sources are supported?
+
+VeraGrid is provider-neutral and today loads Dow Jones (three feeds), LSEG World-Check, dilisense, countryrisk.io and public lists. Further providers are connected through an adapter.
+
+### Can we switch from our current screening solution?
+
+Yes. Customer and partner portfolios can be imported by file as bulk screening. VeraGrid can then run in parallel with your current solution until the results have been compared and signed off.
+
+### Which sanctions lists are covered?
+
+Sanctions lists come through licensed data providers such as Dow Jones, LSEG World-Check and dilisense. They cover the common official lists, including the UN, EU, SECO, OFAC and UK. The exact coverage depends on the licensed data product.
+
+### How does ongoing monitoring work?
+
+Customers and partners in the portfolio are screened against every new list version. New or changed hits appear as alerts showing before and after in the responsible person’s work queue, and are reviewed and approved like any other hit.
+
+### Where is our data stored?
+
+You decide: when self-hosted, all data stays in your data centre; in a private cloud, in your cloud account and region. With managed SaaS we operate VeraGrid for you. In every model, customer data is kept separate from provider content.
+
+## Next step: see VeraGrid on your database and your hosting model
+
+1. **Discovery workshop:** Your use cases, regulatory requirements, database and hosting standards.
+2. **Pilot in your environment:** Deploy on your preferred database and platform, with your licensed content.
+3. **Go-live and scale:** Onboard organisations and business units; extend to monitoring and transactions.
+
+Let’s arrange a demo tailored to your infrastructure. info@veragrid.ch

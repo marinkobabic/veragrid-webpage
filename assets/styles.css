@@ -183,6 +183,13 @@ a { color: var(--brand); }
 .compare td:nth-child(2) { color: var(--muted); }
 .compare td:last-child { font-weight: 600; background: var(--brand-soft); }
 
+.segment-eyebrow { margin: 0; }
+.glossary { margin: 28px 0 0; display: grid; gap: 16px; }
+@media (min-width: 720px) { .glossary { grid-template-columns: 1fr 1fr; } }
+.term { background: var(--tile-on-tint); padding: 18px 22px; border-left: 3px solid var(--brand); }
+.term dt { font-weight: 700; margin-bottom: 4px; }
+.term dd { margin: 0; color: var(--muted); }
+
 .faq { margin-top: 28px; display: grid; gap: 8px; max-width: 880px; }
 .faq details { background: var(--tile); padding: 2px 20px; }
 .faq summary { cursor: pointer; font-weight: 700; padding: 14px 0; list-style: none; display: flex; justify-content: space-between; gap: 16px; }

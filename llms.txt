@@ -1,67 +1,25 @@
 # VeraGrid
 
-> Sanctions, PEP, watchlist and adverse-media screening that fits your infrastructure: self-hosted, private cloud or SaaS, two tenancy models, fast name check, REST API, PostgreSQL instead of an Oracle licence.
+> Sanctions, PEP, watchlist and adverse-media screening for banks and companies: self-hosted, private cloud or SaaS, multi-tenant, REST API, no Oracle licence.
 
 VeraGrid is software for sanctions, PEP, watchlist and adverse-media screening. Banks and companies use it to screen customers and business partners, investigate hits, approve decisions under the four-eyes principle, monitor their portfolio continuously and prove every check in an audit-proof way.
 
-Audience: Banks, insurers, wealth managers, industrial and trading companies, compliance service providers.
+Audience: Banks, insurers, wealth managers, industrial and trading companies, compliance service providers. Contact: info@veragrid.ch.
+
+Key facts:
+- 2 databases supported, one codebase
+- 3 ways to run VeraGrid
+- 2 tenancy models to choose from
+- 5 content sources connected today
+- Deployment: Self-hosted, Private cloud, Managed SaaS – from the same container images
+- Tenancy: shared database, logical separation or database per organisation
+- Content providers: Dow Jones (3 feeds), LSEG World-Check, dilisense, countryrisk.io, Public lists
+- Product user interface: German and English
 
 ## Pages
-- [VeraGrid (Deutsch)](https://www.veragrid.ch/)
-- [VeraGrid (Français)](https://www.veragrid.ch/fr/)
-- [VeraGrid (English)](https://www.veragrid.ch/en/)
+- [Sanktions- und PEP-Screening für Banken & Firmen | VeraGrid](https://www.veragrid.ch/index.md): Deutsch – Sanktions-, PEP- und Watchlist-Screening für Banken und Unternehmen: Self-Hosting, Private Cloud oder SaaS, mandantenfähig, REST-API, ohne Oracle-Lizenz.
+- [Filtrage sanctions et PPE pour banques | VeraGrid](https://www.veragrid.ch/fr/index.md): Français – Filtrage sanctions, PPE et listes de surveillance pour banques et entreprises : auto-hébergé, cloud privé ou SaaS, multi-mandant, API REST, sans Oracle.
+- [Sanctions & PEP Screening for Banks and Companies | VeraGrid](https://www.veragrid.ch/en/index.md): English – Sanctions, PEP, watchlist and adverse-media screening for banks and companies: self-hosted, private cloud or SaaS, multi-tenant, REST API, no Oracle licence.
 
-## Key capabilities
-- **Fast, tunable name check:** Enter name, country and threshold – hits come from the search index in seconds, filterable by individual, company, vessel, PEP, sanction, crime and nationality. Exact, phonetic and fuzzy matching can be set separately for names, aliases and weak aliases.
-- **No database lock-in:** PostgreSQL by default – open source, no licence cost. Oracle Database is supported. Business code contains no vendor-specific SQL.
-- **Deploy where you need it:** Self-hosted, private cloud or managed SaaS – from the same container images, with a Helm chart for Kubernetes.
-- **Multi-tenancy, your way:** A shared database with logical separation or a dedicated database per organisation. People switch between organisations without signing in again – and never see anyone else’s data.
-- **Fits into your landscape:** REST API for core banking, CRM, ERP and procurement, plus bulk import of customer and partner lists. Every row is either imported or reported back with its error.
-- **Traceable by design:** Every check, decision, approval and access is recorded in the audit trail – with the person, the reason and before and after. Screening certificates document inputs, coverage and result.
-
-## Workflow
-- **Screen:** Individual check, name check or bulk screening of whole portfolios by file upload.
-- **Investigate:** Compare the hit with the profile, the risk spider chart (five indicators) and the relationship network.
-- **Decide:** Resolve hits with a reason and attach evidence. Recommendation and approval by different people – enforced by the system.
-- **Monitor:** Screen existing customers and partners continuously against new list versions; changes appear as alerts showing before and after.
-- **Prove:** Screening certificate, search history and audit trail – years later, exactly as known at the time of the decision.
-
-## Deployment
-- **Self-hosted** (Your data centre or Kubernetes): Helm chart included; Data never leaves your perimeter; PostgreSQL or your Oracle database.
-- **Private cloud** (Your cloud account and region): You control network and access; Same images, same configuration; Built on open, standard building blocks.
-- **Managed SaaS** (Operated for you): Fastest time to value; Operations, updates and list refreshes included; Move to self-hosted at any time.
-
-## Data sources
-- Dow Jones (3 feeds)
-- LSEG World-Check
-- dilisense
-- countryrisk.io
-- Public lists
-
-## FAQ
-### What is VeraGrid?
-VeraGrid is software for sanctions, PEP, watchlist and adverse-media screening. Banks and companies use it to screen customers and business partners, investigate hits, approve decisions under the four-eyes principle, monitor their portfolio continuously and prove every check in an audit-proof way.
-
-### Can VeraGrid run in the cloud and in our own data centre?
-Yes. VeraGrid runs in your own data centre or on Kubernetes (Helm chart included), in your private cloud or as managed SaaS. All three use the same container images; moving from SaaS to self-hosted later is possible.
-
-### Does VeraGrid need an Oracle database?
-No. PostgreSQL is the default, open source with no licence cost. Oracle Database 19c+ is supported for organisations where it is the standard, but it is not required.
-
-### Is VeraGrid multi-tenant?
-Yes, in two models: a shared database in which every record carries its tenant id, or a dedicated database with its own login role per organisation. A person can belong to several organisations but always works visibly in exactly one.
-
-### Is there an API?
-Yes. VeraGrid offers a REST API for name check, screening runs, bulk screening by file and match decisions. The web interface itself uses the same API, so everything possible in the interface is also possible through the API.
-
-### How are false positives reduced?
-For full names, aliases and weak aliases you set separately whether matching is exact, phonetic or fuzzy. Threshold, sensitivity, country reference and filters come on top.
-
-### Which data sources are supported?
-VeraGrid is provider-neutral and today loads Dow Jones (three feeds), LSEG World-Check, dilisense, countryrisk.io and public lists. Further providers are connected through an adapter.
-
-### Can we switch from our current screening solution?
-Yes. Customer and partner portfolios can be imported by file as bulk screening. VeraGrid can then run in parallel with your current solution until the results have been compared and signed off.
-
-## Contact
-- info@veragrid.ch
+## Optional
+- [Full text of all pages](https://www.veragrid.ch/llms-full.txt): every language version in one file

@@ -4,6 +4,8 @@ import { SITE, LOCALES } from './site.mjs';
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const list = (items, cls = 'checks') => `<ul class="${cls}">${items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`;
 const url = (path) => SITE.origin + path;
+export const markdownPath = (path) => `${path}index.md`;
+const MODIFIED = new Date().toISOString().slice(0, 10);
 // Tile icon from the customer introduction deck: white pictogram in an indigo circle.
 const icon = (name) => `<span class="icon" aria-hidden="true"><img src="/assets/icons/${name}.png" alt="" width="22" height="22" loading="lazy"></span>`;
 // The VeraGrid mark as in the customer introduction deck: white V with a lavender bar on indigo.
@@ -25,16 +27,18 @@ function head(t) {
   <meta property="og:title" content="${esc(t.meta.title)}">
   <meta property="og:description" content="${esc(t.meta.description)}">
   <meta property="og:url" content="${url(t.path)}">
-  <meta property="og:image" content="${url('/assets/logo-512.png')}">
-  <meta property="og:image:width" content="512">
-  <meta property="og:image:height" content="512">
-  <meta property="og:image:alt" content="${SITE.name}">
+  <meta property="og:image" content="${url(`/assets/og-${t.lang}.png`)}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="${esc(t.hero.h1)}">
   <meta property="og:locale" content="${t.ogLocale}">
   ${LOCALES.filter((l) => l.lang !== t.lang).map((l) => `<meta property="og:locale:alternate" content="${l.ogLocale}">`).join('\n  ')}
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${esc(t.meta.title)}">
   <meta name="twitter:description" content="${esc(t.meta.description)}">
-  <meta name="twitter:image" content="${url('/assets/logo-512.png')}">
+  <meta name="twitter:image" content="${url(`/assets/og-${t.lang}.png`)}">
+  <meta name="author" content="${SITE.name}">
+  <link rel="alternate" type="text/markdown" href="${url(markdownPath(t.path))}" title="${esc(t.meta.title)} (Markdown)">
   <meta name="theme-color" content="#4F46E5">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -56,11 +60,17 @@ function structuredData(t) {
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'Organization', '@id': `${SITE.origin}/#org`, name: SITE.name, url: url('/'), logo: url('/assets/logo-512.png'), email: SITE.email },
+      {
+        '@type': 'Organization', '@id': `${SITE.origin}/#org`, name: SITE.name, url: url('/'), logo: url('/assets/logo-512.png'), email: SITE.email,
+        contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: SITE.email, availableLanguage: ['de', 'fr', 'en'] },
+        areaServed: ['CH', 'LI', 'DE', 'AT'], knowsAbout: t.glossary.items.map(([term]) => term),
+      },
       { '@type': 'WebSite', '@id': `${SITE.origin}/#site`, name: SITE.name, url: url('/'), inLanguage: LOCALES.map((l) => l.lang), publisher: { '@id': `${SITE.origin}/#org` } },
       {
         '@type': 'WebPage', '@id': `${url(t.path)}#page`, url: url(t.path), name: t.meta.title, description: t.meta.description,
         inLanguage: t.lang, isPartOf: { '@id': `${SITE.origin}/#site` }, about: { '@id': `${SITE.origin}/#product` },
+        dateModified: MODIFIED, primaryImageOfPage: url(`/assets/og-${t.lang}.png`),
+        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.lead'] },
       },
       {
         '@type': 'SoftwareApplication', '@id': `${SITE.origin}/#product`, name: SITE.name, url: url(t.path), image: url('/assets/logo-512.png'),
@@ -68,6 +78,10 @@ function structuredData(t) {
         operatingSystem: 'Web; Linux (Kubernetes) for self-hosting', description: t.meta.description,
         featureList: t.value.items.map((i) => i.h3), audience: { '@type': 'BusinessAudience', audienceType: t.meta.audience },
         availableLanguage: ['de', 'en'], publisher: { '@id': `${SITE.origin}/#org` },
+      },
+      {
+        '@type': 'DefinedTermSet', '@id': `${url(t.path)}#glossary`, name: t.glossary.h2, inLanguage: t.lang,
+        hasDefinedTerm: t.glossary.items.map(([term, description]) => ({ '@type': 'DefinedTerm', name: term, description })),
       },
       {
         '@type': 'FAQPage', '@id': `${url(t.path)}#faq`, inLanguage: t.lang,
@@ -151,7 +165,7 @@ function body(t) {
     </section>
 
     <section class="section section-tint">
-      <div class="wrap grid grid-2">${t.segments.map((s) => `<article class="tile">${tileHead(s.icon, s.eyebrow)}<h2>${esc(s.h2)}</h2>${list(s.items)}</article>`).join('')}</div>
+      <div class="wrap grid grid-2">${t.segments.map((s) => `<article class="tile"><div class="tile-head">${icon(s.icon)}<p class="eyebrow segment-eyebrow">${esc(s.eyebrow)}</p></div><h2>${esc(s.h2)}</h2>${list(s.items)}</article>`).join('')}</div>
     </section>
 
     <section class="section" id="betrieb">
@@ -199,6 +213,12 @@ function body(t) {
     <section class="section section-tint">
       <div class="wrap">${sectionHead(t.security)}
         <div class="grid grid-4">${t.security.items.map(([ic, h, p]) => `<article class="tile">${tileHead(ic, h)}<p>${esc(p)}</p></article>`).join('')}</div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="glossar">
+      <div class="wrap">${sectionHead(t.glossary)}
+        <dl class="glossary">${t.glossary.items.map(([term, def]) => `<div class="term"><dt>${esc(term)}</dt><dd>${esc(def)}</dd></div>`).join('')}</dl>
       </div>
     </section>
 
