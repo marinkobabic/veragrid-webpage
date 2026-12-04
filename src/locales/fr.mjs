@@ -1,0 +1,211 @@
+export default {
+  lang: 'fr',
+  path: '/fr/',
+  ogLocale: 'fr_CH',
+  meta: {
+    title: 'VeraGrid – Filtrage sanctions, PPE et listes de surveillance pour banques et entreprises',
+    description: 'Filtrage sanctions, PPE, listes de surveillance et médias défavorables qui s’adapte à votre infrastructure : auto-hébergement, cloud privé ou SaaS, deux modèles multi-mandants, contrôle de noms rapide, API REST, PostgreSQL sans licence Oracle.',
+    keywords: 'filtrage des sanctions, screening sanctions, filtrage PPE, personnes politiquement exposées, listes de surveillance, médias défavorables, logiciel LBA, KYC, conformité Suisse, LBA, auto-hébergement, multi-mandant',
+    category: 'Filtrage sanctions, PPE et listes de surveillance (conformité LBA/KYC)',
+    audience: 'Banques, assurances, gérants de fortune, entreprises industrielles et commerciales, prestataires de conformité',
+  },
+  nav: {
+    skip: 'Aller au contenu', home: 'Accueil VeraGrid', label: 'Navigation principale', language: 'Choisir la langue',
+    value: 'Bénéfices', flow: 'Processus', ops: 'Exploitation', api: 'API', compare: 'Comparaison', faq: 'FAQ', demo: 'Demander une démo',
+  },
+  hero: {
+    eyebrow: 'Sanctions · PPE · Listes de surveillance · Médias défavorables',
+    h1: 'Un filtrage qui s’adapte à votre infrastructure – et non l’inverse.',
+    lead: 'VeraGrid couvre tout le parcours de conformité : contrôle de noms, analyse des correspondances, validation selon le principe des quatre yeux, surveillance continue et preuve auditable. Chaque choix d’architecture vous appartient – base de données, hébergement et modèle de mandants.',
+    cta: 'Demander une démo',
+    cta2: 'Vos bénéfices',
+    points: ['Auto-hébergement, cloud privé ou SaaS', 'PostgreSQL, Oracle pris en charge', 'API REST pour vos systèmes centraux'],
+    mock: {
+      aria: 'Illustration d’un contrôle de noms',
+      label: 'Contrôle de noms',
+      filters: ['Pays : RU', 'Seuil 85', 'Phonétique + approximatif'],
+      hits: [['red', 'Sanction', 'Ivan Petrov', 97], ['amber', 'PPE', 'Iwan Petrow', 91], ['grey', 'Alias faible', 'I. Petroff', 86]],
+      caption: 'Illustration – correspondances, catégories et score proviennent des données sous licence des fournisseurs.',
+    },
+    stats: [['2', 'bases de données prises en charge, un seul code'], ['3', 'façons d’exploiter VeraGrid'], ['2', 'modèles de mandants au choix'], ['5', 'sources de contenu déjà raccordées']],
+  },
+  pain: {
+    h2: 'Les plateformes de filtrage imposent souvent des compromis que conformité et IT ne devraient pas accepter',
+    items: [
+      ['search', 'Trop de faux positifs', 'Chaque correspondance douteuse mobilise un analyste. Sans logique de recherche paramétrable, chaque variante de nom devient un ticket – et l’entrée en relation attend.'],
+      ['lock', 'Dépendance technologique', 'Une base de données, un cloud ou un environnement imposé vous lie aux licences, à la feuille de route et aux tarifs d’un seul éditeur – d’autant plus quand le produit change de propriétaire.'],
+      ['building', 'Structure de mandants rigide', 'Les stockages partagés brouillent la séparation ; une installation par entité multiplie exploitation et coûts.'],
+      ['history', 'Décisions opaques', 'Des contenus écrasés et des règles modifiées rendent difficile la preuve de la raison d’une décision.'],
+    ],
+  },
+  benefits: {
+    eyebrow: 'Vos bénéfices',
+    h2: 'VeraGrid fait du filtrage un processus maîtrisé, efficace et prêt pour l’audit',
+    items: [
+      ['shield', 'Moins de risques', 'Sanctions, PPE, listes de surveillance et médias défavorables en un seul passage – plus une surveillance continue, pour détecter aussi les nouveaux risques après l’entrée en relation.'],
+      ['rocket', 'Plus d’efficacité', 'Un seul processus de la demande à la validation : import de masse, files de travail avec responsables et échéances, décisions motivées.'],
+      ['blocks', 'Coûts prévisibles et maîtrise', 'Aucune dépendance à une licence de base de données, libre choix de l’hébergement, offres et droits par organisation avec une utilisation transparente.'],
+      ['clipboard', 'Prêt pour l’audit', 'Chaque décision conserve ses pièces, motifs et validations ; chaque dossier peut être retracé exactement tel qu’il a été décidé.'],
+    ],
+  },
+  value: {
+    eyebrow: 'Ce qu’il y a derrière',
+    h2: 'Une couverture de filtrage complète – et chaque choix d’architecture vous revient',
+    items: [
+      {
+        icon: 'search', h3: 'Contrôle de noms rapide et paramétrable',
+        p: 'Saisissez nom, pays et seuil – les correspondances sortent de l’index de recherche en quelques secondes, filtrables par personne, entreprise, navire, PPE, sanction, criminalité et nationalité. Recherche exacte, phonétique et approximative réglable séparément pour les noms, les alias et les alias faibles.',
+        benefit: 'Moins de faux positifs, entrée en relation plus rapide.',
+      },
+      {
+        icon: 'database', h3: 'Aucune dépendance à une base de données',
+        p: 'PostgreSQL par défaut – open source, sans coût de licence. Oracle Database est pris en charge. Le code métier ne contient aucun SQL propre à un éditeur.',
+        benefit: 'Pas de licence Oracle obligatoire, pas de dépendance à un éditeur.',
+      },
+      {
+        icon: 'server', h3: 'Exploité là où vous en avez besoin',
+        p: 'Auto-hébergement, cloud privé ou SaaS géré – à partir des mêmes images de conteneurs, avec un chart Helm pour Kubernetes.',
+        benefit: 'Vous décidez selon la réglementation et les coûts, pas selon les limites du produit.',
+      },
+      {
+        icon: 'people', h3: 'Multi-mandant à votre façon',
+        p: 'Base de données partagée avec séparation logique ou base dédiée par organisation. Les collaborateurs passent d’une organisation à l’autre sans se reconnecter – sans jamais voir les données d’autrui.',
+        benefit: 'Pour banques, groupes et prestataires aux nombreux clients.',
+      },
+      {
+        icon: 'arrows', h3: 'S’intègre à votre paysage',
+        p: 'API REST pour le système bancaire central, le CRM, l’ERP et les achats, plus l’import de masse de listes de clients et partenaires. Chaque ligne est importée ou signalée avec son erreur.',
+        benefit: 'Aucun projet d’interface pour démarrer.',
+      },
+      {
+        icon: 'clipboard', h3: 'Traçable par conception',
+        p: 'Chaque contrôle, décision, validation et accès est consigné dans la piste d’audit – avec la personne, le motif et l’état avant et après. Les certificats de contrôle documentent paramètres, couverture et résultat.',
+        benefit: 'Des réponses pour l’audit et l’autorité de surveillance en un clic.',
+      },
+    ],
+  },
+  flow: {
+    eyebrow: 'Processus de bout en bout',
+    h2: 'Une plateforme pour tout le cycle de vie du filtrage',
+    items: [
+      ['Contrôler', 'Contrôle individuel, contrôle de noms ou contrôle de masse de portefeuilles entiers par import de fichier.'],
+      ['Analyser', 'Comparer la correspondance avec le profil, le diagramme radar du risque (cinq indicateurs) et le réseau de relations.'],
+      ['Décider', 'Résoudre la correspondance avec motif et pièces justificatives. Recommandation et validation par des personnes différentes – imposé par le système.'],
+      ['Surveiller', 'Contrôler en continu clients et partenaires existants face aux nouvelles versions des listes ; les changements apparaissent en alerte avec l’état avant et après.'],
+      ['Prouver', 'Certificat de contrôle, historique des recherches et piste d’audit – même des années plus tard, tels qu’ils étaient connus au moment de la décision.'],
+    ],
+    note: 'Un contrôle incomplet ou en échec n’est jamais présenté comme « aucune correspondance ». Les données de risque manquantes apparaissent comme « non disponibles », jamais comme zéro.',
+  },
+  segments: [
+    {
+      icon: 'bank', eyebrow: 'Pour les banques', h2: 'Obligations de diligence et principe des quatre yeux',
+      items: [
+        'Clients, ayants droit économiques, mandataires et parties liées',
+        'Chaînes de détention et de contrôle sous forme de graphe, avec preuves sur chaque lien',
+        'Clarification PPE avec fonctions, liste de contrôle et diligence renforcée',
+        'Files de travail avec responsables, échéances et escalade',
+        'Module complémentaire d’analyse des transactions : anomalies explicables par rapport à l’historique propre',
+      ],
+    },
+    {
+      icon: 'briefcase', eyebrow: 'Pour les entreprises', h2: 'Intégrer ses partenaires commerciaux en toute sécurité',
+      items: [
+        'Clients, fournisseurs, distributeurs et agents dans un seul registre',
+        'Règles de contrôle et de décision propres à l’entreprise',
+        'Risque pays issu de sources publiques reconnues',
+        'Contrôle de masse et surveillance continue de portefeuilles entiers',
+        'Unités d’affaires et sociétés du groupe clairement séparées',
+      ],
+    },
+  ],
+  ops: {
+    eyebrow: 'Modes d’exploitation',
+    h2: 'Exploitez VeraGrid là où vos exigences de risque, de réglementation et de coûts l’imposent – avec les mêmes images de conteneurs',
+    items: [
+      { icon: 'server', h3: 'Auto-hébergement', sub: 'Votre centre de données ou Kubernetes', featured: true, items: ['Chart Helm inclus', 'Les données ne quittent jamais votre périmètre', 'PostgreSQL ou votre base Oracle'] },
+      { icon: 'cloud', h3: 'Cloud privé', sub: 'Votre compte cloud, votre région', items: ['Vous maîtrisez réseau et accès', 'Mêmes images, même configuration', 'Sur des composants ouverts et standard'] },
+      { icon: 'rocket', h3: 'SaaS géré', sub: 'Exploité pour vous', items: ['Démarrage le plus rapide', 'Exploitation, mises à jour et actualisation des listes incluses', 'Passage à l’auto-hébergement possible à tout moment'] },
+    ],
+  },
+  tenancy: {
+    eyebrow: 'Multi-mandant',
+    h2: 'Des mandants selon votre modèle : base partagée avec séparation logique ou base dédiée par organisation',
+    models: [
+      {
+        tag: 'A', h3: 'Base partagée, séparation logique',
+        p: 'Une base d’application ; chaque enregistrement porte l’identifiant du mandant et chaque accès est filtré en conséquence. Exploitation légère – sur Oracle aussi.',
+        dbs: ['Banque A · identifiant de mandant sur chaque enregistrement', 'Banque B · identifiant de mandant sur chaque enregistrement', 'Groupe · identifiant de mandant sur chaque enregistrement'],
+      },
+      {
+        tag: 'B', h3: 'Une base par organisation',
+        p: 'Chaque organisation reçoit sa propre base avec son propre rôle de connexion, créée automatiquement. Isolation maximale et une adresse propre par organisation.',
+        dbs: ['Banque A · base propre · rôle de connexion propre', 'Banque B · base propre · rôle de connexion propre', 'Groupe · base propre · rôle de connexion propre'],
+      },
+    ],
+    note: 'Dans les deux modèles, les contenus des fournisseurs se trouvent dans une base distincte, séparée des données clients. L’accès au-delà d’une organisation n’est possible que par des autorisations explicites et journalisées.',
+  },
+  api: {
+    eyebrow: 'Intégration',
+    h2: 'VeraGrid s’intègre à votre paysage existant au lieu de le remplacer',
+    p: 'Contrôlez directement depuis l’ouverture de compte, l’intégration d’un fournisseur ou un contrôle nocturne du portefeuille. Les résultats suivent le même processus de dossier, de validation et d’audit que les contrôles manuels – et les statuts reviennent de façon traçable vers vos systèmes.',
+    items: ['Contrôle de noms avec seuil, pays, sensibilité et filtres', 'Lancer et consulter les filtrages des parties enregistrées', 'Contrôle de masse par import CSV avec statut par tâche', 'Décision sur une correspondance avec motif et pièce justificative'],
+    codeLabel: 'Exemple d’appel de l’API de contrôle de noms',
+  },
+  data: {
+    eyebrow: 'Données',
+    h2: 'Des contenus neutres vis-à-vis des fournisseurs et des décisions reproductibles',
+    lead: 'Apportez les données de listes de surveillance et PPE dont vous avez la licence. Chaque version est conservée, l’index de recherche fournit des correspondances rapides. Un nouveau fournisseur est un nouvel adaptateur – écrans et règles restent inchangés.',
+    items: ['Dow Jones (3 flux)', 'LSEG World-Check', 'dilisense', 'countryrisk.io', 'Listes publiques'],
+  },
+  compare: {
+    eyebrow: 'Comparaison',
+    h2: 'Logiciel de filtrage classique ou VeraGrid ?',
+    cols: ['Critère', 'Solution classique sur site', 'VeraGrid'],
+    rows: [
+      ['Exploitation', 'Installation dans votre propre centre de données', 'Auto-hébergement, cloud privé ou SaaS – les mêmes images'],
+      ['Base de données', 'Souvent Oracle comme prérequis', 'PostgreSQL (open source) ; Oracle pris en charge'],
+      ['Mandants', 'Une installation par établissement', 'Base partagée ou une base par organisation'],
+      ['Contrôle de noms', 'Logique de recherche figée', 'Recherche exacte, phonétique et approximative, réglable par type de nom'],
+      ['Mise en service', 'Projet d’interface par client', 'API REST et import de masse dès le premier jour'],
+      ['Connexion', 'Identifiant et mot de passe', 'Passkeys (FIDO2) ou mot de passe avec second facteur'],
+      ['Preuve', 'Journaux par module', 'Une piste d’audit, certificats de contrôle, état au moment de la décision'],
+    ],
+    note: 'La colonne de gauche décrit des caractéristiques typiques d’installations classiques, pas un produit particulier.',
+  },
+  security: {
+    eyebrow: 'Sécurité',
+    h2: 'Sécurité, gouvernance et traçabilité intégrées, pas ajoutées après coup',
+    items: [
+      ['fingerprint', 'Passkeys et MFA', 'Connexion résistante à l’hameçonnage ; l’organisation peut imposer les passkeys.'],
+      ['scales', 'Séparation des fonctions', 'Le validateur doit être une autre personne que le recommandant – imposé côté serveur.'],
+      ['shield', 'Séparation des mandants', 'Données cloisonnées ou bases dédiées ; accès du support uniquement sur autorisation explicite.'],
+      ['folder', 'Conservation et protection des données', 'Effacement gouverné, gels juridiques et sortie ordonnée des organisations.'],
+    ],
+  },
+  faq: {
+    eyebrow: 'FAQ',
+    h2: 'Questions fréquentes',
+    items: [
+      ['Qu’est-ce que VeraGrid ?', 'VeraGrid est un logiciel de filtrage des sanctions, des PPE, des listes de surveillance et des médias défavorables. Banques et entreprises l’utilisent pour contrôler clients et partenaires, clarifier les correspondances, valider les décisions selon le principe des quatre yeux, surveiller leur portefeuille en continu et prouver chaque contrôle de manière auditable.'],
+      ['VeraGrid peut-il être exploité dans le cloud et dans notre propre centre de données ?', 'Oui. VeraGrid fonctionne dans votre centre de données ou sur Kubernetes (chart Helm inclus), dans votre cloud privé ou en SaaS géré. Les trois variantes utilisent les mêmes images de conteneurs ; un passage ultérieur du SaaS à l’auto-hébergement est possible.'],
+      ['VeraGrid nécessite-t-il une base de données Oracle ?', 'Non. PostgreSQL est la base par défaut, open source et sans coût de licence. Oracle Database 19c+ est pris en charge pour les établissements où il est la norme, mais n’est pas requis.'],
+      ['VeraGrid est-il multi-mandant ?', 'Oui, selon deux modèles : une base partagée dans laquelle chaque enregistrement porte l’identifiant du mandant, ou une base dédiée avec son propre rôle de connexion par organisation. Une personne peut appartenir à plusieurs organisations mais travaille toujours de façon visible dans une seule.'],
+      ['Existe-t-il une API ?', 'Oui. VeraGrid propose une API REST pour le contrôle de noms, les filtrages, le contrôle de masse par fichier et les décisions sur les correspondances. L’interface web utilise elle-même cette API : tout ce qui est possible dans l’interface l’est aussi par l’API.'],
+      ['Comment les faux positifs sont-ils réduits ?', 'Pour les noms complets, les alias et les alias faibles, vous définissez séparément si la recherche est exacte, phonétique ou approximative. S’y ajoutent seuil, sensibilité, référence pays et filtres.'],
+      ['Quelles sources de données sont prises en charge ?', 'VeraGrid est neutre vis-à-vis des fournisseurs et charge aujourd’hui Dow Jones (trois flux), LSEG World-Check, dilisense, countryrisk.io et des listes publiques. D’autres fournisseurs sont raccordés via un adaptateur.'],
+      ['Pouvons-nous migrer depuis notre solution de filtrage actuelle ?', 'Oui. Les portefeuilles clients et partenaires peuvent être importés par fichier en contrôle de masse. VeraGrid peut ainsi fonctionner en parallèle de la solution actuelle jusqu’à ce que les résultats soient comparés et validés.'],
+    ],
+  },
+  cta: {
+    h2: 'Prochaine étape : VeraGrid sur votre base de données et votre modèle d’hébergement',
+    p: 'Organisons une démo adaptée à votre infrastructure.',
+    steps: [
+      ['Atelier de découverte', 'Vos cas d’usage, exigences réglementaires, standards de base de données et d’hébergement.'],
+      ['Pilote dans votre environnement', 'Déploiement sur la base et la plateforme de votre choix, avec vos contenus sous licence.'],
+      ['Mise en production et extension', 'Raccorder organisations et unités d’affaires ; étendre à la surveillance et aux transactions.'],
+    ],
+    button: 'Planifier une démo',
+    subject: 'Démo VeraGrid',
+  },
+  footer: { tagline: 'Filtrage sanctions, PPE et listes de surveillance pour banques et entreprises' },
+};

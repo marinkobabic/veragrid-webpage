@@ -1,0 +1,211 @@
+export default {
+  lang: 'en',
+  path: '/en/',
+  ogLocale: 'en_GB',
+  meta: {
+    title: 'VeraGrid – Sanctions, PEP and watchlist screening for banks and companies',
+    description: 'Sanctions, PEP, watchlist and adverse-media screening that fits your infrastructure: self-hosted, private cloud or SaaS, two tenancy models, fast name check, REST API, PostgreSQL instead of an Oracle licence.',
+    keywords: 'sanctions screening, sanctions list screening, PEP screening, politically exposed persons, watchlist screening, adverse media, AML software, KYC, name matching, compliance software Switzerland, self-hosted, multi-tenant',
+    category: 'Sanctions, PEP and watchlist screening (AML/KYC compliance)',
+    audience: 'Banks, insurers, wealth managers, industrial and trading companies, compliance service providers',
+  },
+  nav: {
+    skip: 'Skip to content', home: 'VeraGrid home', label: 'Main navigation', language: 'Choose language',
+    value: 'Benefits', flow: 'Workflow', ops: 'Deployment', api: 'API', compare: 'Comparison', faq: 'FAQ', demo: 'Request a demo',
+  },
+  hero: {
+    eyebrow: 'Sanctions · PEP · Watchlists · Adverse media',
+    h1: 'Screening that fits your infrastructure – not the other way round.',
+    lead: 'VeraGrid covers the whole compliance path: name check, match review, four-eyes approval, ongoing monitoring and audit-proof evidence. Every architecture decision stays with you – database, hosting and tenancy model.',
+    cta: 'Request a demo',
+    cta2: 'Your benefits',
+    points: ['Self-hosted, private cloud or SaaS', 'PostgreSQL, Oracle supported', 'REST API for your core systems'],
+    mock: {
+      aria: 'Illustration of a name check',
+      label: 'Name check',
+      filters: ['Country: RU', 'Threshold 85', 'Phonetic + fuzzy'],
+      hits: [['red', 'Sanction', 'Ivan Petrov', 97], ['amber', 'PEP', 'Iwan Petrow', 91], ['grey', 'Weak alias', 'I. Petroff', 86]],
+      caption: 'Illustration – hits, categories and scores come from licensed provider data.',
+    },
+    stats: [['2', 'databases supported, one codebase'], ['3', 'ways to run VeraGrid'], ['2', 'tenancy models to choose from'], ['5', 'content sources connected today']],
+  },
+  pain: {
+    h2: 'Screening platforms often force trade-offs that compliance and IT teams should not have to accept',
+    items: [
+      ['search', 'Too many false positives', 'Every unclear hit ties up an analyst. Without tunable search logic, every name variant becomes a ticket – and onboarding waits.'],
+      ['lock', 'Technology lock-in', 'A mandated database, cloud or runtime ties you to one vendor’s licences, roadmap and price list – all the more when the product changes owner.'],
+      ['building', 'Rigid tenancy', 'Shared data stores blur isolation; separate installs per entity multiply operations and cost.'],
+      ['history', 'Opaque decisions', 'Overwritten content and rule changes make it hard to prove why a decision was made.'],
+    ],
+  },
+  benefits: {
+    eyebrow: 'Your benefits',
+    h2: 'VeraGrid turns screening into a controlled, efficient and audit-ready process',
+    items: [
+      ['shield', 'Lower risk', 'Sanctions, PEP, watchlist and adverse media in one pass – plus ongoing monitoring, so new exposure is caught after onboarding too.'],
+      ['rocket', 'Higher efficiency', 'One workflow from request to approval: bulk import, accountable work queues with deadlines, decisions with recorded reasons.'],
+      ['blocks', 'Predictable cost and control', 'No database licence lock-in, your choice of hosting, per-organisation plans and entitlements with transparent usage.'],
+      ['clipboard', 'Audit-ready by default', 'Every decision keeps its evidence, reasons and approvals; any case can be traced exactly as it was decided.'],
+    ],
+  },
+  value: {
+    eyebrow: 'What is behind it',
+    h2: 'Complete screening coverage – with every architecture decision left to you',
+    items: [
+      {
+        icon: 'search', h3: 'Fast, tunable name check',
+        p: 'Enter name, country and threshold – hits come from the search index in seconds, filterable by individual, company, vessel, PEP, sanction, crime and nationality. Exact, phonetic and fuzzy matching can be set separately for names, aliases and weak aliases.',
+        benefit: 'Fewer false positives, shorter onboarding times.',
+      },
+      {
+        icon: 'database', h3: 'No database lock-in',
+        p: 'PostgreSQL by default – open source, no licence cost. Oracle Database is supported. Business code contains no vendor-specific SQL.',
+        benefit: 'No mandatory Oracle licences, no vendor lock-in.',
+      },
+      {
+        icon: 'server', h3: 'Deploy where you need it',
+        p: 'Self-hosted, private cloud or managed SaaS – from the same container images, with a Helm chart for Kubernetes.',
+        benefit: 'You decide by regulation and cost, not by product limits.',
+      },
+      {
+        icon: 'people', h3: 'Multi-tenancy, your way',
+        p: 'A shared database with logical separation or a dedicated database per organisation. People switch between organisations without signing in again – and never see anyone else’s data.',
+        benefit: 'For banks, corporate groups and service providers with many clients.',
+      },
+      {
+        icon: 'arrows', h3: 'Fits into your landscape',
+        p: 'REST API for core banking, CRM, ERP and procurement, plus bulk import of customer and partner lists. Every row is either imported or reported back with its error.',
+        benefit: 'No interface project needed to get started.',
+      },
+      {
+        icon: 'clipboard', h3: 'Traceable by design',
+        p: 'Every check, decision, approval and access is recorded in the audit trail – with the person, the reason and before and after. Screening certificates document inputs, coverage and result.',
+        benefit: 'Answers for auditors and supervisors at the push of a button.',
+      },
+    ],
+  },
+  flow: {
+    eyebrow: 'End-to-end workflow',
+    h2: 'One platform for the whole screening lifecycle',
+    items: [
+      ['Screen', 'Individual check, name check or bulk screening of whole portfolios by file upload.'],
+      ['Investigate', 'Compare the hit with the profile, the risk spider chart (five indicators) and the relationship network.'],
+      ['Decide', 'Resolve hits with a reason and attach evidence. Recommendation and approval by different people – enforced by the system.'],
+      ['Monitor', 'Screen existing customers and partners continuously against new list versions; changes appear as alerts showing before and after.'],
+      ['Prove', 'Screening certificate, search history and audit trail – years later, exactly as known at the time of the decision.'],
+    ],
+    note: 'Incomplete or failed checks are never reported as “no match”. Missing risk data is shown as “not available”, never as zero.',
+  },
+  segments: [
+    {
+      icon: 'bank', eyebrow: 'For banks', h2: 'Due diligence with the four-eyes principle',
+      items: [
+        'Customers, beneficial owners, authorised representatives and related parties',
+        'Ownership and control chains as a graph, with evidence on every link',
+        'PEP assessment with roles, checklist and enhanced due diligence',
+        'Work queues with owners, deadlines and escalation',
+        'Add-on transaction analysis: explainable deviations from each account’s own history',
+      ],
+    },
+    {
+      icon: 'briefcase', eyebrow: 'For companies', h2: 'Onboard business partners safely',
+      items: [
+        'Customers, suppliers, distributors and agents in one register',
+        'Company-specific screening and decision policies',
+        'Country risk from recognised public sources',
+        'Bulk screening and ongoing monitoring of whole portfolios',
+        'Business units and group companies cleanly separated',
+      ],
+    },
+  ],
+  ops: {
+    eyebrow: 'Deployment models',
+    h2: 'Run VeraGrid where your risk, regulatory and cost requirements demand – from the same container images',
+    items: [
+      { icon: 'server', h3: 'Self-hosted', sub: 'Your data centre or Kubernetes', featured: true, items: ['Helm chart included', 'Data never leaves your perimeter', 'PostgreSQL or your Oracle database'] },
+      { icon: 'cloud', h3: 'Private cloud', sub: 'Your cloud account and region', items: ['You control network and access', 'Same images, same configuration', 'Built on open, standard building blocks'] },
+      { icon: 'rocket', h3: 'Managed SaaS', sub: 'Operated for you', items: ['Fastest time to value', 'Operations, updates and list refreshes included', 'Move to self-hosted at any time'] },
+    ],
+  },
+  tenancy: {
+    eyebrow: 'Multi-tenancy',
+    h2: 'Multi-tenancy your way: a shared database with logical separation, or a dedicated database per organisation',
+    models: [
+      {
+        tag: 'A', h3: 'Shared database, logical separation',
+        p: 'One application database; every record carries its tenant id and every access is filtered by it. Lean to operate – on Oracle too.',
+        dbs: ['Bank A · tenant id on every record', 'Bank B · tenant id on every record', 'Corporate group · tenant id on every record'],
+      },
+      {
+        tag: 'B', h3: 'Database per organisation',
+        p: 'Every organisation gets its own database with its own login role, created automatically. Maximum isolation and an own address per organisation.',
+        dbs: ['Bank A · own database · own login role', 'Bank B · own database · own login role', 'Corporate group · own database · own login role'],
+      },
+    ],
+    note: 'In both models provider content lives in its own database, separate from customer data. Access across organisations is only possible through explicit, logged grants.',
+  },
+  api: {
+    eyebrow: 'Integration',
+    h2: 'VeraGrid fits into your existing landscape instead of replacing it',
+    p: 'Screen directly from account opening, supplier onboarding or a nightly portfolio run. Results follow the same case, approval and audit process as manual checks – and statuses flow traceably back to your systems.',
+    items: ['Name check with threshold, country, sensitivity and filters', 'Start and query screening runs for registered parties', 'Bulk screening by CSV upload with status per job', 'Match decisions including reason and evidence'],
+    codeLabel: 'Sample call of the name-check API',
+  },
+  data: {
+    eyebrow: 'Data',
+    h2: 'Provider-neutral content and reproducible decisions',
+    lead: 'Bring the watchlist and PEP data you license. Every version is kept, the search index serves fast screening. A new provider is a new adapter – screens and rules stay untouched.',
+    items: ['Dow Jones (3 feeds)', 'LSEG World-Check', 'dilisense', 'countryrisk.io', 'Public lists'],
+  },
+  compare: {
+    eyebrow: 'Comparison',
+    h2: 'Traditional screening software or VeraGrid?',
+    cols: ['Criterion', 'Traditional on-premise solution', 'VeraGrid'],
+    rows: [
+      ['Operation', 'Installed in your own data centre', 'Self-hosted, private cloud or SaaS – the same images'],
+      ['Database', 'Often requires Oracle', 'PostgreSQL (open source); Oracle supported'],
+      ['Tenants', 'One installation per institution', 'Shared database or a database per organisation'],
+      ['Name check', 'Fixed search logic', 'Exact, phonetic and fuzzy matching, tunable per name type'],
+      ['Go-live', 'Interface project per customer', 'REST API and bulk import from day one'],
+      ['Sign-in', 'User name and password', 'Passkeys (FIDO2) or password with a second factor'],
+      ['Evidence', 'Logs per module', 'One audit trail, screening certificates, state at decision time'],
+    ],
+    note: 'The left column describes typical traits of traditional installations, not a specific product.',
+  },
+  security: {
+    eyebrow: 'Security',
+    h2: 'Security, governance and auditability are built in, not bolted on',
+    items: [
+      ['fingerprint', 'Passkeys and MFA', 'Phishing-resistant sign-in; the organisation can require passkeys.'],
+      ['scales', 'Separation of duties', 'Approver must differ from recommender – enforced on the server.'],
+      ['shield', 'Tenant isolation', 'Tenant-scoped data or dedicated databases; support access only by explicit grant.'],
+      ['folder', 'Retention and privacy', 'Governed deletion, legal holds and orderly offboarding of organisations.'],
+    ],
+  },
+  faq: {
+    eyebrow: 'FAQ',
+    h2: 'Frequently asked questions',
+    items: [
+      ['What is VeraGrid?', 'VeraGrid is software for sanctions, PEP, watchlist and adverse-media screening. Banks and companies use it to screen customers and business partners, investigate hits, approve decisions under the four-eyes principle, monitor their portfolio continuously and prove every check in an audit-proof way.'],
+      ['Can VeraGrid run in the cloud and in our own data centre?', 'Yes. VeraGrid runs in your own data centre or on Kubernetes (Helm chart included), in your private cloud or as managed SaaS. All three use the same container images; moving from SaaS to self-hosted later is possible.'],
+      ['Does VeraGrid need an Oracle database?', 'No. PostgreSQL is the default, open source with no licence cost. Oracle Database 19c+ is supported for organisations where it is the standard, but it is not required.'],
+      ['Is VeraGrid multi-tenant?', 'Yes, in two models: a shared database in which every record carries its tenant id, or a dedicated database with its own login role per organisation. A person can belong to several organisations but always works visibly in exactly one.'],
+      ['Is there an API?', 'Yes. VeraGrid offers a REST API for name check, screening runs, bulk screening by file and match decisions. The web interface itself uses the same API, so everything possible in the interface is also possible through the API.'],
+      ['How are false positives reduced?', 'For full names, aliases and weak aliases you set separately whether matching is exact, phonetic or fuzzy. Threshold, sensitivity, country reference and filters come on top.'],
+      ['Which data sources are supported?', 'VeraGrid is provider-neutral and today loads Dow Jones (three feeds), LSEG World-Check, dilisense, countryrisk.io and public lists. Further providers are connected through an adapter.'],
+      ['Can we switch from our current screening solution?', 'Yes. Customer and partner portfolios can be imported by file as bulk screening. VeraGrid can then run in parallel with your current solution until the results have been compared and signed off.'],
+    ],
+  },
+  cta: {
+    h2: 'Next step: see VeraGrid on your database and your hosting model',
+    p: 'Let’s arrange a demo tailored to your infrastructure.',
+    steps: [
+      ['Discovery workshop', 'Your use cases, regulatory requirements, database and hosting standards.'],
+      ['Pilot in your environment', 'Deploy on your preferred database and platform, with your licensed content.'],
+      ['Go-live and scale', 'Onboard organisations and business units; extend to monitoring and transactions.'],
+    ],
+    button: 'Arrange a demo',
+    subject: 'VeraGrid demo',
+  },
+  footer: { tagline: 'Sanctions, PEP and watchlist screening for banks and companies' },
+};
