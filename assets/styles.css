@@ -182,6 +182,9 @@ a { color: var(--brand); }
 .model-tag { display: inline-grid; place-items: center; width: 30px; height: 30px; background: var(--feature); color: var(--feature-text); font-weight: 700; margin-right: 10px; }
 .model h3 { display: flex; align-items: center; }
 .model p { color: var(--muted); }
+.group { margin-top: 16px; border-top: 3px solid var(--brand); }
+.group .checks { margin-top: 4px; }
+@media (min-width: 900px) { .group .checks { grid-template-columns: 1fr 1fr; column-gap: 32px; } }
 .dbs { display: grid; gap: 6px; margin-top: 16px; }
 .dbs span { background: var(--bg-tint); padding: 8px 12px; font-size: .92rem; border-left: 3px solid var(--lavender); }
 

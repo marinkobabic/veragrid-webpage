@@ -117,6 +117,15 @@ Ayants droit économiques et parties qui exercent le contrôle sont saisis sous 
 - **A – Base partagée, séparation logique:** Une base d’application ; chaque enregistrement porte l’identifiant du mandant et chaque accès est filtré en conséquence. Exploitation légère – sur Oracle aussi.
 - **B – Une base par organisation:** Chaque organisation reçoit sa propre base avec son propre rôle de connexion, créée automatiquement. Isolation maximale et une adresse propre par organisation.
 
+### Filiales pour les groupes
+
+Les sociétés d’un groupe sont gérées comme des organisations distinctes rattachées à une société mère – chacune avec ses propres membres, droits et dossiers.
+
+- La plateforme crée les filiales ou autorise les administrateurs de la société mère à le faire, avec un nombre maximal défini
+- Au choix pour chaque filiale : base de données propre ou base de la société mère, séparée par mandant
+- Une nouvelle filiale reprend le type, l’offre et les licences de la société mère
+- Les administrateurs de la société mère ne voient les dossiers d’une filiale qu’avec une adhésion propre ; créations et changements de droits sont journalisés
+
 Dans les deux modèles, les contenus des fournisseurs se trouvent dans une base distincte, séparée des données clients. L’accès au-delà d’une organisation n’est possible que par des autorisations explicites et journalisées.
 
 ## VeraGrid s’intègre à votre paysage existant au lieu de le remplacer
@@ -194,7 +203,7 @@ Non. PostgreSQL est la base par défaut, open source et sans coût de licence. O
 
 ### VeraGrid est-il multi-mandant ?
 
-Oui, selon deux modèles : une base partagée dans laquelle chaque enregistrement porte l’identifiant du mandant, ou une base dédiée avec son propre rôle de connexion par organisation. Une personne peut appartenir à plusieurs organisations mais travaille toujours de façon visible dans une seule.
+Oui, selon deux modèles : une base partagée dans laquelle chaque enregistrement porte l’identifiant du mandant, ou une base dédiée avec son propre rôle de connexion par organisation. Une personne peut appartenir à plusieurs organisations mais travaille toujours de façon visible dans une seule. Les groupes peuvent gérer leurs sociétés comme filiales d’une société mère, chacune avec sa propre base ou celle de la société mère.
 
 ### Existe-t-il une API ?
 

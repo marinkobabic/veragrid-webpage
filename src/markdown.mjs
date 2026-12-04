@@ -64,6 +64,12 @@ ${t.ops.items.map((o) => `- **${o.h3}** (${o.sub}): ${o.items.join('; ')}.`).joi
 
 ${t.tenancy.models.map((m) => `- **${m.tag} – ${m.h3}:** ${m.p}`).join('\n')}
 
+### ${t.tenancy.group.h3}
+
+${t.tenancy.group.p}
+
+${bullets(t.tenancy.group.items)}
+
 ${t.tenancy.note}
 
 ## ${t.api.h2}

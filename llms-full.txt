@@ -117,6 +117,15 @@ Wirtschaftlich Berechtigte und kontrollierende Parteien werden als Beziehungsgra
 - **A – Gemeinsame Datenbank, logische Trennung:** Eine Anwendungsdatenbank; jeder Datensatz trägt die Mandantenkennung, jeder Zugriff wird danach gefiltert. Schlank im Betrieb – auch auf Oracle.
 - **B – Eigene Datenbank pro Organisation:** Jede Organisation erhält eine eigene Datenbank mit eigener Login-Rolle, automatisch angelegt. Maximale Isolation und eine eigene Adresse pro Organisation.
 
+### Tochtergesellschaften für Konzerne
+
+Die Gesellschaften einer Gruppe werden als eigene Organisationen unter einer Muttergesellschaft geführt – jede mit eigenen Mitgliedern, Rechten und Akten.
+
+- Die Plattform legt Tochtergesellschaften an oder erlaubt es den Administratoren der Mutter, mit festgelegter Höchstzahl
+- Pro Tochter wählbar: eigene Datenbank oder in der Datenbank der Mutter, nach Mandant getrennt
+- Eine neue Tochter übernimmt Art, Plan und Lizenzen der Mutter
+- Administratoren der Mutter sehen Akten einer Tochter nur mit eigener Mitgliedschaft dort; Anlagen und Rechteänderungen werden protokolliert
+
 In beiden Modellen liegen die Inhalte der Datenanbieter in einer eigenen Datenbank, getrennt von Kundendaten. Zugriffe über Organisationsgrenzen gibt es nur über ausdrückliche, protokollierte Freigaben.
 
 ## VeraGrid fügt sich in Ihre Landschaft ein, statt sie zu ersetzen
@@ -194,7 +203,7 @@ Nein. Standard ist PostgreSQL, Open Source ohne Lizenzkosten. Oracle Database 19
 
 ### Ist VeraGrid mandantenfähig?
 
-Ja, in zwei Modellen: eine gemeinsame Datenbank, in der jeder Datensatz die Mandantenkennung trägt, oder eine eigene Datenbank mit eigener Login-Rolle pro Organisation. Eine Person kann mehreren Organisationen angehören, arbeitet aber immer sichtbar in genau einer.
+Ja, in zwei Modellen: eine gemeinsame Datenbank, in der jeder Datensatz die Mandantenkennung trägt, oder eine eigene Datenbank mit eigener Login-Rolle pro Organisation. Eine Person kann mehreren Organisationen angehören, arbeitet aber immer sichtbar in genau einer. Konzerne können ihre Gesellschaften als Tochtergesellschaften unter einer Muttergesellschaft führen, je mit eigener oder mit der Datenbank der Mutter.
 
 ### Gibt es eine API?
 
@@ -357,6 +366,15 @@ Ayants droit économiques et parties qui exercent le contrôle sont saisis sous 
 - **A – Base partagée, séparation logique:** Une base d’application ; chaque enregistrement porte l’identifiant du mandant et chaque accès est filtré en conséquence. Exploitation légère – sur Oracle aussi.
 - **B – Une base par organisation:** Chaque organisation reçoit sa propre base avec son propre rôle de connexion, créée automatiquement. Isolation maximale et une adresse propre par organisation.
 
+### Filiales pour les groupes
+
+Les sociétés d’un groupe sont gérées comme des organisations distinctes rattachées à une société mère – chacune avec ses propres membres, droits et dossiers.
+
+- La plateforme crée les filiales ou autorise les administrateurs de la société mère à le faire, avec un nombre maximal défini
+- Au choix pour chaque filiale : base de données propre ou base de la société mère, séparée par mandant
+- Une nouvelle filiale reprend le type, l’offre et les licences de la société mère
+- Les administrateurs de la société mère ne voient les dossiers d’une filiale qu’avec une adhésion propre ; créations et changements de droits sont journalisés
+
 Dans les deux modèles, les contenus des fournisseurs se trouvent dans une base distincte, séparée des données clients. L’accès au-delà d’une organisation n’est possible que par des autorisations explicites et journalisées.
 
 ## VeraGrid s’intègre à votre paysage existant au lieu de le remplacer
@@ -434,7 +452,7 @@ Non. PostgreSQL est la base par défaut, open source et sans coût de licence. O
 
 ### VeraGrid est-il multi-mandant ?
 
-Oui, selon deux modèles : une base partagée dans laquelle chaque enregistrement porte l’identifiant du mandant, ou une base dédiée avec son propre rôle de connexion par organisation. Une personne peut appartenir à plusieurs organisations mais travaille toujours de façon visible dans une seule.
+Oui, selon deux modèles : une base partagée dans laquelle chaque enregistrement porte l’identifiant du mandant, ou une base dédiée avec son propre rôle de connexion par organisation. Une personne peut appartenir à plusieurs organisations mais travaille toujours de façon visible dans une seule. Les groupes peuvent gérer leurs sociétés comme filiales d’une société mère, chacune avec sa propre base ou celle de la société mère.
 
 ### Existe-t-il une API ?
 
@@ -597,6 +615,15 @@ Beneficial owners and controlling parties are recorded as a relationship graph, 
 - **A – Shared database, logical separation:** One application database; every record carries its tenant id and every access is filtered by it. Lean to operate – on Oracle too.
 - **B – Database per organisation:** Every organisation gets its own database with its own login role, created automatically. Maximum isolation and an own address per organisation.
 
+### Subcompanies for corporate groups
+
+The companies of a group are run as separate organisations under a parent – each with its own members, rights and records.
+
+- The platform creates subcompanies or lets the parent’s administrators do so, up to a set number
+- Per subcompany: its own database or the parent’s database, separated by tenant
+- A new subcompany takes over the parent’s kind, plan and licences
+- The parent’s administrators see a subcompany’s records only with a membership there; creations and permission changes are logged
+
 In both models provider content lives in its own database, separate from customer data. Access across organisations is only possible through explicit, logged grants.
 
 ## VeraGrid fits into your existing landscape instead of replacing it
@@ -674,7 +701,7 @@ No. PostgreSQL is the default, open source with no licence cost. Oracle Database
 
 ### Is VeraGrid multi-tenant?
 
-Yes, in two models: a shared database in which every record carries its tenant id, or a dedicated database with its own login role per organisation. A person can belong to several organisations but always works visibly in exactly one.
+Yes, in two models: a shared database in which every record carries its tenant id, or a dedicated database with its own login role per organisation. A person can belong to several organisations but always works visibly in exactly one. Corporate groups can run their companies as subcompanies under a parent, each with its own database or the parent’s.
 
 ### Is there an API?
 

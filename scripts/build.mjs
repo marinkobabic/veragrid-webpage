@@ -68,7 +68,7 @@ Audience: ${en.meta.audience}. Contact: ${SITE.email}.
 Key facts:
 ${en.hero.stats.map(([n, label]) => `- ${n} ${label}`).join('\n')}
 - Deployment: ${en.ops.items.map((o) => o.h3).join(', ')} – from the same container images
-- Tenancy: ${en.tenancy.models.map((m) => m.h3.toLowerCase()).join(' or ')}
+- Tenancy: ${en.tenancy.models.map((m) => m.h3.toLowerCase()).join(' or ')}; corporate groups can run subcompanies under a parent organisation
 - Data sources: ${en.data.items.map(([name]) => name).join(', ')}
 - AI assistant: optional, off by default, enabled per organisation with any OpenAI-compatible provider (also self-hosted); acts with the member's rights, changes only after confirmation
 - Product user interface: German, French and English

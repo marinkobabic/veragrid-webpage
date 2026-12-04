@@ -117,6 +117,15 @@ Beneficial owners and controlling parties are recorded as a relationship graph, 
 - **A – Shared database, logical separation:** One application database; every record carries its tenant id and every access is filtered by it. Lean to operate – on Oracle too.
 - **B – Database per organisation:** Every organisation gets its own database with its own login role, created automatically. Maximum isolation and an own address per organisation.
 
+### Subcompanies for corporate groups
+
+The companies of a group are run as separate organisations under a parent – each with its own members, rights and records.
+
+- The platform creates subcompanies or lets the parent’s administrators do so, up to a set number
+- Per subcompany: its own database or the parent’s database, separated by tenant
+- A new subcompany takes over the parent’s kind, plan and licences
+- The parent’s administrators see a subcompany’s records only with a membership there; creations and permission changes are logged
+
 In both models provider content lives in its own database, separate from customer data. Access across organisations is only possible through explicit, logged grants.
 
 ## VeraGrid fits into your existing landscape instead of replacing it
@@ -194,7 +203,7 @@ No. PostgreSQL is the default, open source with no licence cost. Oracle Database
 
 ### Is VeraGrid multi-tenant?
 
-Yes, in two models: a shared database in which every record carries its tenant id, or a dedicated database with its own login role per organisation. A person can belong to several organisations but always works visibly in exactly one.
+Yes, in two models: a shared database in which every record carries its tenant id, or a dedicated database with its own login role per organisation. A person can belong to several organisations but always works visibly in exactly one. Corporate groups can run their companies as subcompanies under a parent, each with its own database or the parent’s.
 
 ### Is there an API?
 

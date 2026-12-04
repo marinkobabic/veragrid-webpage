@@ -168,6 +168,16 @@ export default {
         dbs: ['Bank A · eigene Datenbank · eigene Login-Rolle', 'Bank B · eigene Datenbank · eigene Login-Rolle', 'Konzern · eigene Datenbank · eigene Login-Rolle'],
       },
     ],
+    group: {
+      h3: 'Tochtergesellschaften für Konzerne',
+      p: 'Die Gesellschaften einer Gruppe werden als eigene Organisationen unter einer Muttergesellschaft geführt – jede mit eigenen Mitgliedern, Rechten und Akten.',
+      items: [
+        'Die Plattform legt Tochtergesellschaften an oder erlaubt es den Administratoren der Mutter, mit festgelegter Höchstzahl',
+        'Pro Tochter wählbar: eigene Datenbank oder in der Datenbank der Mutter, nach Mandant getrennt',
+        'Eine neue Tochter übernimmt Art, Plan und Lizenzen der Mutter',
+        'Administratoren der Mutter sehen Akten einer Tochter nur mit eigener Mitgliedschaft dort; Anlagen und Rechteänderungen werden protokolliert',
+      ],
+    },
     note: 'In beiden Modellen liegen die Inhalte der Datenanbieter in einer eigenen Datenbank, getrennt von Kundendaten. Zugriffe über Organisationsgrenzen gibt es nur über ausdrückliche, protokollierte Freigaben.',
   },
   api: {
@@ -240,7 +250,7 @@ export default {
       ['Für wen ist VeraGrid geeignet?', 'Für Banken, Vermögensverwalter und Versicherungen ebenso wie für Industrie- und Handelsunternehmen, die Kunden, Lieferanten und Partner prüfen müssen – und für Dienstleister, die das Screening für mehrere Kunden übernehmen.'],
       ['Kann VeraGrid in der Cloud und im eigenen Rechenzentrum betrieben werden?', 'Ja. VeraGrid läuft im eigenen Rechenzentrum bzw. auf Kubernetes (Helm-Chart inklusive), in Ihrer Private Cloud oder als Managed SaaS. Alle drei Varianten nutzen dieselben Container-Images; ein späterer Wechsel von SaaS zu Self-Hosting ist möglich.'],
       ['Braucht VeraGrid eine Oracle-Datenbank?', 'Nein. Standard ist PostgreSQL, Open Source ohne Lizenzkosten. Oracle Database 19c+ wird für Häuser unterstützt, in denen es Standard ist, ist aber keine Voraussetzung.'],
-      ['Ist VeraGrid mandantenfähig?', 'Ja, in zwei Modellen: eine gemeinsame Datenbank, in der jeder Datensatz die Mandantenkennung trägt, oder eine eigene Datenbank mit eigener Login-Rolle pro Organisation. Eine Person kann mehreren Organisationen angehören, arbeitet aber immer sichtbar in genau einer.'],
+      ['Ist VeraGrid mandantenfähig?', 'Ja, in zwei Modellen: eine gemeinsame Datenbank, in der jeder Datensatz die Mandantenkennung trägt, oder eine eigene Datenbank mit eigener Login-Rolle pro Organisation. Eine Person kann mehreren Organisationen angehören, arbeitet aber immer sichtbar in genau einer. Konzerne können ihre Gesellschaften als Tochtergesellschaften unter einer Muttergesellschaft führen, je mit eigener oder mit der Datenbank der Mutter.'],
       ['Gibt es eine API?', 'Ja. VeraGrid bietet eine REST-API für Namens-Check, Screening-Läufe, Massenprüfung per Datei und Trefferentscheide. Die Weboberfläche nutzt selbst dieselbe API, daher ist alles, was in der Oberfläche geht, auch per Schnittstelle möglich.'],
       ['Wie werden Fehltreffer reduziert?', 'Für vollständige Namen, Aliasse und schwache Aliasse lässt sich jeweils festlegen, ob exakt, phonetisch oder unscharf gesucht wird. Dazu kommen Schwelle, Sensitivität, Länderbezug und Filter.'],
       ['Welche Datenquellen werden unterstützt?', 'VeraGrid ist anbieterneutral und lädt heute Dow Jones (Watchlist, Adverse Media Entities und State-Owned Companies), LSEG World-Check, dilisense, countryrisk.io sowie öffentliche Länderrisiko-Quellen der Weltbank. Weitere Anbieter werden über einen Adapter angebunden.'],

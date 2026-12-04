@@ -205,6 +205,11 @@ function body(t) {
     <section class="section section-tint" id="mandanten">
       <div class="wrap">${sectionHead(t.tenancy)}
         <div class="tenancy">${t.tenancy.models.map((m) => `<article class="model"><h3><span class="model-tag">${esc(m.tag)}</span>${esc(m.h3)}</h3><p>${esc(m.p)}</p><div class="dbs">${m.dbs.map((d) => `<span>${esc(d)}</span>`).join('')}</div></article>`).join('')}</div>
+        <article class="model group">
+          <div class="tile-head">${icon('building')}<h3>${esc(t.tenancy.group.h3)}</h3></div>
+          <p>${esc(t.tenancy.group.p)}</p>
+          ${list(t.tenancy.group.items)}
+        </article>
         <p class="note">${esc(t.tenancy.note)}</p>
       </div>
     </section>

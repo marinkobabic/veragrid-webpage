@@ -168,6 +168,16 @@ export default {
         dbs: ['Bank A · own database · own login role', 'Bank B · own database · own login role', 'Corporate group · own database · own login role'],
       },
     ],
+    group: {
+      h3: 'Subcompanies for corporate groups',
+      p: 'The companies of a group are run as separate organisations under a parent – each with its own members, rights and records.',
+      items: [
+        'The platform creates subcompanies or lets the parent’s administrators do so, up to a set number',
+        'Per subcompany: its own database or the parent’s database, separated by tenant',
+        'A new subcompany takes over the parent’s kind, plan and licences',
+        'The parent’s administrators see a subcompany’s records only with a membership there; creations and permission changes are logged',
+      ],
+    },
     note: 'In both models provider content lives in its own database, separate from customer data. Access across organisations is only possible through explicit, logged grants.',
   },
   api: {
@@ -240,7 +250,7 @@ export default {
       ['Who is VeraGrid for?', 'For banks, wealth managers and insurers as well as industrial and trading companies that must screen customers, suppliers and partners – and for service providers that run screening for several clients.'],
       ['Can VeraGrid run in the cloud and in our own data centre?', 'Yes. VeraGrid runs in your own data centre or on Kubernetes (Helm chart included), in your private cloud or as managed SaaS. All three use the same container images; moving from SaaS to self-hosted later is possible.'],
       ['Does VeraGrid need an Oracle database?', 'No. PostgreSQL is the default, open source with no licence cost. Oracle Database 19c+ is supported for organisations where it is the standard, but it is not required.'],
-      ['Is VeraGrid multi-tenant?', 'Yes, in two models: a shared database in which every record carries its tenant id, or a dedicated database with its own login role per organisation. A person can belong to several organisations but always works visibly in exactly one.'],
+      ['Is VeraGrid multi-tenant?', 'Yes, in two models: a shared database in which every record carries its tenant id, or a dedicated database with its own login role per organisation. A person can belong to several organisations but always works visibly in exactly one. Corporate groups can run their companies as subcompanies under a parent, each with its own database or the parent’s.'],
       ['Is there an API?', 'Yes. VeraGrid offers a REST API for name check, screening runs, bulk screening by file and match decisions. The web interface itself uses the same API, so everything possible in the interface is also possible through the API.'],
       ['How are false positives reduced?', 'For full names, aliases and weak aliases you set separately whether matching is exact, phonetic or fuzzy. Threshold, sensitivity, country reference and filters come on top.'],
       ['Which data sources are supported?', 'VeraGrid is provider-neutral and today loads Dow Jones (Watchlist, Adverse Media Entities and State-Owned Companies), LSEG World-Check, dilisense, countryrisk.io and public World Bank country-risk sources. Further providers are connected through an adapter.'],

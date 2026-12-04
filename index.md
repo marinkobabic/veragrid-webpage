@@ -117,6 +117,15 @@ Wirtschaftlich Berechtigte und kontrollierende Parteien werden als Beziehungsgra
 - **A – Gemeinsame Datenbank, logische Trennung:** Eine Anwendungsdatenbank; jeder Datensatz trägt die Mandantenkennung, jeder Zugriff wird danach gefiltert. Schlank im Betrieb – auch auf Oracle.
 - **B – Eigene Datenbank pro Organisation:** Jede Organisation erhält eine eigene Datenbank mit eigener Login-Rolle, automatisch angelegt. Maximale Isolation und eine eigene Adresse pro Organisation.
 
+### Tochtergesellschaften für Konzerne
+
+Die Gesellschaften einer Gruppe werden als eigene Organisationen unter einer Muttergesellschaft geführt – jede mit eigenen Mitgliedern, Rechten und Akten.
+
+- Die Plattform legt Tochtergesellschaften an oder erlaubt es den Administratoren der Mutter, mit festgelegter Höchstzahl
+- Pro Tochter wählbar: eigene Datenbank oder in der Datenbank der Mutter, nach Mandant getrennt
+- Eine neue Tochter übernimmt Art, Plan und Lizenzen der Mutter
+- Administratoren der Mutter sehen Akten einer Tochter nur mit eigener Mitgliedschaft dort; Anlagen und Rechteänderungen werden protokolliert
+
 In beiden Modellen liegen die Inhalte der Datenanbieter in einer eigenen Datenbank, getrennt von Kundendaten. Zugriffe über Organisationsgrenzen gibt es nur über ausdrückliche, protokollierte Freigaben.
 
 ## VeraGrid fügt sich in Ihre Landschaft ein, statt sie zu ersetzen
@@ -194,7 +203,7 @@ Nein. Standard ist PostgreSQL, Open Source ohne Lizenzkosten. Oracle Database 19
 
 ### Ist VeraGrid mandantenfähig?
 
-Ja, in zwei Modellen: eine gemeinsame Datenbank, in der jeder Datensatz die Mandantenkennung trägt, oder eine eigene Datenbank mit eigener Login-Rolle pro Organisation. Eine Person kann mehreren Organisationen angehören, arbeitet aber immer sichtbar in genau einer.
+Ja, in zwei Modellen: eine gemeinsame Datenbank, in der jeder Datensatz die Mandantenkennung trägt, oder eine eigene Datenbank mit eigener Login-Rolle pro Organisation. Eine Person kann mehreren Organisationen angehören, arbeitet aber immer sichtbar in genau einer. Konzerne können ihre Gesellschaften als Tochtergesellschaften unter einer Muttergesellschaft führen, je mit eigener oder mit der Datenbank der Mutter.
 
 ### Gibt es eine API?
 

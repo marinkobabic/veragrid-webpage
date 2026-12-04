@@ -168,6 +168,16 @@ export default {
         dbs: ['Banque A · base propre · rôle de connexion propre', 'Banque B · base propre · rôle de connexion propre', 'Groupe · base propre · rôle de connexion propre'],
       },
     ],
+    group: {
+      h3: 'Filiales pour les groupes',
+      p: 'Les sociétés d’un groupe sont gérées comme des organisations distinctes rattachées à une société mère – chacune avec ses propres membres, droits et dossiers.',
+      items: [
+        'La plateforme crée les filiales ou autorise les administrateurs de la société mère à le faire, avec un nombre maximal défini',
+        'Au choix pour chaque filiale : base de données propre ou base de la société mère, séparée par mandant',
+        'Une nouvelle filiale reprend le type, l’offre et les licences de la société mère',
+        'Les administrateurs de la société mère ne voient les dossiers d’une filiale qu’avec une adhésion propre ; créations et changements de droits sont journalisés',
+      ],
+    },
     note: 'Dans les deux modèles, les contenus des fournisseurs se trouvent dans une base distincte, séparée des données clients. L’accès au-delà d’une organisation n’est possible que par des autorisations explicites et journalisées.',
   },
   api: {
@@ -240,7 +250,7 @@ export default {
       ['À qui s’adresse VeraGrid ?', 'Aux banques, gérants de fortune et assurances, ainsi qu’aux entreprises industrielles et commerciales qui doivent contrôler clients, fournisseurs et partenaires – et aux prestataires qui assurent le filtrage pour plusieurs clients.'],
       ['VeraGrid peut-il être exploité dans le cloud et dans notre propre centre de données ?', 'Oui. VeraGrid fonctionne dans votre centre de données ou sur Kubernetes (chart Helm inclus), dans votre cloud privé ou en SaaS géré. Les trois variantes utilisent les mêmes images de conteneurs ; un passage ultérieur du SaaS à l’auto-hébergement est possible.'],
       ['VeraGrid nécessite-t-il une base de données Oracle ?', 'Non. PostgreSQL est la base par défaut, open source et sans coût de licence. Oracle Database 19c+ est pris en charge pour les établissements où il est la norme, mais n’est pas requis.'],
-      ['VeraGrid est-il multi-mandant ?', 'Oui, selon deux modèles : une base partagée dans laquelle chaque enregistrement porte l’identifiant du mandant, ou une base dédiée avec son propre rôle de connexion par organisation. Une personne peut appartenir à plusieurs organisations mais travaille toujours de façon visible dans une seule.'],
+      ['VeraGrid est-il multi-mandant ?', 'Oui, selon deux modèles : une base partagée dans laquelle chaque enregistrement porte l’identifiant du mandant, ou une base dédiée avec son propre rôle de connexion par organisation. Une personne peut appartenir à plusieurs organisations mais travaille toujours de façon visible dans une seule. Les groupes peuvent gérer leurs sociétés comme filiales d’une société mère, chacune avec sa propre base ou celle de la société mère.'],
       ['Existe-t-il une API ?', 'Oui. VeraGrid propose une API REST pour le contrôle de noms, les filtrages, le contrôle de masse par fichier et les décisions sur les correspondances. L’interface web utilise elle-même cette API : tout ce qui est possible dans l’interface l’est aussi par l’API.'],
       ['Comment les faux positifs sont-ils réduits ?', 'Pour les noms complets, les alias et les alias faibles, vous définissez séparément si la recherche est exacte, phonétique ou approximative. S’y ajoutent seuil, sensibilité, référence pays et filtres.'],
       ['Quelles sources de données sont prises en charge ?', 'VeraGrid est neutre vis-à-vis des fournisseurs et charge aujourd’hui Dow Jones (Watchlist, Adverse Media Entities et State-Owned Companies), LSEG World-Check, dilisense, countryrisk.io ainsi que des sources publiques de risque pays de la Banque mondiale. D’autres fournisseurs sont raccordés via un adaptateur.'],
