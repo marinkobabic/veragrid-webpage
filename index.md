@@ -184,6 +184,8 @@ Die linke Spalte beschreibt typische Merkmale klassischer Installationen, nicht 
 - **Funktionstrennung:** Freigebende müssen andere Personen sein als Empfehlende – serverseitig erzwungen.
 - **Mandantentrennung:** Getrennte Daten oder eigene Datenbanken; Support-Zugriff nur mit ausdrücklicher Freigabe.
 - **Aufbewahrung und Datenschutz:** Gesteuerte Löschung, Legal Holds und geordneter Austritt von Organisationen.
+- **Keine kritischen oder hohen Befunde:** Jede Auslieferung wird automatisch auf bekannte Schwachstellen geprüft – Betriebssystem, Laufzeit und Bibliotheken. Ein Release mit kritischen oder hohen Befunden wird nicht ausgeliefert.
+- **Geprüfter Code, bekannte Bestandteile:** Statische Code-Analyse und Suche nach versehentlich eingecheckten Geheimnissen bei jeder Änderung; jedes Container-Image kommt mit einer Software-Stückliste (SBOM).
 
 ## Die wichtigsten Begriffe im Sanktions- und PEP-Screening
 
@@ -206,6 +208,10 @@ VeraGrid ist eine Software für Sanktions-, PEP-, Watchlist- und Adverse-Media-S
 ### Warum sollten wir VeraGrid wählen?
 
 Weil VeraGrid vollständiges Screening mit freier Wahl von Datenbank, Hosting und Mandantenmodell verbindet. Hinter dem Produkt stehen über 30 Jahre Engineering-Erfahrung; es ist cloud-native gebaut, läuft aber genauso im eigenen Rechenzentrum, bringt einen optionalen KI-Assistenten mit Leitplanken mit und dokumentiert jede Entscheidung prüfbereit.
+
+### Wie wird die Sicherheit der Software geprüft?
+
+Bei jeder Änderung laufen statische Code-Analyse und eine Suche nach versehentlich eingecheckten Geheimnissen. Jedes Container-Image wird vor der Auslieferung auf bekannte Schwachstellen in Betriebssystem, Laufzeit und Bibliotheken gescannt; enthält es kritische oder hohe Befunde, wird es nicht ausgeliefert. Zu jedem Image gibt es eine Software-Stückliste (SBOM).
 
 ### Für wen ist VeraGrid geeignet?
 

@@ -184,6 +184,8 @@ The left column describes typical traits of traditional installations, not a spe
 - **Separation of duties:** Approver must differ from recommender – enforced on the server.
 - **Tenant isolation:** Tenant-scoped data or dedicated databases; support access only by explicit grant.
 - **Retention and privacy:** Governed deletion, legal holds and orderly offboarding of organisations.
+- **No critical or high findings:** Every delivery is automatically scanned for known vulnerabilities – operating system, runtime and libraries. A release with critical or high findings is not delivered.
+- **Analysed code, known components:** Static code analysis and a search for accidentally committed secrets on every change; every container image ships with a software bill of materials (SBOM).
 
 ## Key terms in sanctions and PEP screening
 
@@ -206,6 +208,10 @@ VeraGrid is software for sanctions, PEP, watchlist and adverse-media screening. 
 ### Why should we choose VeraGrid?
 
 Because VeraGrid combines complete screening with a free choice of database, hosting and tenancy model. The product is backed by more than 30 years of engineering experience; it is cloud-native yet runs just as well in your own data centre, offers an optional AI assistant with guardrails and documents every decision ready for audit.
+
+### How is the security of the software checked?
+
+Every change runs through static code analysis and a search for accidentally committed secrets. Before delivery, every container image is scanned for known vulnerabilities in the operating system, runtime and libraries; if it has critical or high findings, it is not delivered. Each image comes with a software bill of materials (SBOM).
 
 ### Who is VeraGrid for?
 

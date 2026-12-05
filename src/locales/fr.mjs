@@ -238,6 +238,8 @@ export default {
       ['scales', 'Séparation des fonctions', 'Le validateur doit être une autre personne que le recommandant – imposé côté serveur.'],
       ['shield', 'Séparation des mandants', 'Données cloisonnées ou bases dédiées ; accès du support uniquement sur autorisation explicite.'],
       ['folder', 'Conservation et protection des données', 'Effacement gouverné, gels juridiques et sortie ordonnée des organisations.'],
+      ['lock', 'Aucune vulnérabilité critique ou élevée', 'Chaque livraison est analysée automatiquement à la recherche de vulnérabilités connues – système d’exploitation, environnement d’exécution et bibliothèques. Une version présentant des vulnérabilités critiques ou élevées n’est pas livrée.'],
+      ['search', 'Code analysé, composants connus', 'Analyse statique du code et recherche de secrets enregistrés par erreur à chaque modification ; chaque image de conteneur est accompagnée d’une nomenclature logicielle (SBOM).'],
     ],
   },
   glossary: {
@@ -262,6 +264,7 @@ export default {
     items: [
       ['Qu’est-ce que VeraGrid ?', 'VeraGrid est un logiciel de filtrage des sanctions, des PPE, des listes de surveillance et des médias défavorables. Banques et entreprises l’utilisent pour contrôler clients et partenaires, clarifier les correspondances, valider les décisions selon le principe des quatre yeux, surveiller leur portefeuille en continu et prouver chaque contrôle de manière auditable.'],
       ['Pourquoi choisir VeraGrid ?', 'Parce que VeraGrid associe un filtrage complet au libre choix de la base de données, de l’hébergement et du modèle de mandants. Le produit s’appuie sur plus de 30 ans d’expérience en ingénierie ; il est cloud-native tout en fonctionnant aussi bien dans votre propre centre de données, propose un assistant IA optionnel encadré et documente chaque décision, prête pour l’audit.'],
+      ['Comment la sécurité du logiciel est-elle vérifiée ?', 'Chaque modification passe par une analyse statique du code et une recherche de secrets enregistrés par erreur. Avant livraison, chaque image de conteneur est analysée à la recherche de vulnérabilités connues dans le système d’exploitation, l’environnement d’exécution et les bibliothèques ; si elle présente des vulnérabilités critiques ou élevées, elle n’est pas livrée. Chaque image est accompagnée d’une nomenclature logicielle (SBOM).'],
       ['À qui s’adresse VeraGrid ?', 'Aux banques, gérants de fortune et assurances, ainsi qu’aux entreprises industrielles et commerciales qui doivent contrôler clients, fournisseurs et partenaires – et aux prestataires qui assurent le filtrage pour plusieurs clients.'],
       ['VeraGrid peut-il être exploité dans le cloud et dans notre propre centre de données ?', 'Oui. VeraGrid fonctionne dans votre centre de données ou sur Kubernetes (chart Helm inclus), dans votre cloud privé ou en SaaS géré. Les trois variantes utilisent les mêmes images de conteneurs ; un passage ultérieur du SaaS à l’auto-hébergement est possible.'],
       ['VeraGrid nécessite-t-il une base de données Oracle ?', 'Non. PostgreSQL est la base par défaut, open source et sans coût de licence. Oracle Database 19c+ est pris en charge pour les établissements où il est la norme, mais n’est pas requis.'],

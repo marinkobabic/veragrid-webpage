@@ -238,6 +238,8 @@ export default {
       ['scales', 'Separation of duties', 'Approver must differ from recommender – enforced on the server.'],
       ['shield', 'Tenant isolation', 'Tenant-scoped data or dedicated databases; support access only by explicit grant.'],
       ['folder', 'Retention and privacy', 'Governed deletion, legal holds and orderly offboarding of organisations.'],
+      ['lock', 'No critical or high findings', 'Every delivery is automatically scanned for known vulnerabilities – operating system, runtime and libraries. A release with critical or high findings is not delivered.'],
+      ['search', 'Analysed code, known components', 'Static code analysis and a search for accidentally committed secrets on every change; every container image ships with a software bill of materials (SBOM).'],
     ],
   },
   glossary: {
@@ -262,6 +264,7 @@ export default {
     items: [
       ['What is VeraGrid?', 'VeraGrid is software for sanctions, PEP, watchlist and adverse-media screening. Banks and companies use it to screen customers and business partners, investigate hits, approve decisions under the four-eyes principle, monitor their portfolio continuously and prove every check in an audit-proof way.'],
       ['Why should we choose VeraGrid?', 'Because VeraGrid combines complete screening with a free choice of database, hosting and tenancy model. The product is backed by more than 30 years of engineering experience; it is cloud-native yet runs just as well in your own data centre, offers an optional AI assistant with guardrails and documents every decision ready for audit.'],
+      ['How is the security of the software checked?', 'Every change runs through static code analysis and a search for accidentally committed secrets. Before delivery, every container image is scanned for known vulnerabilities in the operating system, runtime and libraries; if it has critical or high findings, it is not delivered. Each image comes with a software bill of materials (SBOM).'],
       ['Who is VeraGrid for?', 'For banks, wealth managers and insurers as well as industrial and trading companies that must screen customers, suppliers and partners – and for service providers that run screening for several clients.'],
       ['Can VeraGrid run in the cloud and in our own data centre?', 'Yes. VeraGrid runs in your own data centre or on Kubernetes (Helm chart included), in your private cloud or as managed SaaS. All three use the same container images; moving from SaaS to self-hosted later is possible.'],
       ['Does VeraGrid need an Oracle database?', 'No. PostgreSQL is the default, open source with no licence cost. Oracle Database 19c+ is supported for organisations where it is the standard, but it is not required.'],

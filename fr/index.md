@@ -184,6 +184,8 @@ La colonne de gauche décrit des caractéristiques typiques d’installations cl
 - **Séparation des fonctions:** Le validateur doit être une autre personne que le recommandant – imposé côté serveur.
 - **Séparation des mandants:** Données cloisonnées ou bases dédiées ; accès du support uniquement sur autorisation explicite.
 - **Conservation et protection des données:** Effacement gouverné, gels juridiques et sortie ordonnée des organisations.
+- **Aucune vulnérabilité critique ou élevée:** Chaque livraison est analysée automatiquement à la recherche de vulnérabilités connues – système d’exploitation, environnement d’exécution et bibliothèques. Une version présentant des vulnérabilités critiques ou élevées n’est pas livrée.
+- **Code analysé, composants connus:** Analyse statique du code et recherche de secrets enregistrés par erreur à chaque modification ; chaque image de conteneur est accompagnée d’une nomenclature logicielle (SBOM).
 
 ## Les notions clés du filtrage sanctions et PPE
 
@@ -206,6 +208,10 @@ VeraGrid est un logiciel de filtrage des sanctions, des PPE, des listes de surve
 ### Pourquoi choisir VeraGrid ?
 
 Parce que VeraGrid associe un filtrage complet au libre choix de la base de données, de l’hébergement et du modèle de mandants. Le produit s’appuie sur plus de 30 ans d’expérience en ingénierie ; il est cloud-native tout en fonctionnant aussi bien dans votre propre centre de données, propose un assistant IA optionnel encadré et documente chaque décision, prête pour l’audit.
+
+### Comment la sécurité du logiciel est-elle vérifiée ?
+
+Chaque modification passe par une analyse statique du code et une recherche de secrets enregistrés par erreur. Avant livraison, chaque image de conteneur est analysée à la recherche de vulnérabilités connues dans le système d’exploitation, l’environnement d’exécution et les bibliothèques ; si elle présente des vulnérabilités critiques ou élevées, elle n’est pas livrée. Chaque image est accompagnée d’une nomenclature logicielle (SBOM).
 
 ### À qui s’adresse VeraGrid ?
 

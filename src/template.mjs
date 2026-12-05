@@ -258,7 +258,7 @@ function body(t) {
 
     <section class="section">
       <div class="wrap">${sectionHead(t.security)}
-        <div class="grid grid-4">${t.security.items.map(([ic, h, p]) => `<article class="tile">${tileHead(ic, h)}<p>${esc(p)}</p></article>`).join('')}</div>
+        <div class="grid grid-3">${t.security.items.map(([ic, h, p]) => `<article class="tile">${tileHead(ic, h)}<p>${esc(p)}</p></article>`).join('')}</div>
       </div>
     </section>
 
