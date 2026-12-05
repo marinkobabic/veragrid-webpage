@@ -4,9 +4,9 @@
 
 VeraGrid deckt den ganzen Compliance-Weg ab: Namensprüfung, Trefferprüfung, Vier-Augen-Freigabe, laufende Überwachung und revisionssicherer Nachweis. Jede Architekturentscheidung bleibt bei Ihnen – Datenbank, Hosting und Mandantenmodell.
 
+- **30+** Jahre Engineering-Erfahrung im Team
 - **2** Datenbanken unterstützt, eine Codebasis
 - **3** Wege, VeraGrid zu betreiben
-- **2** Mandantenmodelle zur Wahl
 - **5** Datenanbieter mit sieben Feeds angebunden
 
 Swiss made · Entwickelt in Zürich
@@ -153,6 +153,17 @@ Sie lizenzieren die Daten direkt beim Anbieter Ihrer Wahl; VeraGrid lädt sie, s
 
 Automatische Abholung per HTTPS oder SFTP, Voll- und Änderungsdateien nach Zeitplan. Korrekturen erzeugen neue Versionen; jeder Datensatz lässt sich so lesen, wie er an einem bestimmten Tag war.
 
+## Warum sich Banken und Unternehmen für VeraGrid entscheiden
+
+Ein Produkt von Ingenieuren mit über 30 Jahren Erfahrung – gebaut für die Cloud, das eigene Rechenzentrum und die Fragen von Revision und Aufsicht.
+
+- **Über 30 Jahre Engineering-Erfahrung:** Hinter VeraGrid stehen über 30 Jahre Erfahrung im Software-Engineering. Das zeigt sich in einer klaren modularen Architektur, automatisierten Tests für jede Änderung und einer Codebasis, die auf langfristige Wartbarkeit ausgelegt ist.
+- **Cloud-native von Grund auf:** Container-Images und Helm-Chart für Kubernetes: VeraGrid läuft auf jeder Kubernetes-Plattform, in der Cloud wie im eigenen Rechenzentrum – mit denselben Images und derselben Konfiguration.
+- **KI, die Sie kontrollieren:** Der KI-Assistent beschleunigt Suche und Routinearbeit, hat genau Ihre Rechte und überlässt jede Entscheidung dem Menschen. Mit einem selbst betriebenen Modell verlassen keine Daten Ihr Haus.
+- **Keine Herstellerbindung:** PostgreSQL statt Pflicht-Lizenz, freie Wahl von Hosting und Datenanbieter, offene REST-API. Ein Wechsel bleibt jederzeit möglich – auch von SaaS zu Self-Hosting.
+- **Prüfbereit statt Blackbox:** Jede Entscheidung ist mit Belegen, Begründung und Freigabe dokumentiert und bleibt so lesbar, wie sie zum Entscheidungszeitpunkt war. Antworten für Revision und Aufsicht ohne Suchaufwand.
+- **Swiss made:** Entwickelt in Zürich. Beim Self-Hosting bleiben alle Daten in Ihrem Perimeter, in der Private Cloud in Ihrem Konto und Ihrer Region.
+
 ## Klassische Screening-Software oder VeraGrid?
 
 | Kriterium | Klassische On-Premise-Lösung | VeraGrid |
@@ -191,6 +202,10 @@ Die linke Spalte beschreibt typische Merkmale klassischer Installationen, nicht 
 ### Was ist VeraGrid?
 
 VeraGrid ist eine Software für Sanktions-, PEP-, Watchlist- und Adverse-Media-Screening. Banken und Unternehmen prüfen damit Kunden und Geschäftspartner, klären Treffer ab, geben Entscheidungen im Vier-Augen-Prinzip frei, überwachen ihren Bestand laufend und weisen jede Prüfung revisionssicher nach.
+
+### Warum sollten wir VeraGrid wählen?
+
+Weil VeraGrid vollständiges Screening mit freier Wahl von Datenbank, Hosting und Mandantenmodell verbindet. Hinter dem Produkt stehen über 30 Jahre Engineering-Erfahrung; es ist cloud-native gebaut, läuft aber genauso im eigenen Rechenzentrum, bringt einen optionalen KI-Assistenten mit Leitplanken mit und dokumentiert jede Entscheidung prüfbereit.
 
 ### Für wen ist VeraGrid geeignet?
 

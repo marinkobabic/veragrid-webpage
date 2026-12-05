@@ -7,9 +7,9 @@ VeraGrid is software for sanctions, PEP, watchlist and adverse-media screening. 
 Swiss made · Developed in Zurich. Audience: Banks, insurers, wealth managers, industrial and trading companies, compliance service providers. Contact: info@veragrid.ch.
 
 Key facts:
+- 30+ years of engineering experience in the team
 - 2 databases supported, one codebase
 - 3 ways to run VeraGrid
-- 2 tenancy models to choose from
 - 5 data providers with seven feeds connected
 - Deployment: Self-hosted, Private cloud, Managed SaaS – from the same container images
 - Tenancy: shared database, logical separation or database per organisation; corporate groups can run subcompanies under a parent organisation

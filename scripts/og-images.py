@@ -38,7 +38,7 @@ def wrap(draw, text, fnt, width):
 def render(lang, md_path, out_path):
     md = open(md_path, encoding="utf-8").read()
     title = re.search(r"^# (.+)$", md, re.M).group(1)
-    stats = re.findall(r"^- \*\*(\d+)\*\* (.+)$", md, re.M)
+    stats = re.findall(r"^- \*\*(\d+\+?)\*\* (.+)$", md, re.M)
     origin = re.search(r"^(Swiss made.*)$", md, re.M).group(1)
 
     img = Image.new("RGB", (1200, 630), NAVY)
@@ -75,8 +75,9 @@ def render(lang, md_path, out_path):
     x = 72
     for n, text in stats[:4]:
         draw.text((x, 500), n, font=number, fill=LAVENDER)
-        for i, part in enumerate(wrap(draw, text, label, 210)[:3]):
-            draw.text((x + 44, 506 + i * 26), part, font=label, fill=MUTED)
+        indent = max(44, int(draw.textlength(n, font=number)) + 14)  # wider numbers such as "30+" push the label right
+        for i, part in enumerate(wrap(draw, text, label, 254 - indent)[:3]):
+            draw.text((x + indent, 506 + i * 26), part, font=label, fill=MUTED)
         x += 270
     img.save(out_path, optimize=True)
     print(f"wrote {os.path.relpath(out_path, ROOT)}")

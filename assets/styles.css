@@ -265,6 +265,7 @@ a { color: var(--brand); }
 .compare thead th { background: var(--feature); color: var(--feature-text); }
 .compare tbody th { font-weight: 700; width: 18%; background: var(--tile); }
 .compare td:nth-child(2) { color: var(--muted); }
+.section-tint .compare tbody th, .section-tint .compare td:nth-child(2) { background: var(--tile-on-tint); }
 .compare td:last-child { font-weight: 600; background: var(--brand-soft); }
 
 .segment-eyebrow { margin: 0; }

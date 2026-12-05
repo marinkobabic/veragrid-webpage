@@ -88,6 +88,12 @@ ${t.data.items.map(([name, desc]) => `- **${name}:** ${desc}`).join('\n')}
 
 ${t.data.delivery}
 
+## ${t.why.h2}
+
+${t.why.lead}
+
+${t.why.items.map(([, h, p]) => `- **${h}:** ${p}`).join('\n')}
+
 ## ${t.compare.h2}
 
 | ${t.compare.cols.join(' | ')} |

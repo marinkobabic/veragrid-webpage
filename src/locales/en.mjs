@@ -11,7 +11,7 @@ export default {
   },
   nav: {
     skip: 'Skip to content', home: 'VeraGrid home', label: 'Main navigation', language: 'Choose language',
-    value: 'Benefits', flow: 'Workflow', ops: 'Deployment', api: 'API', compare: 'Comparison', ai: 'AI', faq: 'FAQ', demo: 'Request a demo',
+    value: 'Benefits', flow: 'Workflow', ops: 'Deployment', api: 'API', why: 'Why VeraGrid', ai: 'AI', faq: 'FAQ', demo: 'Request a demo',
   },
   hero: {
     eyebrow: 'Sanctions · PEP · Watchlists · Adverse media',
@@ -27,7 +27,7 @@ export default {
       hits: [['red', 'Sanction', 'Ivan Petrov', 97], ['amber', 'PEP', 'Iwan Petrow', 91], ['grey', 'Weak alias', 'I. Petroff', 86]],
       caption: 'Illustration – hits, categories and scores come from licensed provider data.',
     },
-    stats: [['2', 'databases supported, one codebase'], ['3', 'ways to run VeraGrid'], ['2', 'tenancy models to choose from'], ['5', 'data providers with seven feeds connected']],
+    stats: [['30+', 'years of engineering experience in the team'], ['2', 'databases supported, one codebase'], ['3', 'ways to run VeraGrid'], ['5', 'data providers with seven feeds connected']],
   },
   pain: {
     h2: 'Screening platforms often force trade-offs that compliance and IT teams should not have to accept',
@@ -202,6 +202,19 @@ export default {
     ],
     delivery: 'Automatic retrieval over HTTPS or SFTP, full and delta files on a schedule. Corrections create new versions, so every record can be read as it was on a given date.',
   },
+  why: {
+    eyebrow: 'Why VeraGrid',
+    h2: 'Why banks and companies choose VeraGrid',
+    lead: 'A product from engineers with more than 30 years of experience – built for the cloud, your own data centre and the questions of auditors and regulators.',
+    items: [
+      ['people', 'More than 30 years of engineering experience', 'VeraGrid is backed by more than 30 years of software engineering experience. It shows in a clear modular architecture, automated tests for every change and a codebase designed for long-term maintainability.'],
+      ['cloud', 'Cloud-native from the ground up', 'Container images and a Helm chart for Kubernetes: VeraGrid runs on any Kubernetes platform, in the cloud and in your own data centre – with the same images and the same configuration.'],
+      ['sparkle', 'AI you control', 'The AI assistant speeds up search and routine work, has exactly your rights and leaves every decision to a person. With a self-hosted model, no data leaves your organisation.'],
+      ['lock', 'No vendor lock-in', 'PostgreSQL instead of a mandatory licence, free choice of hosting and data provider, an open REST API. You can always switch – including from SaaS to self-hosting.'],
+      ['clipboard', 'Audit-ready, not a black box', 'Every decision is documented with evidence, rationale and approval and stays readable as it was at the time of the decision. Answers for auditors and regulators without searching.'],
+      ['shield', 'Swiss made', 'Developed in Zurich. With self-hosting, all data stays within your perimeter; in a private cloud, in your account and your region.'],
+    ],
+  },
   compare: {
     eyebrow: 'Comparison',
     h2: 'Traditional screening software or VeraGrid?',
@@ -248,6 +261,7 @@ export default {
     h2: 'Frequently asked questions',
     items: [
       ['What is VeraGrid?', 'VeraGrid is software for sanctions, PEP, watchlist and adverse-media screening. Banks and companies use it to screen customers and business partners, investigate hits, approve decisions under the four-eyes principle, monitor their portfolio continuously and prove every check in an audit-proof way.'],
+      ['Why should we choose VeraGrid?', 'Because VeraGrid combines complete screening with a free choice of database, hosting and tenancy model. The product is backed by more than 30 years of engineering experience; it is cloud-native yet runs just as well in your own data centre, offers an optional AI assistant with guardrails and documents every decision ready for audit.'],
       ['Who is VeraGrid for?', 'For banks, wealth managers and insurers as well as industrial and trading companies that must screen customers, suppliers and partners – and for service providers that run screening for several clients.'],
       ['Can VeraGrid run in the cloud and in our own data centre?', 'Yes. VeraGrid runs in your own data centre or on Kubernetes (Helm chart included), in your private cloud or as managed SaaS. All three use the same container images; moving from SaaS to self-hosted later is possible.'],
       ['Does VeraGrid need an Oracle database?', 'No. PostgreSQL is the default, open source with no licence cost. Oracle Database 19c+ is supported for organisations where it is the standard, but it is not required.'],

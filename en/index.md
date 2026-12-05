@@ -4,9 +4,9 @@
 
 VeraGrid covers the whole compliance path: name check, match review, four-eyes approval, ongoing monitoring and audit-proof evidence. Every architecture decision stays with you – database, hosting and tenancy model.
 
+- **30+** years of engineering experience in the team
 - **2** databases supported, one codebase
 - **3** ways to run VeraGrid
-- **2** tenancy models to choose from
 - **5** data providers with seven feeds connected
 
 Swiss made · Developed in Zurich
@@ -153,6 +153,17 @@ You license the data directly from the provider of your choice; VeraGrid loads i
 
 Automatic retrieval over HTTPS or SFTP, full and delta files on a schedule. Corrections create new versions, so every record can be read as it was on a given date.
 
+## Why banks and companies choose VeraGrid
+
+A product from engineers with more than 30 years of experience – built for the cloud, your own data centre and the questions of auditors and regulators.
+
+- **More than 30 years of engineering experience:** VeraGrid is backed by more than 30 years of software engineering experience. It shows in a clear modular architecture, automated tests for every change and a codebase designed for long-term maintainability.
+- **Cloud-native from the ground up:** Container images and a Helm chart for Kubernetes: VeraGrid runs on any Kubernetes platform, in the cloud and in your own data centre – with the same images and the same configuration.
+- **AI you control:** The AI assistant speeds up search and routine work, has exactly your rights and leaves every decision to a person. With a self-hosted model, no data leaves your organisation.
+- **No vendor lock-in:** PostgreSQL instead of a mandatory licence, free choice of hosting and data provider, an open REST API. You can always switch – including from SaaS to self-hosting.
+- **Audit-ready, not a black box:** Every decision is documented with evidence, rationale and approval and stays readable as it was at the time of the decision. Answers for auditors and regulators without searching.
+- **Swiss made:** Developed in Zurich. With self-hosting, all data stays within your perimeter; in a private cloud, in your account and your region.
+
 ## Traditional screening software or VeraGrid?
 
 | Criterion | Traditional on-premise solution | VeraGrid |
@@ -191,6 +202,10 @@ The left column describes typical traits of traditional installations, not a spe
 ### What is VeraGrid?
 
 VeraGrid is software for sanctions, PEP, watchlist and adverse-media screening. Banks and companies use it to screen customers and business partners, investigate hits, approve decisions under the four-eyes principle, monitor their portfolio continuously and prove every check in an audit-proof way.
+
+### Why should we choose VeraGrid?
+
+Because VeraGrid combines complete screening with a free choice of database, hosting and tenancy model. The product is backed by more than 30 years of engineering experience; it is cloud-native yet runs just as well in your own data centre, offers an optional AI assistant with guardrails and documents every decision ready for audit.
 
 ### Who is VeraGrid for?
 

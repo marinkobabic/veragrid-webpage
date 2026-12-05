@@ -4,9 +4,9 @@
 
 VeraGrid couvre tout le parcours de conformité : vérification de nom, analyse des correspondances, validation selon le principe des quatre yeux, surveillance continue et preuve auditable. Chaque choix d’architecture vous appartient – base de données, hébergement et modèle de mandants.
 
+- **30+** ans d’expérience en ingénierie dans l’équipe
 - **2** bases de données prises en charge, un seul code
 - **3** façons d’exploiter VeraGrid
-- **2** modèles de mandants au choix
 - **5** fournisseurs de données, sept flux raccordés
 
 Swiss made · Développé à Zurich
@@ -153,6 +153,17 @@ Vous achetez la licence directement auprès du fournisseur de votre choix ; Vera
 
 Récupération automatique par HTTPS ou SFTP, fichiers complets et différentiels selon un calendrier. Les corrections créent de nouvelles versions ; chaque enregistrement peut être lu tel qu’il était à une date donnée.
 
+## Pourquoi les banques et les entreprises choisissent VeraGrid
+
+Un produit conçu par des ingénieurs forts de plus de 30 ans d’expérience – pour le cloud, votre propre centre de données et les questions de la révision et des autorités de surveillance.
+
+- **Plus de 30 ans d’expérience en ingénierie:** VeraGrid s’appuie sur plus de 30 ans d’expérience en ingénierie logicielle. Cela se voit dans une architecture modulaire claire, des tests automatisés pour chaque modification et un code conçu pour une maintenabilité à long terme.
+- **Cloud-native dès la conception:** Images de conteneurs et chart Helm pour Kubernetes : VeraGrid fonctionne sur toute plateforme Kubernetes, dans le cloud comme dans votre propre centre de données – avec les mêmes images et la même configuration.
+- **Une IA que vous maîtrisez:** L’assistant IA accélère la recherche et les tâches courantes, dispose exactement de vos droits et laisse chaque décision à une personne. Avec un modèle auto-hébergé, aucune donnée ne quitte votre organisation.
+- **Aucune dépendance fournisseur:** PostgreSQL au lieu d’une licence obligatoire, libre choix de l’hébergement et du fournisseur de données, API REST ouverte. Un changement reste toujours possible – y compris du SaaS vers l’auto-hébergement.
+- **Prêt pour l’audit, pas une boîte noire:** Chaque décision est documentée avec preuves, justification et validation, et reste lisible telle qu’elle était au moment de la décision. Des réponses pour la révision et la surveillance sans recherche fastidieuse.
+- **Swiss made:** Développé à Zurich. En auto-hébergement, toutes les données restent dans votre périmètre ; en cloud privé, dans votre compte et votre région.
+
 ## Logiciel de filtrage classique ou VeraGrid ?
 
 | Critère | Solution classique sur site | VeraGrid |
@@ -191,6 +202,10 @@ La colonne de gauche décrit des caractéristiques typiques d’installations cl
 ### Qu’est-ce que VeraGrid ?
 
 VeraGrid est un logiciel de filtrage des sanctions, des PPE, des listes de surveillance et des médias défavorables. Banques et entreprises l’utilisent pour contrôler clients et partenaires, clarifier les correspondances, valider les décisions selon le principe des quatre yeux, surveiller leur portefeuille en continu et prouver chaque contrôle de manière auditable.
+
+### Pourquoi choisir VeraGrid ?
+
+Parce que VeraGrid associe un filtrage complet au libre choix de la base de données, de l’hébergement et du modèle de mandants. Le produit s’appuie sur plus de 30 ans d’expérience en ingénierie ; il est cloud-native tout en fonctionnant aussi bien dans votre propre centre de données, propose un assistant IA optionnel encadré et documente chaque décision, prête pour l’audit.
 
 ### À qui s’adresse VeraGrid ?
 

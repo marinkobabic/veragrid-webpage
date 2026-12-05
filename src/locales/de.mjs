@@ -11,7 +11,7 @@ export default {
   },
   nav: {
     skip: 'Zum Inhalt springen', home: 'VeraGrid Startseite', label: 'Hauptnavigation', language: 'Sprache wählen',
-    value: 'Nutzen', flow: 'Ablauf', ops: 'Betrieb', api: 'API', compare: 'Vergleich', ai: 'KI', faq: 'FAQ', demo: 'Demo anfragen',
+    value: 'Nutzen', flow: 'Ablauf', ops: 'Betrieb', api: 'API', why: 'Warum VeraGrid', ai: 'KI', faq: 'FAQ', demo: 'Demo anfragen',
   },
   hero: {
     eyebrow: 'Sanktionen · PEP · Watchlists · Adverse Media',
@@ -27,7 +27,7 @@ export default {
       hits: [['red', 'Sanktion', 'Ivan Petrov', 97], ['amber', 'PEP', 'Iwan Petrow', 91], ['grey', 'Schwacher Alias', 'I. Petroff', 86]],
       caption: 'Illustration – Treffer, Kategorien und Score stammen aus den lizenzierten Anbieterdaten.',
     },
-    stats: [['2', 'Datenbanken unterstützt, eine Codebasis'], ['3', 'Wege, VeraGrid zu betreiben'], ['2', 'Mandantenmodelle zur Wahl'], ['5', 'Datenanbieter mit sieben Feeds angebunden']],
+    stats: [['30+', 'Jahre Engineering-Erfahrung im Team'], ['2', 'Datenbanken unterstützt, eine Codebasis'], ['3', 'Wege, VeraGrid zu betreiben'], ['5', 'Datenanbieter mit sieben Feeds angebunden']],
   },
   pain: {
     h2: 'Screening-Plattformen erzwingen oft Kompromisse, die Compliance und IT nicht eingehen sollten',
@@ -202,6 +202,19 @@ export default {
     ],
     delivery: 'Automatische Abholung per HTTPS oder SFTP, Voll- und Änderungsdateien nach Zeitplan. Korrekturen erzeugen neue Versionen; jeder Datensatz lässt sich so lesen, wie er an einem bestimmten Tag war.',
   },
+  why: {
+    eyebrow: 'Warum VeraGrid',
+    h2: 'Warum sich Banken und Unternehmen für VeraGrid entscheiden',
+    lead: 'Ein Produkt von Ingenieuren mit über 30 Jahren Erfahrung – gebaut für die Cloud, das eigene Rechenzentrum und die Fragen von Revision und Aufsicht.',
+    items: [
+      ['people', 'Über 30 Jahre Engineering-Erfahrung', 'Hinter VeraGrid stehen über 30 Jahre Erfahrung im Software-Engineering. Das zeigt sich in einer klaren modularen Architektur, automatisierten Tests für jede Änderung und einer Codebasis, die auf langfristige Wartbarkeit ausgelegt ist.'],
+      ['cloud', 'Cloud-native von Grund auf', 'Container-Images und Helm-Chart für Kubernetes: VeraGrid läuft auf jeder Kubernetes-Plattform, in der Cloud wie im eigenen Rechenzentrum – mit denselben Images und derselben Konfiguration.'],
+      ['sparkle', 'KI, die Sie kontrollieren', 'Der KI-Assistent beschleunigt Suche und Routinearbeit, hat genau Ihre Rechte und überlässt jede Entscheidung dem Menschen. Mit einem selbst betriebenen Modell verlassen keine Daten Ihr Haus.'],
+      ['lock', 'Keine Herstellerbindung', 'PostgreSQL statt Pflicht-Lizenz, freie Wahl von Hosting und Datenanbieter, offene REST-API. Ein Wechsel bleibt jederzeit möglich – auch von SaaS zu Self-Hosting.'],
+      ['clipboard', 'Prüfbereit statt Blackbox', 'Jede Entscheidung ist mit Belegen, Begründung und Freigabe dokumentiert und bleibt so lesbar, wie sie zum Entscheidungszeitpunkt war. Antworten für Revision und Aufsicht ohne Suchaufwand.'],
+      ['shield', 'Swiss made', 'Entwickelt in Zürich. Beim Self-Hosting bleiben alle Daten in Ihrem Perimeter, in der Private Cloud in Ihrem Konto und Ihrer Region.'],
+    ],
+  },
   compare: {
     eyebrow: 'Vergleich',
     h2: 'Klassische Screening-Software oder VeraGrid?',
@@ -248,6 +261,7 @@ export default {
     h2: 'Häufige Fragen',
     items: [
       ['Was ist VeraGrid?', 'VeraGrid ist eine Software für Sanktions-, PEP-, Watchlist- und Adverse-Media-Screening. Banken und Unternehmen prüfen damit Kunden und Geschäftspartner, klären Treffer ab, geben Entscheidungen im Vier-Augen-Prinzip frei, überwachen ihren Bestand laufend und weisen jede Prüfung revisionssicher nach.'],
+      ['Warum sollten wir VeraGrid wählen?', 'Weil VeraGrid vollständiges Screening mit freier Wahl von Datenbank, Hosting und Mandantenmodell verbindet. Hinter dem Produkt stehen über 30 Jahre Engineering-Erfahrung; es ist cloud-native gebaut, läuft aber genauso im eigenen Rechenzentrum, bringt einen optionalen KI-Assistenten mit Leitplanken mit und dokumentiert jede Entscheidung prüfbereit.'],
       ['Für wen ist VeraGrid geeignet?', 'Für Banken, Vermögensverwalter und Versicherungen ebenso wie für Industrie- und Handelsunternehmen, die Kunden, Lieferanten und Partner prüfen müssen – und für Dienstleister, die das Screening für mehrere Kunden übernehmen.'],
       ['Kann VeraGrid in der Cloud und im eigenen Rechenzentrum betrieben werden?', 'Ja. VeraGrid läuft im eigenen Rechenzentrum bzw. auf Kubernetes (Helm-Chart inklusive), in Ihrer Private Cloud oder als Managed SaaS. Alle drei Varianten nutzen dieselben Container-Images; ein späterer Wechsel von SaaS zu Self-Hosting ist möglich.'],
       ['Braucht VeraGrid eine Oracle-Datenbank?', 'Nein. Standard ist PostgreSQL, Open Source ohne Lizenzkosten. Oracle Database 19c+ wird für Häuser unterstützt, in denen es Standard ist, ist aber keine Voraussetzung.'],

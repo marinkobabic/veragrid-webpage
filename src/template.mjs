@@ -102,7 +102,7 @@ function topbar(t) {
       <a class="brand" href="${t.path}" aria-label="${esc(n.home)}">${LOGO}${SITE.name}</a>
       <nav class="nav" aria-label="${esc(n.label)}">
         <a href="#nutzen">${esc(n.value)}</a><a href="#ki">${esc(n.ai)}</a><a href="#ablauf">${esc(n.flow)}</a><a href="#betrieb">${esc(n.ops)}</a>
-        <a href="#api">${esc(n.api)}</a><a href="#vergleich">${esc(n.compare)}</a><a href="#faq">${esc(n.faq)}</a>
+        <a href="#api">${esc(n.api)}</a><a href="#warum">${esc(n.why)}</a><a href="#faq">${esc(n.faq)}</a>
       </nav>
       <nav class="lang" aria-label="${esc(n.language)}">${langs}</nav>
       <a class="btn btn-small" href="#kontakt">${esc(n.demo)}</a>
@@ -240,7 +240,13 @@ function body(t) {
       </div>
     </section>
 
-    <section class="section" id="vergleich">
+    <section class="section" id="warum">
+      <div class="wrap">${sectionHead(t.why)}
+        <div class="grid grid-3">${t.why.items.map(([ic, h, p]) => `<article class="tile">${tileHead(ic, h)}<p>${esc(p)}</p></article>`).join('')}</div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="vergleich">
       <div class="wrap">${sectionHead(t.compare)}
         <div class="table-wrap"><table class="compare">
           <thead><tr>${t.compare.cols.map((c) => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead>
@@ -250,19 +256,19 @@ function body(t) {
       </div>
     </section>
 
-    <section class="section section-tint">
+    <section class="section">
       <div class="wrap">${sectionHead(t.security)}
         <div class="grid grid-4">${t.security.items.map(([ic, h, p]) => `<article class="tile">${tileHead(ic, h)}<p>${esc(p)}</p></article>`).join('')}</div>
       </div>
     </section>
 
-    <section class="section" id="glossar">
+    <section class="section section-tint" id="glossar">
       <div class="wrap">${sectionHead(t.glossary)}
         <dl class="glossary">${t.glossary.items.map(([term, def]) => `<div class="term"><dt>${esc(term)}</dt><dd>${esc(def)}</dd></div>`).join('')}</dl>
       </div>
     </section>
 
-    <section class="section section-tint" id="faq">
+    <section class="section" id="faq">
       <div class="wrap">${sectionHead(t.faq)}
         <div class="faq">${t.faq.items.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
       </div>

@@ -11,7 +11,7 @@ export default {
   },
   nav: {
     skip: 'Aller au contenu', home: 'Accueil VeraGrid', label: 'Navigation principale', language: 'Choisir la langue',
-    value: 'Bénéfices', flow: 'Processus', ops: 'Exploitation', api: 'API', compare: 'Comparaison', ai: 'IA', faq: 'FAQ', demo: 'Demander une démo',
+    value: 'Bénéfices', flow: 'Processus', ops: 'Exploitation', api: 'API', why: 'Pourquoi VeraGrid', ai: 'IA', faq: 'FAQ', demo: 'Demander une démo',
   },
   hero: {
     eyebrow: 'Sanctions · PPE · Listes de surveillance · Médias défavorables',
@@ -27,7 +27,7 @@ export default {
       hits: [['red', 'Sanction', 'Ivan Petrov', 97], ['amber', 'PPE', 'Iwan Petrow', 91], ['grey', 'Alias faible', 'I. Petroff', 86]],
       caption: 'Illustration – correspondances, catégories et score proviennent des données sous licence des fournisseurs.',
     },
-    stats: [['2', 'bases de données prises en charge, un seul code'], ['3', 'façons d’exploiter VeraGrid'], ['2', 'modèles de mandants au choix'], ['5', 'fournisseurs de données, sept flux raccordés']],
+    stats: [['30+', 'ans d’expérience en ingénierie dans l’équipe'], ['2', 'bases de données prises en charge, un seul code'], ['3', 'façons d’exploiter VeraGrid'], ['5', 'fournisseurs de données, sept flux raccordés']],
   },
   pain: {
     h2: 'Les plateformes de filtrage imposent souvent des compromis que conformité et IT ne devraient pas accepter',
@@ -202,6 +202,19 @@ export default {
     ],
     delivery: 'Récupération automatique par HTTPS ou SFTP, fichiers complets et différentiels selon un calendrier. Les corrections créent de nouvelles versions ; chaque enregistrement peut être lu tel qu’il était à une date donnée.',
   },
+  why: {
+    eyebrow: 'Pourquoi VeraGrid',
+    h2: 'Pourquoi les banques et les entreprises choisissent VeraGrid',
+    lead: 'Un produit conçu par des ingénieurs forts de plus de 30 ans d’expérience – pour le cloud, votre propre centre de données et les questions de la révision et des autorités de surveillance.',
+    items: [
+      ['people', 'Plus de 30 ans d’expérience en ingénierie', 'VeraGrid s’appuie sur plus de 30 ans d’expérience en ingénierie logicielle. Cela se voit dans une architecture modulaire claire, des tests automatisés pour chaque modification et un code conçu pour une maintenabilité à long terme.'],
+      ['cloud', 'Cloud-native dès la conception', 'Images de conteneurs et chart Helm pour Kubernetes : VeraGrid fonctionne sur toute plateforme Kubernetes, dans le cloud comme dans votre propre centre de données – avec les mêmes images et la même configuration.'],
+      ['sparkle', 'Une IA que vous maîtrisez', 'L’assistant IA accélère la recherche et les tâches courantes, dispose exactement de vos droits et laisse chaque décision à une personne. Avec un modèle auto-hébergé, aucune donnée ne quitte votre organisation.'],
+      ['lock', 'Aucune dépendance fournisseur', 'PostgreSQL au lieu d’une licence obligatoire, libre choix de l’hébergement et du fournisseur de données, API REST ouverte. Un changement reste toujours possible – y compris du SaaS vers l’auto-hébergement.'],
+      ['clipboard', 'Prêt pour l’audit, pas une boîte noire', 'Chaque décision est documentée avec preuves, justification et validation, et reste lisible telle qu’elle était au moment de la décision. Des réponses pour la révision et la surveillance sans recherche fastidieuse.'],
+      ['shield', 'Swiss made', 'Développé à Zurich. En auto-hébergement, toutes les données restent dans votre périmètre ; en cloud privé, dans votre compte et votre région.'],
+    ],
+  },
   compare: {
     eyebrow: 'Comparaison',
     h2: 'Logiciel de filtrage classique ou VeraGrid ?',
@@ -248,6 +261,7 @@ export default {
     h2: 'Questions fréquentes',
     items: [
       ['Qu’est-ce que VeraGrid ?', 'VeraGrid est un logiciel de filtrage des sanctions, des PPE, des listes de surveillance et des médias défavorables. Banques et entreprises l’utilisent pour contrôler clients et partenaires, clarifier les correspondances, valider les décisions selon le principe des quatre yeux, surveiller leur portefeuille en continu et prouver chaque contrôle de manière auditable.'],
+      ['Pourquoi choisir VeraGrid ?', 'Parce que VeraGrid associe un filtrage complet au libre choix de la base de données, de l’hébergement et du modèle de mandants. Le produit s’appuie sur plus de 30 ans d’expérience en ingénierie ; il est cloud-native tout en fonctionnant aussi bien dans votre propre centre de données, propose un assistant IA optionnel encadré et documente chaque décision, prête pour l’audit.'],
       ['À qui s’adresse VeraGrid ?', 'Aux banques, gérants de fortune et assurances, ainsi qu’aux entreprises industrielles et commerciales qui doivent contrôler clients, fournisseurs et partenaires – et aux prestataires qui assurent le filtrage pour plusieurs clients.'],
       ['VeraGrid peut-il être exploité dans le cloud et dans notre propre centre de données ?', 'Oui. VeraGrid fonctionne dans votre centre de données ou sur Kubernetes (chart Helm inclus), dans votre cloud privé ou en SaaS géré. Les trois variantes utilisent les mêmes images de conteneurs ; un passage ultérieur du SaaS à l’auto-hébergement est possible.'],
       ['VeraGrid nécessite-t-il une base de données Oracle ?', 'Non. PostgreSQL est la base par défaut, open source et sans coût de licence. Oracle Database 19c+ est pris en charge pour les établissements où il est la norme, mais n’est pas requis.'],
